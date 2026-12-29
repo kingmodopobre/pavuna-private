@@ -9,6 +9,7 @@ import menuCommand from "../commands/admin/menu.js";
 import { getMenuBannerPath } from "../branding.js";
 import { extractDataFromMessage, findCommandImport, baileysIs } from "../utils/index.js";
 import { checkPermission, verifyPrefix } from "../middlewares/index.js";
+import { fromSmallCaps } from "../utils/styledText.js";
 
 function groupMessage(text, quotedMessage) {
   return {
@@ -77,10 +78,14 @@ test("replying with bare tk returns a valid sticker with the sender name and the
 test("all menu aliases send a real image and the selected section within the caption budget", async () => {
   await access(getMenuBannerPath());
   for (const [name, label] of [
-    ["menu", "MENU PRINCIPAL"], ["help", "MENU PRINCIPAL"],
-    ["menuadm", "ADMINISTRAÇÃO"], ["menuadmin", "ADMINISTRAÇÃO"],
-    ["menudono", "DONO"], ["menuowner", "DONO"],
-    ["menufig", "FIGURINHAS"], ["menufigurinhas", "FIGURINHAS"],
+    ["menu", "selecione uma categoria"], ["help", "selecione uma categoria"],
+    ["menuadm", "administracao"], ["menuadmin", "administracao"],
+    ["menudono", "dono"], ["menuowner", "dono"],
+    ["menufig", "figurinhas"], ["menufigurinhas", "figurinhas"],
+    ["menudl", "downloads"], ["menudownloads", "downloads"],
+    ["menubn", "brincadeiras"], ["menubrincadeiras", "brincadeiras"],
+    ["menuia", "inteligencia artificial"], ["menuutil", "infos e utilidades"],
+    ["menuutils", "infos e utilidades"], ["noprefix", "sem prefixo"],
   ]) {
     const found = await findCommandImport(name);
     assert.equal(found.command.name, "menu", name);
@@ -91,8 +96,8 @@ test("all menu aliases send a real image and the selected section within the cap
       sendImageFromFile: async (file, caption) => { sent.push({ file, caption }); },
     });
     assert.equal(sent.length, 1);
-    assert(sent[0].caption.includes(label), name);
-    assert(sent[0].caption.includes("✦"), name);
+    assert(fromSmallCaps(sent[0].caption).includes(label), name);
+    assert(sent[0].caption.includes("✰"), name);
     assert(sent[0].caption.length <= 1000, `${name}: ${sent[0].caption.length}`);
     assert.equal(sent[0].file, getMenuBannerPath());
   }

@@ -1,102 +1,112 @@
-import { PAVUNA_HEADER, emphasizeMessageLine } from "./branding.js";
+import { PAVUNA_HEADER } from "./branding.js";
 import { BOT_EMOJI, BOT_NAME, PREFIX } from "./config.js";
+import { toSmallCaps } from "./utils/styledText.js";
 
-const p = PREFIX;
-const closing = "╰━━━━ ⋆｡°✩ ━━━━━";
+const command = (name, hint = "") => `${PREFIX}${toSmallCaps(name)}${hint ? `  ${hint}` : ""}`;
+const bare = (name, hint) => `*${name}*  ⤷ ${toSmallCaps(hint)}`;
 
-function block(title, lines) {
-  return [`╭━━〔 *${title}* 〕`, ...lines.map((line) => `┃ ${emphasizeMessageLine(line)}`), closing].join("\n");
+function section(title, lines) {
+  return [
+    `╠═✰『 *${toSmallCaps(title)}* 』✰`,
+    "║╭━━━━──────━━━━╮",
+    ...lines.map((line) => `║╎⊹ ࣪ ˖ ${BOT_EMOJI} ▸ ${line}`),
+    "║╰━━━━──────━━━━╯",
+  ].join("\n");
 }
 
-const menus = {
-  principal: [
-    "˚  ⋆｡˚ ☆  *MENU PRINCIPAL*  ☆ ˚｡⋆  ˚",
-    block("★ GRUPO", [
-      "a abre · f fecha · d apaga",
-      "l — link do grupo com cópia",
-      `${p}mute · ${p}unmute · ${p}welcome`,
-      `${p}anti-link · ${p}menuadm`,
-    ]),
-    block("✦ DONO", [
-      `${p}on · ${p}off · ${p}ban`,
-      `${p}promover · ${p}antinuke`,
-      `${p}menudono`,
-    ]),
-    block("☆ FIGURINHAS", [
-      "tk — responda à figurinha",
-      `${p}sticker · ${p}to-image · ${p}menufig`,
-    ]),
-    block("✧ MAIS", [
-      `${p}perfil · ${p}ping · ${p}comandos`,
-    ]),
-  ],
-  admin: [
-    "˚  ⋆｡˚ ☆  *ADMINISTRAÇÃO*  ☆ ˚｡⋆  ˚",
-    block("★ ATALHOS", [
-      "a — abrir o grupo",
-      "f — fechar o grupo",
-      "d — apagar na resposta",
-      "l — convite com botão de copiar",
-    ]),
-    block("✦ MODERAÇÃO", [
-      `${p}mute @pessoa · ${p}unmute @pessoa`,
-      `${p}rebaixar @pessoa`,
-      `${p}warn @pessoa · ${p}unwarn @pessoa`,
-      `${p}only-admin 1/0`,
-    ]),
-    block("☆ FILTROS E AVISOS", [
-      `${p}anti-link 1/0 · ${p}anti-call 1/0`,
-      `${p}anti-image 1/0 · ${p}anti-video 1/0`,
-      `${p}welcome 1/0 · ${p}exit 1/0`,
-      `${p}hide-tag texto · ${p}link-grupo`,
-    ]),
-  ],
-  dono: [
-    "˚  ⋆｡˚ ☆  *DONO*  ☆ ˚｡⋆  ˚",
-    block("★ CONTROLE", [
-      `${p}on — ligar no grupo`,
-      `${p}off — desligar no grupo`,
-      `${p}antinuke 1/0`,
-      `${p}get-group-id`,
-    ]),
-    block("✦ CARGOS", [
-      `${p}promover @pessoa`,
-      `${p}ban @pessoa`,
-    ]),
-    block("☆ DO SEU JEITO", [
-      `${p}set-menu-image`,
-      "↳ responda à imagem do banner",
-      `${p}set-spider-api-token token`,
-      "↳ configure o token só no privado",
-    ]),
-  ],
-  figurinhas: [
-    "˚  ⋆｡˚ ☆  *FIGURINHAS*  ☆ ˚｡⋆  ˚",
-    block("★ TK", [
-      "Responda a uma figurinha",
-      "e mande só *tk*, sem prefixo.",
-      "O pacote fica com seu nome.",
-      "A imagem e a animação continuam.",
-    ]),
-    block("✦ CRIAR E CONVERTER", [
-      `${p}fig · ${p}sticker — imagem ou vídeo`,
-      "Pacote: nome de quem pediu",
-      `Autor: ${BOT_EMOJI} ${BOT_NAME}`,
-      `${p}to-image — figurinha em imagem`,
-      `${p}to-gif — figurinha em GIF`,
-      `${p}ttp texto · ${p}attp texto`,
-    ]),
-    block("☆ AUTOMÁTICO", [
-      `${p}auto-sticker 1/0`,
-      "↳ configuração de administração",
-    ]),
-  ],
-};
+export function menuIntro({ groupActive = true } = {}) {
+  return [PAVUNA_HEADER,
+    `${BOT_EMOJI} ▸ ${toSmallCaps("prefixo")}: *${PREFIX}*`,
+    `${BOT_EMOJI} ▸ ${toSmallCaps("grupo")}: *${groupActive ? "on" : "off"}* ${groupActive ? "✅" : "⛔"}`,
+    `${BOT_EMOJI} ▸ ${toSmallCaps("bot")}: *${BOT_NAME.toLowerCase()}*`,
+  ].join("\n");
+}
 
-export function menuMessage(section = "principal") {
-  const body = menus[section] || menus.principal;
-  const footer = section === "principal"
-    ? `${p}menuadm · ${p}menudono · ${p}menufig`
-    : `${p}menu — voltar`;
-  return [PAVUNA_HEADER, ...body, `✧ *${footer}*`, "      ☆  ·  ✦  ·  ☆"].join("\n\n");
+export function menuMessage(type = "principal", context = {}) {
+  const menus = {
+    principal: [
+      `*${toSmallCaps("selecione uma categoria")}*`,
+      section("menus", [
+        command("menuadm"), command("menudono"), command("menufig"),
+        command("menudl"), command("menubn"), command("menuia"),
+        command("menuutil"), command("noprefix"), command("comandos"),
+      ]),
+    ],
+    admin: [
+      section("administracao", [
+        command("abrir"), command("fechar"), command("delete"),
+        command("mute", "@pessoa"), command("unmute", "@pessoa"),
+        command("rebaixar", "@pessoa"), command("warn", "@pessoa"),
+        command("unwarn", "@pessoa"), command("only-admin", "1/0"),
+        command("totag", toSmallCaps("aviso")), command("link-grupo"),
+      ]),
+      section("filtros e avisos", [
+        command("anti-link", "1/0"), command("anti-call", "1/0"),
+        command("anti-image", "1/0"), command("anti-video", "1/0"),
+        command("welcome", "1/0"), command("exit", "1/0"),
+      ]),
+    ],
+    dono: [
+      section("dono", [
+        command("on"), command("off"), command("antinuke", "1/0"),
+        command("promover", "@pessoa"), command("ban", "@pessoa"),
+        command("get-group-id"), command("set-menu-image"),
+        command("set-spider-api-token", toSmallCaps("token no privado")),
+      ]),
+    ],
+    figurinhas: [
+      section("figurinhas", [
+        command("fig"), command("sticker"), command("to-image"), command("to-gif"),
+        command("ttp", toSmallCaps("texto")), command("attp", toSmallCaps("texto")),
+        command("brat", toSmallCaps("texto")), command("bratvid", toSmallCaps("texto")),
+        command("rename", toSmallCaps("pacote / autor")), command("auto-sticker", "1/0"),
+        bare("tk", "responda a figurinha"),
+      ]),
+      `✰ *${toSmallCaps("fig")}:* ${toSmallCaps("pacote com seu nome; autor")} ${BOT_EMOJI} ${BOT_NAME.toLowerCase()}`,
+      `✰ *tk:* ${toSmallCaps("seu nome no pacote, autor vazio")}`,
+    ],
+    downloads: [
+      section("downloads", [
+        command("play-audio", toSmallCaps("busca")), command("play-video", toSmallCaps("busca")),
+        command("yt-mp3", "url"), command("yt-mp4", "url"),
+        command("tik-tok", "url"), command("tik-tok-audio", "url"),
+        command("instagram", "url"), command("facebook", "url"),
+        command("x-twitter", "url"), command("pinterest", toSmallCaps("busca")),
+        command("gerar-link"),
+      ]),
+    ],
+    brincadeiras: [
+      section("brincadeiras", [
+        command("dado"), command("abracar", "@pessoa"), command("beijar", "@pessoa"),
+        command("tapa", "@pessoa"), command("socar", "@pessoa"), command("lutar", "@pessoa"),
+        command("jantar", "@pessoa"), command("matar", "@pessoa"),
+      ]),
+    ],
+    ia: [
+      section("inteligencia artificial", [
+        command("gpt-5-mini", toSmallCaps("pergunta")), command("gemini", toSmallCaps("pergunta")),
+        command("deepseek", toSmallCaps("pergunta")), command("flux", toSmallCaps("descricao")),
+        command("ia-sticker", toSmallCaps("descricao")), command("tts", toSmallCaps("texto")),
+      ]),
+    ],
+    utilidades: [
+      section("infos e utilidades", [
+        command("ping"), command("perfil"), command("info", toSmallCaps("comando")),
+        command("meu-lid"), command("cep", toSmallCaps("numero")), command("yt-search", toSmallCaps("busca")),
+        command("transcrever"), command("to-mp3"), command("suporte", toSmallCaps("pergunta")),
+      ]),
+    ],
+    atalhos: [
+      section("sem prefixo", [
+        bare("a", "abrir grupo"), bare("f", "fechar grupo"), bare("d", "apagar na resposta"),
+        bare("l", "link com botao de copiar"), bare("t", "marcar todos sem listar nomes"),
+        bare("tk", "reutilizar figurinha"),
+      ]),
+      `✰ ${toSmallCaps("a, f, d, l e t sao de administracao; tk e de membros.")}`,
+    ],
+  };
+  const body = menus[type] || menus.principal;
+  const back = type === "principal" ? "" : `║╎⊹ ࣪ ˖ ✰ ▸ ${command("menu", toSmallCaps("voltar"))}`;
+  return [menuIntro(context), ...body, back, `╚═━═━═━ *${BOT_NAME.toLowerCase()}* ━═━═━✰`]
+    .filter(Boolean).join("\n\n");
 }

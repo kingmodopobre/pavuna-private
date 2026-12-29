@@ -1,4 +1,4 @@
-# ✦ Pavuna Private ✦
+# ✰ pavuna private ✰
 
 ## Guia de comandos
 
@@ -12,9 +12,10 @@
 | `f` | Fecha o grupo para que só administradores enviem mensagens. |
 | `d` | Apaga a mensagem à qual você respondeu. |
 | `l` | Envia o link do grupo com botão para copiar. |
+| `t` | Menciona os participantes sem exibir a lista de nomes. Pode responder a um texto para usá-lo como aviso. |
 | `tk` | Responda a uma figurinha para reutilizá-la com seu nome no pacote, sem prefixo. |
 
-`a`, `f`, `d` e `l` são atalhos de **administração**. Use a letra exata, minúscula e sozinha. Para `d`, responda à mensagem e envie só a letra. O atalho `tk` é de **membros**: responda à figurinha e mande só `tk`. Também aceita `TK` e espaços antes ou depois. `,tk`, `$tk` e `$roubo` continuam disponíveis.
+`a`, `f`, `d`, `l` e `t` são atalhos de **administração**. Use a letra exata, minúscula e sozinha. Para `d`, responda à mensagem e envie só a letra. Para `t`, responda a um texto para usá-lo como aviso, ou envie `t` sozinho. O atalho `tk` é de **membros**: responda à figurinha e mande só `tk`. Também aceita `TK` e espaços antes ou depois. `,tk`, `$tk` e `$roubo` continuam disponíveis.
 
 ### Ativação do dono
 
@@ -58,7 +59,7 @@ Se a ativação ficar sem resposta, envie `$meu-lid` no privado do bot pela cont
 | `$unwarn @pessoa [/ list ou número]` | `perdoaradvertência`, `perdoaradvt`, `removeradvertencia`, `advtremove` | Retira a última advertência válida ou a numerada. Use `list` para ver as válidas. |
 | `$warn-reactivate @pessoa [/ list ou número]` | `reativarwarn`, `reativaradvertencia`, `reativaradvt` | Reativa a última advertência revogada ou a numerada. Use `list` para ver as revogadas. |
 | `$only-admin <1/0>` | `only-adm`, `only-administrator`, `only-administrators`, `only-admins`, `so-adm`, `so-admin`, `so-administrador`, `so-administradores`, `so-admins` | Limita a execução de comandos a administradores. |
-| `$hide-tag [texto]` | `to-tag`, `marcar`, `marca`, `tag-all` | Envia um aviso mencionando os participantes do grupo. |
+| `$hide-tag [texto]` ou `t` sozinho | `to-tag`, `totag`, `t`, `marcar`, `marca`, `tag-all`, `tagall` | Envia um aviso com menções ocultas, sem listar nomes. Sem texto próprio, usa o texto respondido ou um aviso padrão. |
 | `$set-name <nome>` | `set-group-name`, `mudar-nome-grupo`, `nome-grupo` | Altera o nome do grupo. |
 | `$link-grupo` ou `l` sozinho | `link-gp` | Envia o convite com botão **Copiar link** e o endereço visível. Se o envio do botão falhar, envia o convite em texto. |
 | `$limpar-chat` | `clean-chat`, `clean`, `clear-chat`, `clear`, `lc`, `limpa-chat`, `limpa`, `limpar` | Envia um separador no chat. As mensagens anteriores continuam no histórico. |
@@ -83,9 +84,16 @@ Se a ativação ficar sem resposta, envie `$meu-lid` no privado do bot pela cont
 | `$menuadm` | `menuadmin` | Abre o menu de administração. |
 | `$menudono` | `menuowner` | Mostra os comandos do dono. A execução deles continua exigindo o dono ativado. |
 | `$menufig` | `menufigurinhas` | Abre o menu de figurinhas. |
+| `$menudl` | `menudownloads` | Abre a categoria de downloads. |
+| `$menubn` | `menubrincadeiras` | Abre a categoria de brincadeiras. |
+| `$menuia` | | Abre a categoria de inteligência artificial. |
+| `$menuutil` | `menuutils` | Abre a categoria de informações e utilidades. |
+| `$noprefix` | | Mostra os atalhos que funcionam sem prefixo. |
 | `$comandos` | `catalogo` | Envia este guia como documento. |
 
 Os menus e o catálogo exigem cargo de administrador no grupo ou acesso de dono ativado. `tk` e `$fig` continuam sendo comandos de membros.
+
+Os menus usam letras estilizadas. É possível copiar `$ᴍᴇɴᴜᴀᴅᴍ` e outros comandos desse menu e enviá-los normalmente. Os atalhos sem prefixo continuam sendo letras comuns: `a`, `f`, `d`, `l`, `t` e `tk`.
 
 ### Filtros do grupo
 

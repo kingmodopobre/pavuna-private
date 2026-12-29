@@ -14,12 +14,14 @@ import { pathToFileURL } from "node:url";
 import { ASSETS_DIR, COMMANDS_DIR, PREFIX, TEMP_DIR } from "../config.js";
 import { errorLog } from "./logger.js";
 import { normalizeUserJid } from "./participantIdentity.js";
+import { fromSmallCaps } from "./styledText.js";
 
 const bareGroupCommands = new Map([
   ["a", "abrir"],
   ["f", "fechar"],
   ["d", "delete"],
   ["l", "linkgrupo"],
+  ["t", "hidetag"],
   ["tk", "tk"],
   [",tk", "tk"],
 ]);
@@ -157,7 +159,7 @@ export function splitByCharacters(str, characters) {
 
 export function formatCommand(text) {
   return onlyLettersAndNumbers(
-    removeAccentsAndSpecialCharacters(text.toLocaleLowerCase().trim()),
+    removeAccentsAndSpecialCharacters(fromSmallCaps(text).toLocaleLowerCase().trim()),
   );
 }
 

@@ -10,9 +10,8 @@ export function getMenuBannerPath() {
 }
 export const AVATAR_PATH = path.join(ASSETS_DIR, "images", "pavuna-private-avatar.jpg");
 export const PAVUNA_HEADER = [
-  "╭━━━ ⋆｡˚ ✧ ˚｡⋆ ━━━╮",
-  "     ✦ *" + BOT_NAME.toUpperCase() + "* ✦",
-  "╰━━━ ∘⋆ ☆ ⋆∘ ━━━╯",
+  "╔═━✰『 *" + BOT_NAME.toLowerCase() + "* 』═━✰",
+  "╚═━══━✰",
 ].join("\n");
 
 const socketBranding = Symbol("pavuna-message-branding");
@@ -44,9 +43,10 @@ export function formatPavunaMessage(text) {
     return alreadyFramed ? formatted : formatted ? `┃ ${formatted}` : "┃";
   });
   const content = alreadyFramed ? lines.join("\n") : [
-    "╭━━〔 ✧ 〕━━━━━━",
+    "║╭━━━━──────━━━━╮",
     ...lines,
-    "╰━━━━ ⋆ ☆ ⋆ ━━━",
+    "║╰━━━━──────━━━━╯",
+    "╚═━═━═━ *" + BOT_NAME.toLowerCase() + "* ━═━═━✰",
   ].join("\n");
   return PAVUNA_HEADER + "\n\n" + content;
 }

@@ -19,8 +19,12 @@ Adicione o bot ao grupo como administrador e envie $menu.
 
 Menus e catalogo sao de administracao do grupo: $menu, $menuadm,
 $menudono, $menufig e $comandos. O dono ativado tambem tem acesso.
+Outras categorias: $menudl, $menubn, $menuia, $menuutil e $noprefix.
+O texto dos menus usa pavuna private em minusculas e letras estilizadas.
 Admin pode enviar l sozinho para receber o convite com botao Copiar link.
 O bot tambem precisa ser administrador para consultar o convite.
+Admin pode enviar t sozinho para mencionar todos sem mostrar uma lista.
+Respondendo a um texto com t, o aviso usa esse texto. Tambem aceita $totag aviso.
 No $fig, o pacote tem o nome de quem pediu e o autor e 🎈 Pavuna Private.
 O tk continua sem prefixo, com o nome de quem pediu e autor vazio.
 

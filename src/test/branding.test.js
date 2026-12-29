@@ -5,7 +5,7 @@ import { decorateOutgoingContent, formatPavunaMessage, installMessageBranding, P
 test("ordinary messages and captions receive one decorated header with bold text", () => {
   const formatted = formatPavunaMessage("Bot ativado no grupo!");
   assert(formatted.includes("*Bot ativado no grupo!*"));
-  assert(formatted.includes("✦"));
+  assert(/[✰✦☆]/u.test(formatted));
   assert.equal(formatPavunaMessage(formatted), formatted);
   assert.equal(formatted.split(PAVUNA_HEADER).length - 1, 1);
   const image = Buffer.from("test-image");

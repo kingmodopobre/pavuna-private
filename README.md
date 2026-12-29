@@ -1,10 +1,12 @@
-# ✦ Pavuna Private
+# ✰ pavuna private
 
 ![Banner da Pavuna Private](./assets/images/pavuna-private-banner.jpg)
 
 **Bot de moderação e utilidades para grupos de WhatsApp.** O prefixo é **`$`**. Use **`$menu`** para abrir o menu e **`$comandos`** para receber o [catálogo completo](./COMANDOS.md).
 
-O banner e o avatar originais, com o balão vermelho, são o padrão. Os textos usam molduras, estrelas e negrito. `$menu`, `$menuadm`, `$menudono`, `$menufig` e `$comandos`, incluindo seus aliases, são comandos de administração do grupo; o dono ativado também tem acesso. Uma imagem sua definida por `$set-menu-image` continua tendo prioridade.
+O banner e o avatar originais, com o balão vermelho, são o padrão. Os textos usam molduras, estrelas e negrito. `$menu`, suas categorias e `$comandos`, incluindo seus aliases, são comandos de administração do grupo; o dono ativado também tem acesso. Uma imagem sua definida por `$set-menu-image` continua tendo prioridade.
+
+O menu segue o estilo `╔═━✰『 ᴍᴇɴᴜs 』`, com letras pequenas e assinatura **pavuna private** em minúsculas. As categorias são `$menuadm`, `$menudono`, `$menufig`, `$menudl`, `$menubn`, `$menuia`, `$menuutil` e `$noprefix`. Os comandos com letras estilizadas também podem ser copiados e enviados ao bot. O prefixo continua sendo `$`. O campo `grupo: on/off` reflete a ativação do bot naquele grupo.
 
 A identidade também aparece nas respostas de comandos, avisos, boas-vindas, saídas e legendas. Links, menções e blocos de código são preservados; a decoração não altera os metadados das figurinhas nem o conteúdo copiado pelos botões.
 
@@ -90,6 +92,7 @@ Cadastre a nova conta e envie **`king private`** no privado do bot a partir dela
 
 - **`a`** abre o grupo, **`f`** fecha e **`d`** apaga a mensagem à qual responde. Envie uma letra minúscula sozinha.
 - **`l`**, sozinho, envia o convite do grupo com botão **Copiar link**. É de administração e o bot também precisa ser administrador para consultar o convite. O endereço acompanha a mensagem; se o envio interativo falhar, ele é enviado em texto. A exibição do botão depende do aplicativo do WhatsApp.
+- **`t`**, sozinho, menciona todos em uma mensagem sem imprimir a lista de nomes. É de administração. Se responder a um texto com `t`, esse texto vira o aviso; também pode usar `$totag seu aviso`.
 - **`$antinuke 1`** ativa a proteção de cargos do grupo. Consulte [as regras de moderação e os aliases](./COMANDOS.md).
 - **`$mute`** apaga novas mensagens recebidas da pessoa enquanto durar o mute. **`$unmute`** libera o envio.
 - **`tk`**, sem prefixo, reutiliza a figurinha respondida com seu nome de exibição no WhatsApp no pacote. Responda à figurinha no grupo e mande só `tk`. Os aliases `,tk`, `$tk` e `$roubo` continuam disponíveis.
