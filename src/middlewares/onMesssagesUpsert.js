@@ -6,6 +6,7 @@
  */
 import { WAMessageStubType } from "baileys";
 import ownerIdentityCommand from "../commands/member/meu-lid.js";
+import { handlePrivateGameChoice } from "../fun/games.js";
 import { DEVELOPER_MODE, ONLY_GROUP_ID, PREFIX } from "../config.js";
 import { badMacHandler } from "../utils/badMacHandler.js";
 import { checkIfMemberIsMuted } from "../utils/database.js";
@@ -70,6 +71,10 @@ export async function onMessagesUpsert({
           key.fromMe ||
           !normalizeUserJid(key.remoteJid)
         ) {
+          continue;
+        }
+
+        if (await handlePrivateGameChoice(socket, commandMessage)) {
           continue;
         }
 

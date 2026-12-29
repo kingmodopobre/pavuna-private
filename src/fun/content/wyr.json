@@ -1,0 +1,702 @@
+[
+  {
+    "question": "Você prefere viajar de trem ou viajar de barco?",
+    "options": [
+      "viajar de trem",
+      "viajar de barco"
+    ]
+  },
+  {
+    "question": "Você prefere praia vazia ou cachoeira tranquila?",
+    "options": [
+      "praia vazia",
+      "cachoeira tranquila"
+    ]
+  },
+  {
+    "question": "Você prefere frio com cobertor ou calor com piscina?",
+    "options": [
+      "frio com cobertor",
+      "calor com piscina"
+    ]
+  },
+  {
+    "question": "Você prefere pizza de massa fina ou pizza de massa grossa?",
+    "options": [
+      "pizza de massa fina",
+      "pizza de massa grossa"
+    ]
+  },
+  {
+    "question": "Você prefere café da manhã caprichado ou jantar especial?",
+    "options": [
+      "café da manhã caprichado",
+      "jantar especial"
+    ]
+  },
+  {
+    "question": "Você prefere filme no cinema ou filme em casa?",
+    "options": [
+      "filme no cinema",
+      "filme em casa"
+    ]
+  },
+  {
+    "question": "Você prefere livro de papel ou livro digital?",
+    "options": [
+      "livro de papel",
+      "livro digital"
+    ]
+  },
+  {
+    "question": "Você prefere mensagem de texto ou mensagem de voz?",
+    "options": [
+      "mensagem de texto",
+      "mensagem de voz"
+    ]
+  },
+  {
+    "question": "Você prefere uma casa na montanha ou uma casa perto do mar?",
+    "options": [
+      "uma casa na montanha",
+      "uma casa perto do mar"
+    ]
+  },
+  {
+    "question": "Você prefere aprender culinária ou aprender fotografia?",
+    "options": [
+      "aprender culinária",
+      "aprender fotografia"
+    ]
+  },
+  {
+    "question": "Você prefere andar de bicicleta ou caminhar no parque?",
+    "options": [
+      "andar de bicicleta",
+      "caminhar no parque"
+    ]
+  },
+  {
+    "question": "Você prefere uma noite de jogos ou uma tarde de piquenique?",
+    "options": [
+      "uma noite de jogos",
+      "uma tarde de piquenique"
+    ]
+  },
+  {
+    "question": "Você prefere bolo de chocolate ou bolo de cenoura?",
+    "options": [
+      "bolo de chocolate",
+      "bolo de cenoura"
+    ]
+  },
+  {
+    "question": "Você prefere suco de laranja ou suco de maracujá?",
+    "options": [
+      "suco de laranja",
+      "suco de maracujá"
+    ]
+  },
+  {
+    "question": "Você prefere uma viagem planejada ou uma viagem improvisada?",
+    "options": [
+      "uma viagem planejada",
+      "uma viagem improvisada"
+    ]
+  },
+  {
+    "question": "Você prefere um jardim florido ou uma horta de temperos?",
+    "options": [
+      "um jardim florido",
+      "uma horta de temperos"
+    ]
+  },
+  {
+    "question": "Você prefere cozinhar em casa ou conhecer um restaurante?",
+    "options": [
+      "cozinhar em casa",
+      "conhecer um restaurante"
+    ]
+  },
+  {
+    "question": "Você prefere acordar cedo ou dormir tarde?",
+    "options": [
+      "acordar cedo",
+      "dormir tarde"
+    ]
+  },
+  {
+    "question": "Você prefere visitar um museu ou visitar um aquário?",
+    "options": [
+      "visitar um museu",
+      "visitar um aquário"
+    ]
+  },
+  {
+    "question": "Você prefere montar um quebra-cabeça ou jogar cartas?",
+    "options": [
+      "montar um quebra-cabeça",
+      "jogar cartas"
+    ]
+  },
+  {
+    "question": "Você prefere ter muita organização ou ter muita criatividade?",
+    "options": [
+      "ter muita organização",
+      "ter muita criatividade"
+    ]
+  },
+  {
+    "question": "Você prefere aprender astronomia ou aprender oceanografia?",
+    "options": [
+      "aprender astronomia",
+      "aprender oceanografia"
+    ]
+  },
+  {
+    "question": "Você prefere explorar uma cidade histórica ou explorar uma trilha sinalizada?",
+    "options": [
+      "explorar uma cidade histórica",
+      "explorar uma trilha sinalizada"
+    ]
+  },
+  {
+    "question": "Você prefere desenhar no papel ou desenhar no tablet?",
+    "options": [
+      "desenhar no papel",
+      "desenhar no tablet"
+    ]
+  },
+  {
+    "question": "Você prefere ter uma biblioteca ou ter uma sala de cinema?",
+    "options": [
+      "ter uma biblioteca",
+      "ter uma sala de cinema"
+    ]
+  },
+  {
+    "question": "Você prefere comida bem apimentada ou comida bem suave?",
+    "options": [
+      "comida bem apimentada",
+      "comida bem suave"
+    ]
+  },
+  {
+    "question": "Você prefere um show ao ar livre ou uma peça de teatro?",
+    "options": [
+      "um show ao ar livre",
+      "uma peça de teatro"
+    ]
+  },
+  {
+    "question": "Você prefere um dia sem trânsito ou um dia sem filas?",
+    "options": [
+      "um dia sem trânsito",
+      "um dia sem filas"
+    ]
+  },
+  {
+    "question": "Você prefere férias longas em um lugar ou férias curtas em vários lugares?",
+    "options": [
+      "férias longas em um lugar",
+      "férias curtas em vários lugares"
+    ]
+  },
+  {
+    "question": "Você prefere visitar o passado ou conhecer o futuro?",
+    "options": [
+      "visitar o passado",
+      "conhecer o futuro"
+    ]
+  },
+  {
+    "question": "Você prefere um robô faxineiro ou um robô cozinheiro?",
+    "options": [
+      "um robô faxineiro",
+      "um robô cozinheiro"
+    ]
+  },
+  {
+    "question": "Você prefere uma mochila que não pesa ou um celular que nunca descarrega?",
+    "options": [
+      "uma mochila que não pesa",
+      "um celular que nunca descarrega"
+    ]
+  },
+  {
+    "question": "Você prefere decorar nomes facilmente ou decorar caminhos facilmente?",
+    "options": [
+      "decorar nomes facilmente",
+      "decorar caminhos facilmente"
+    ]
+  },
+  {
+    "question": "Você prefere falar com animais ou entender todas as línguas?",
+    "options": [
+      "falar com animais",
+      "entender todas as línguas"
+    ]
+  },
+  {
+    "question": "Você prefere viajar ao espaço ou explorar o fundo do mar?",
+    "options": [
+      "viajar ao espaço",
+      "explorar o fundo do mar"
+    ]
+  },
+  {
+    "question": "Você prefere ser ótimo em esportes ou ser ótimo em música?",
+    "options": [
+      "ser ótimo em esportes",
+      "ser ótimo em música"
+    ]
+  },
+  {
+    "question": "Você prefere um almoço com a família ou um encontro com amigos?",
+    "options": [
+      "um almoço com a família",
+      "um encontro com amigos"
+    ]
+  },
+  {
+    "question": "Você prefere aprender a nadar ou aprender a patinar?",
+    "options": [
+      "aprender a nadar",
+      "aprender a patinar"
+    ]
+  },
+  {
+    "question": "Você prefere comédia ou aventura?",
+    "options": [
+      "comédia",
+      "aventura"
+    ]
+  },
+  {
+    "question": "Você prefere um gato tranquilo ou um cachorro brincalhão?",
+    "options": [
+      "um gato tranquilo",
+      "um cachorro brincalhão"
+    ]
+  },
+  {
+    "question": "Você prefere uma varanda grande ou uma cozinha grande?",
+    "options": [
+      "uma varanda grande",
+      "uma cozinha grande"
+    ]
+  },
+  {
+    "question": "Você prefere sorvete no copinho ou sorvete na casquinha?",
+    "options": [
+      "sorvete no copinho",
+      "sorvete na casquinha"
+    ]
+  },
+  {
+    "question": "Você prefere pipoca salgada ou pipoca doce?",
+    "options": [
+      "pipoca salgada",
+      "pipoca doce"
+    ]
+  },
+  {
+    "question": "Você prefere pão de queijo ou coxinha?",
+    "options": [
+      "pão de queijo",
+      "coxinha"
+    ]
+  },
+  {
+    "question": "Você prefere açaí com banana ou salada de frutas?",
+    "options": [
+      "açaí com banana",
+      "salada de frutas"
+    ]
+  },
+  {
+    "question": "Você prefere um pôr do sol ou um nascer do sol?",
+    "options": [
+      "um pôr do sol",
+      "um nascer do sol"
+    ]
+  },
+  {
+    "question": "Você prefere um domingo chuvoso ou um sábado ensolarado?",
+    "options": [
+      "um domingo chuvoso",
+      "um sábado ensolarado"
+    ]
+  },
+  {
+    "question": "Você prefere fazer cerâmica ou fazer jardinagem?",
+    "options": [
+      "fazer cerâmica",
+      "fazer jardinagem"
+    ]
+  },
+  {
+    "question": "Você prefere ter memória excelente ou ter concentração excelente?",
+    "options": [
+      "ter memória excelente",
+      "ter concentração excelente"
+    ]
+  },
+  {
+    "question": "Você prefere dirigir com calma ou ir de transporte público confortável?",
+    "options": [
+      "dirigir com calma",
+      "ir de transporte público confortável"
+    ]
+  },
+  {
+    "question": "Você prefere uma rede na varanda ou uma poltrona na sala?",
+    "options": [
+      "uma rede na varanda",
+      "uma poltrona na sala"
+    ]
+  },
+  {
+    "question": "Você prefere um mapa antigo ou um telescópio moderno?",
+    "options": [
+      "um mapa antigo",
+      "um telescópio moderno"
+    ]
+  },
+  {
+    "question": "Você prefere um festival de comida ou uma feira de livros?",
+    "options": [
+      "um festival de comida",
+      "uma feira de livros"
+    ]
+  },
+  {
+    "question": "Você prefere fazer um curso presencial ou fazer um curso em casa?",
+    "options": [
+      "fazer um curso presencial",
+      "fazer um curso em casa"
+    ]
+  },
+  {
+    "question": "Você prefere um relógio de parede ou um relógio de pulso?",
+    "options": [
+      "um relógio de parede",
+      "um relógio de pulso"
+    ]
+  },
+  {
+    "question": "Você prefere um quarto colorido ou um quarto minimalista?",
+    "options": [
+      "um quarto colorido",
+      "um quarto minimalista"
+    ]
+  },
+  {
+    "question": "Você prefere um mercado de rua ou um mercado coberto?",
+    "options": [
+      "um mercado de rua",
+      "um mercado coberto"
+    ]
+  },
+  {
+    "question": "Você prefere um castelo histórico ou um observatório astronômico?",
+    "options": [
+      "um castelo histórico",
+      "um observatório astronômico"
+    ]
+  },
+  {
+    "question": "Você prefere uma câmera instantânea ou uma câmera de ação?",
+    "options": [
+      "uma câmera instantânea",
+      "uma câmera de ação"
+    ]
+  },
+  {
+    "question": "Você prefere uma mesa de pingue-pongue ou uma mesa de sinuca?",
+    "options": [
+      "uma mesa de pingue-pongue",
+      "uma mesa de sinuca"
+    ]
+  },
+  {
+    "question": "Você prefere comprar ingredientes frescos ou ter uma horta em casa?",
+    "options": [
+      "comprar ingredientes frescos",
+      "ter uma horta em casa"
+    ]
+  },
+  {
+    "question": "Você prefere um chocolate amargo ou um chocolate ao leite?",
+    "options": [
+      "um chocolate amargo",
+      "um chocolate ao leite"
+    ]
+  },
+  {
+    "question": "Você prefere aprender primeiros socorros ou aprender orientação por mapas?",
+    "options": [
+      "aprender primeiros socorros",
+      "aprender orientação por mapas"
+    ]
+  },
+  {
+    "question": "Você prefere construir uma maquete ou programar um jogo simples?",
+    "options": [
+      "construir uma maquete",
+      "programar um jogo simples"
+    ]
+  },
+  {
+    "question": "Você prefere um passeio de teleférico ou um passeio de trem turístico?",
+    "options": [
+      "um passeio de teleférico",
+      "um passeio de trem turístico"
+    ]
+  },
+  {
+    "question": "Você prefere ter uma coleção de pedras ou ter uma coleção de cartões-postais?",
+    "options": [
+      "ter uma coleção de pedras",
+      "ter uma coleção de cartões-postais"
+    ]
+  },
+  {
+    "question": "Você prefere um banho morno ou um banho fresco?",
+    "options": [
+      "um banho morno",
+      "um banho fresco"
+    ]
+  },
+  {
+    "question": "Você prefere fazer uma caminhada curta todo dia ou fazer uma caminhada longa no fim de semana?",
+    "options": [
+      "fazer uma caminhada curta todo dia",
+      "fazer uma caminhada longa no fim de semana"
+    ]
+  },
+  {
+    "question": "Você prefere um sofá gigante ou uma cama gigante?",
+    "options": [
+      "um sofá gigante",
+      "uma cama gigante"
+    ]
+  },
+  {
+    "question": "Você prefere uma tarde sem notificações ou uma manhã sem despertador?",
+    "options": [
+      "uma tarde sem notificações",
+      "uma manhã sem despertador"
+    ]
+  },
+  {
+    "question": "Você prefere escrever uma história ou ilustrar uma história?",
+    "options": [
+      "escrever uma história",
+      "ilustrar uma história"
+    ]
+  },
+  {
+    "question": "Você prefere um livro de mistério ou um livro de fantasia?",
+    "options": [
+      "um livro de mistério",
+      "um livro de fantasia"
+    ]
+  },
+  {
+    "question": "Você prefere um cachorro-quente ou um hambúrguer caseiro?",
+    "options": [
+      "um cachorro-quente",
+      "um hambúrguer caseiro"
+    ]
+  },
+  {
+    "question": "Você prefere uma tapioca salgada ou uma tapioca doce?",
+    "options": [
+      "uma tapioca salgada",
+      "uma tapioca doce"
+    ]
+  },
+  {
+    "question": "Você prefere arroz soltinho ou risoto cremoso?",
+    "options": [
+      "arroz soltinho",
+      "risoto cremoso"
+    ]
+  },
+  {
+    "question": "Você prefere trabalhar com plantas ou trabalhar com animais?",
+    "options": [
+      "trabalhar com plantas",
+      "trabalhar com animais"
+    ]
+  },
+  {
+    "question": "Você prefere conhecer uma ilha ou conhecer um deserto?",
+    "options": [
+      "conhecer uma ilha",
+      "conhecer um deserto"
+    ]
+  },
+  {
+    "question": "Você prefere uma noite estrelada ou uma noite de lua cheia?",
+    "options": [
+      "uma noite estrelada",
+      "uma noite de lua cheia"
+    ]
+  },
+  {
+    "question": "Você prefere um lago calmo ou um rio de águas claras?",
+    "options": [
+      "um lago calmo",
+      "um rio de águas claras"
+    ]
+  },
+  {
+    "question": "Você prefere um tênis confortável ou uma mochila resistente?",
+    "options": [
+      "um tênis confortável",
+      "uma mochila resistente"
+    ]
+  },
+  {
+    "question": "Você prefere uma agenda de papel ou uma agenda no celular?",
+    "options": [
+      "uma agenda de papel",
+      "uma agenda no celular"
+    ]
+  },
+  {
+    "question": "Você prefere um feriado na segunda ou um feriado na sexta?",
+    "options": [
+      "um feriado na segunda",
+      "um feriado na sexta"
+    ]
+  },
+  {
+    "question": "Você prefere aprender xadrez ou aprender dominó?",
+    "options": [
+      "aprender xadrez",
+      "aprender dominó"
+    ]
+  },
+  {
+    "question": "Você prefere um sapato que não molha ou um guarda-chuva que não vira?",
+    "options": [
+      "um sapato que não molha",
+      "um guarda-chuva que não vira"
+    ]
+  },
+  {
+    "question": "Você prefere uma festa pequena ou uma confraternização grande?",
+    "options": [
+      "uma festa pequena",
+      "uma confraternização grande"
+    ]
+  },
+  {
+    "question": "Você prefere receber uma carta ou receber um desenho?",
+    "options": [
+      "receber uma carta",
+      "receber um desenho"
+    ]
+  },
+  {
+    "question": "Você prefere ganhar uma receita de família ou ganhar um álbum de fotos?",
+    "options": [
+      "ganhar uma receita de família",
+      "ganhar um álbum de fotos"
+    ]
+  },
+  {
+    "question": "Você prefere aprender a fazer pão ou aprender a fazer queijo?",
+    "options": [
+      "aprender a fazer pão",
+      "aprender a fazer queijo"
+    ]
+  },
+  {
+    "question": "Você prefere um cinema com poltronas confortáveis ou um cinema com som perfeito?",
+    "options": [
+      "um cinema com poltronas confortáveis",
+      "um cinema com som perfeito"
+    ]
+  },
+  {
+    "question": "Você prefere ver neve ou ver uma aurora polar?",
+    "options": [
+      "ver neve",
+      "ver uma aurora polar"
+    ]
+  },
+  {
+    "question": "Você prefere um museu de ciência ou um museu de arte?",
+    "options": [
+      "um museu de ciência",
+      "um museu de arte"
+    ]
+  },
+  {
+    "question": "Você prefere uma rua cheia de árvores ou uma praça com fontes?",
+    "options": [
+      "uma rua cheia de árvores",
+      "uma praça com fontes"
+    ]
+  },
+  {
+    "question": "Você prefere uma janela para o jardim ou uma janela para a cidade?",
+    "options": [
+      "uma janela para o jardim",
+      "uma janela para a cidade"
+    ]
+  },
+  {
+    "question": "Você prefere um café com vista ou um almoço com companhia?",
+    "options": [
+      "um café com vista",
+      "um almoço com companhia"
+    ]
+  },
+  {
+    "question": "Você prefere aprender um truque de mágica ou aprender malabarismo?",
+    "options": [
+      "aprender um truque de mágica",
+      "aprender malabarismo"
+    ]
+  },
+  {
+    "question": "Você prefere montar um móvel ou consertar uma bicicleta?",
+    "options": [
+      "montar um móvel",
+      "consertar uma bicicleta"
+    ]
+  },
+  {
+    "question": "Você prefere ter muita paciência ou ter muita coragem?",
+    "options": [
+      "ter muita paciência",
+      "ter muita coragem"
+    ]
+  },
+  {
+    "question": "Você prefere fazer um desenho engraçado ou escrever um bilhete bonito?",
+    "options": [
+      "fazer um desenho engraçado",
+      "escrever um bilhete bonito"
+    ]
+  },
+  {
+    "question": "Você prefere ouvir uma história real ou inventar uma aventura?",
+    "options": [
+      "ouvir uma história real",
+      "inventar uma aventura"
+    ]
+  },
+  {
+    "question": "Você prefere um dia para descansar ou um dia para explorar?",
+    "options": [
+      "um dia para descansar",
+      "um dia para explorar"
+    ]
+  }
+]

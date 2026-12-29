@@ -1,0 +1,1202 @@
+[
+  {
+    "word": "capivara",
+    "category": "animais"
+  },
+  {
+    "word": "girafa",
+    "category": "animais"
+  },
+  {
+    "word": "elefante",
+    "category": "animais"
+  },
+  {
+    "word": "jacaré",
+    "category": "animais"
+  },
+  {
+    "word": "tartaruga",
+    "category": "animais"
+  },
+  {
+    "word": "borboleta",
+    "category": "animais"
+  },
+  {
+    "word": "joaninha",
+    "category": "animais"
+  },
+  {
+    "word": "formiga",
+    "category": "animais"
+  },
+  {
+    "word": "abelha",
+    "category": "animais"
+  },
+  {
+    "word": "golfinho",
+    "category": "animais"
+  },
+  {
+    "word": "baleia",
+    "category": "animais"
+  },
+  {
+    "word": "tubarão",
+    "category": "animais"
+  },
+  {
+    "word": "pinguim",
+    "category": "animais"
+  },
+  {
+    "word": "coruja",
+    "category": "animais"
+  },
+  {
+    "word": "tucano",
+    "category": "animais"
+  },
+  {
+    "word": "abacaxi",
+    "category": "frutas"
+  },
+  {
+    "word": "banana",
+    "category": "frutas"
+  },
+  {
+    "word": "laranja",
+    "category": "frutas"
+  },
+  {
+    "word": "maçã",
+    "category": "frutas"
+  },
+  {
+    "word": "uva",
+    "category": "frutas"
+  },
+  {
+    "word": "melancia",
+    "category": "frutas"
+  },
+  {
+    "word": "melão",
+    "category": "frutas"
+  },
+  {
+    "word": "mamão",
+    "category": "frutas"
+  },
+  {
+    "word": "goiaba",
+    "category": "frutas"
+  },
+  {
+    "word": "manga",
+    "category": "frutas"
+  },
+  {
+    "word": "acerola",
+    "category": "frutas"
+  },
+  {
+    "word": "caju",
+    "category": "frutas"
+  },
+  {
+    "word": "jabuticaba",
+    "category": "frutas"
+  },
+  {
+    "word": "pitanga",
+    "category": "frutas"
+  },
+  {
+    "word": "morango",
+    "category": "frutas"
+  },
+  {
+    "word": "panela",
+    "category": "cozinha"
+  },
+  {
+    "word": "frigideira",
+    "category": "cozinha"
+  },
+  {
+    "word": "escumadeira",
+    "category": "cozinha"
+  },
+  {
+    "word": "concha",
+    "category": "cozinha"
+  },
+  {
+    "word": "peneira",
+    "category": "cozinha"
+  },
+  {
+    "word": "escorredor",
+    "category": "cozinha"
+  },
+  {
+    "word": "liquidificador",
+    "category": "cozinha"
+  },
+  {
+    "word": "batedeira",
+    "category": "cozinha"
+  },
+  {
+    "word": "espátula",
+    "category": "cozinha"
+  },
+  {
+    "word": "garfo",
+    "category": "cozinha"
+  },
+  {
+    "word": "colher",
+    "category": "cozinha"
+  },
+  {
+    "word": "faca",
+    "category": "cozinha"
+  },
+  {
+    "word": "prato",
+    "category": "cozinha"
+  },
+  {
+    "word": "copo",
+    "category": "cozinha"
+  },
+  {
+    "word": "xícara",
+    "category": "cozinha"
+  },
+  {
+    "word": "caderno",
+    "category": "escola"
+  },
+  {
+    "word": "lápis",
+    "category": "escola"
+  },
+  {
+    "word": "borracha",
+    "category": "escola"
+  },
+  {
+    "word": "apontador",
+    "category": "escola"
+  },
+  {
+    "word": "régua",
+    "category": "escola"
+  },
+  {
+    "word": "compasso",
+    "category": "escola"
+  },
+  {
+    "word": "esquadro",
+    "category": "escola"
+  },
+  {
+    "word": "mochila",
+    "category": "escola"
+  },
+  {
+    "word": "estojo",
+    "category": "escola"
+  },
+  {
+    "word": "cartolina",
+    "category": "escola"
+  },
+  {
+    "word": "tesoura",
+    "category": "escola"
+  },
+  {
+    "word": "cola",
+    "category": "escola"
+  },
+  {
+    "word": "livro",
+    "category": "escola"
+  },
+  {
+    "word": "dicionário",
+    "category": "escola"
+  },
+  {
+    "word": "lousa",
+    "category": "escola"
+  },
+  {
+    "word": "montanha",
+    "category": "natureza"
+  },
+  {
+    "word": "floresta",
+    "category": "natureza"
+  },
+  {
+    "word": "cachoeira",
+    "category": "natureza"
+  },
+  {
+    "word": "oceano",
+    "category": "natureza"
+  },
+  {
+    "word": "deserto",
+    "category": "natureza"
+  },
+  {
+    "word": "savana",
+    "category": "natureza"
+  },
+  {
+    "word": "pântano",
+    "category": "natureza"
+  },
+  {
+    "word": "manguezal",
+    "category": "natureza"
+  },
+  {
+    "word": "caverna",
+    "category": "natureza"
+  },
+  {
+    "word": "vulcão",
+    "category": "natureza"
+  },
+  {
+    "word": "ilha",
+    "category": "natureza"
+  },
+  {
+    "word": "península",
+    "category": "natureza"
+  },
+  {
+    "word": "lago",
+    "category": "natureza"
+  },
+  {
+    "word": "riacho",
+    "category": "natureza"
+  },
+  {
+    "word": "geleira",
+    "category": "natureza"
+  },
+  {
+    "word": "professor",
+    "category": "profissoes"
+  },
+  {
+    "word": "médico",
+    "category": "profissoes"
+  },
+  {
+    "word": "enfermeiro",
+    "category": "profissoes"
+  },
+  {
+    "word": "bombeiro",
+    "category": "profissoes"
+  },
+  {
+    "word": "cozinheiro",
+    "category": "profissoes"
+  },
+  {
+    "word": "padeiro",
+    "category": "profissoes"
+  },
+  {
+    "word": "pedreiro",
+    "category": "profissoes"
+  },
+  {
+    "word": "carpinteiro",
+    "category": "profissoes"
+  },
+  {
+    "word": "eletricista",
+    "category": "profissoes"
+  },
+  {
+    "word": "jardineiro",
+    "category": "profissoes"
+  },
+  {
+    "word": "dentista",
+    "category": "profissoes"
+  },
+  {
+    "word": "veterinário",
+    "category": "profissoes"
+  },
+  {
+    "word": "arquiteto",
+    "category": "profissoes"
+  },
+  {
+    "word": "fotógrafo",
+    "category": "profissoes"
+  },
+  {
+    "word": "bibliotecário",
+    "category": "profissoes"
+  },
+  {
+    "word": "futebol",
+    "category": "esportes"
+  },
+  {
+    "word": "basquete",
+    "category": "esportes"
+  },
+  {
+    "word": "vôlei",
+    "category": "esportes"
+  },
+  {
+    "word": "tênis",
+    "category": "esportes"
+  },
+  {
+    "word": "natação",
+    "category": "esportes"
+  },
+  {
+    "word": "atletismo",
+    "category": "esportes"
+  },
+  {
+    "word": "ciclismo",
+    "category": "esportes"
+  },
+  {
+    "word": "judô",
+    "category": "esportes"
+  },
+  {
+    "word": "caratê",
+    "category": "esportes"
+  },
+  {
+    "word": "esgrima",
+    "category": "esportes"
+  },
+  {
+    "word": "ginástica",
+    "category": "esportes"
+  },
+  {
+    "word": "handebol",
+    "category": "esportes"
+  },
+  {
+    "word": "surfe",
+    "category": "esportes"
+  },
+  {
+    "word": "skate",
+    "category": "esportes"
+  },
+  {
+    "word": "remo",
+    "category": "esportes"
+  },
+  {
+    "word": "computador",
+    "category": "tecnologia"
+  },
+  {
+    "word": "teclado",
+    "category": "tecnologia"
+  },
+  {
+    "word": "monitor",
+    "category": "tecnologia"
+  },
+  {
+    "word": "impressora",
+    "category": "tecnologia"
+  },
+  {
+    "word": "roteador",
+    "category": "tecnologia"
+  },
+  {
+    "word": "servidor",
+    "category": "tecnologia"
+  },
+  {
+    "word": "aplicativo",
+    "category": "tecnologia"
+  },
+  {
+    "word": "navegador",
+    "category": "tecnologia"
+  },
+  {
+    "word": "processador",
+    "category": "tecnologia"
+  },
+  {
+    "word": "memória",
+    "category": "tecnologia"
+  },
+  {
+    "word": "bateria",
+    "category": "tecnologia"
+  },
+  {
+    "word": "carregador",
+    "category": "tecnologia"
+  },
+  {
+    "word": "antena",
+    "category": "tecnologia"
+  },
+  {
+    "word": "satélite",
+    "category": "tecnologia"
+  },
+  {
+    "word": "algoritmo",
+    "category": "tecnologia"
+  },
+  {
+    "word": "sofá",
+    "category": "casa"
+  },
+  {
+    "word": "poltrona",
+    "category": "casa"
+  },
+  {
+    "word": "cadeira",
+    "category": "casa"
+  },
+  {
+    "word": "mesa",
+    "category": "casa"
+  },
+  {
+    "word": "estante",
+    "category": "casa"
+  },
+  {
+    "word": "armário",
+    "category": "casa"
+  },
+  {
+    "word": "guarda-roupa",
+    "category": "casa"
+  },
+  {
+    "word": "cama",
+    "category": "casa"
+  },
+  {
+    "word": "travesseiro",
+    "category": "casa"
+  },
+  {
+    "word": "cobertor",
+    "category": "casa"
+  },
+  {
+    "word": "cortina",
+    "category": "casa"
+  },
+  {
+    "word": "tapete",
+    "category": "casa"
+  },
+  {
+    "word": "espelho",
+    "category": "casa"
+  },
+  {
+    "word": "abajur",
+    "category": "casa"
+  },
+  {
+    "word": "ventilador",
+    "category": "casa"
+  },
+  {
+    "word": "bicicleta",
+    "category": "transporte"
+  },
+  {
+    "word": "motocicleta",
+    "category": "transporte"
+  },
+  {
+    "word": "automóvel",
+    "category": "transporte"
+  },
+  {
+    "word": "ônibus",
+    "category": "transporte"
+  },
+  {
+    "word": "caminhão",
+    "category": "transporte"
+  },
+  {
+    "word": "trem",
+    "category": "transporte"
+  },
+  {
+    "word": "metrô",
+    "category": "transporte"
+  },
+  {
+    "word": "bonde",
+    "category": "transporte"
+  },
+  {
+    "word": "avião",
+    "category": "transporte"
+  },
+  {
+    "word": "helicóptero",
+    "category": "transporte"
+  },
+  {
+    "word": "foguete",
+    "category": "transporte"
+  },
+  {
+    "word": "navio",
+    "category": "transporte"
+  },
+  {
+    "word": "barco",
+    "category": "transporte"
+  },
+  {
+    "word": "canoa",
+    "category": "transporte"
+  },
+  {
+    "word": "submarino",
+    "category": "transporte"
+  },
+  {
+    "word": "violão",
+    "category": "musica"
+  },
+  {
+    "word": "guitarra",
+    "category": "musica"
+  },
+  {
+    "word": "piano",
+    "category": "musica"
+  },
+  {
+    "word": "flauta",
+    "category": "musica"
+  },
+  {
+    "word": "trompete",
+    "category": "musica"
+  },
+  {
+    "word": "saxofone",
+    "category": "musica"
+  },
+  {
+    "word": "clarinete",
+    "category": "musica"
+  },
+  {
+    "word": "violino",
+    "category": "musica"
+  },
+  {
+    "word": "violoncelo",
+    "category": "musica"
+  },
+  {
+    "word": "harpa",
+    "category": "musica"
+  },
+  {
+    "word": "bateria-musical",
+    "category": "musica"
+  },
+  {
+    "word": "pandeiro",
+    "category": "musica"
+  },
+  {
+    "word": "tambor",
+    "category": "musica"
+  },
+  {
+    "word": "sanfona",
+    "category": "musica"
+  },
+  {
+    "word": "cavaquinho",
+    "category": "musica"
+  },
+  {
+    "word": "cabeça",
+    "category": "corpo"
+  },
+  {
+    "word": "ombro",
+    "category": "corpo"
+  },
+  {
+    "word": "cotovelo",
+    "category": "corpo"
+  },
+  {
+    "word": "punho",
+    "category": "corpo"
+  },
+  {
+    "word": "mão",
+    "category": "corpo"
+  },
+  {
+    "word": "dedo",
+    "category": "corpo"
+  },
+  {
+    "word": "unha",
+    "category": "corpo"
+  },
+  {
+    "word": "pescoço",
+    "category": "corpo"
+  },
+  {
+    "word": "joelho",
+    "category": "corpo"
+  },
+  {
+    "word": "tornozelo",
+    "category": "corpo"
+  },
+  {
+    "word": "calcanhar",
+    "category": "corpo"
+  },
+  {
+    "word": "orelha",
+    "category": "corpo"
+  },
+  {
+    "word": "nariz",
+    "category": "corpo"
+  },
+  {
+    "word": "bochecha",
+    "category": "corpo"
+  },
+  {
+    "word": "sobrancelha",
+    "category": "corpo"
+  },
+  {
+    "word": "camiseta",
+    "category": "roupas"
+  },
+  {
+    "word": "camisa",
+    "category": "roupas"
+  },
+  {
+    "word": "calça",
+    "category": "roupas"
+  },
+  {
+    "word": "bermuda",
+    "category": "roupas"
+  },
+  {
+    "word": "saia",
+    "category": "roupas"
+  },
+  {
+    "word": "vestido",
+    "category": "roupas"
+  },
+  {
+    "word": "casaco",
+    "category": "roupas"
+  },
+  {
+    "word": "jaqueta",
+    "category": "roupas"
+  },
+  {
+    "word": "blusa",
+    "category": "roupas"
+  },
+  {
+    "word": "colete",
+    "category": "roupas"
+  },
+  {
+    "word": "cachecol",
+    "category": "roupas"
+  },
+  {
+    "word": "luva",
+    "category": "roupas"
+  },
+  {
+    "word": "chapéu",
+    "category": "roupas"
+  },
+  {
+    "word": "boné",
+    "category": "roupas"
+  },
+  {
+    "word": "pijama",
+    "category": "roupas"
+  },
+  {
+    "word": "martelo",
+    "category": "ferramentas"
+  },
+  {
+    "word": "serrote",
+    "category": "ferramentas"
+  },
+  {
+    "word": "alicate",
+    "category": "ferramentas"
+  },
+  {
+    "word": "chave-de-fenda",
+    "category": "ferramentas"
+  },
+  {
+    "word": "furadeira",
+    "category": "ferramentas"
+  },
+  {
+    "word": "parafuso",
+    "category": "ferramentas"
+  },
+  {
+    "word": "prego",
+    "category": "ferramentas"
+  },
+  {
+    "word": "trena",
+    "category": "ferramentas"
+  },
+  {
+    "word": "nível",
+    "category": "ferramentas"
+  },
+  {
+    "word": "lixa",
+    "category": "ferramentas"
+  },
+  {
+    "word": "pincel",
+    "category": "ferramentas"
+  },
+  {
+    "word": "rolo",
+    "category": "ferramentas"
+  },
+  {
+    "word": "espátula-de-pintura",
+    "category": "ferramentas"
+  },
+  {
+    "word": "grampo",
+    "category": "ferramentas"
+  },
+  {
+    "word": "formão",
+    "category": "ferramentas"
+  },
+  {
+    "word": "estrela",
+    "category": "ceu"
+  },
+  {
+    "word": "planeta",
+    "category": "ceu"
+  },
+  {
+    "word": "cometa",
+    "category": "ceu"
+  },
+  {
+    "word": "asteroide",
+    "category": "ceu"
+  },
+  {
+    "word": "meteoro",
+    "category": "ceu"
+  },
+  {
+    "word": "galáxia",
+    "category": "ceu"
+  },
+  {
+    "word": "nebulosa",
+    "category": "ceu"
+  },
+  {
+    "word": "constelação",
+    "category": "ceu"
+  },
+  {
+    "word": "lua",
+    "category": "ceu"
+  },
+  {
+    "word": "sol",
+    "category": "ceu"
+  },
+  {
+    "word": "eclipse",
+    "category": "ceu"
+  },
+  {
+    "word": "aurora",
+    "category": "ceu"
+  },
+  {
+    "word": "arco-íris",
+    "category": "ceu"
+  },
+  {
+    "word": "nuvem",
+    "category": "ceu"
+  },
+  {
+    "word": "tempestade",
+    "category": "ceu"
+  },
+  {
+    "word": "cenoura",
+    "category": "legumes"
+  },
+  {
+    "word": "beterraba",
+    "category": "legumes"
+  },
+  {
+    "word": "batata",
+    "category": "legumes"
+  },
+  {
+    "word": "mandioca",
+    "category": "legumes"
+  },
+  {
+    "word": "abóbora",
+    "category": "legumes"
+  },
+  {
+    "word": "abobrinha",
+    "category": "legumes"
+  },
+  {
+    "word": "berinjela",
+    "category": "legumes"
+  },
+  {
+    "word": "pepino",
+    "category": "legumes"
+  },
+  {
+    "word": "tomate",
+    "category": "legumes"
+  },
+  {
+    "word": "pimentão",
+    "category": "legumes"
+  },
+  {
+    "word": "quiabo",
+    "category": "legumes"
+  },
+  {
+    "word": "chuchu",
+    "category": "legumes"
+  },
+  {
+    "word": "rabanete",
+    "category": "legumes"
+  },
+  {
+    "word": "nabo",
+    "category": "legumes"
+  },
+  {
+    "word": "inhame",
+    "category": "legumes"
+  },
+  {
+    "word": "Recife",
+    "category": "cidades"
+  },
+  {
+    "word": "Salvador",
+    "category": "cidades"
+  },
+  {
+    "word": "Fortaleza",
+    "category": "cidades"
+  },
+  {
+    "word": "Manaus",
+    "category": "cidades"
+  },
+  {
+    "word": "Belém",
+    "category": "cidades"
+  },
+  {
+    "word": "Natal",
+    "category": "cidades"
+  },
+  {
+    "word": "Maceió",
+    "category": "cidades"
+  },
+  {
+    "word": "Aracaju",
+    "category": "cidades"
+  },
+  {
+    "word": "Curitiba",
+    "category": "cidades"
+  },
+  {
+    "word": "Florianópolis",
+    "category": "cidades"
+  },
+  {
+    "word": "Vitória",
+    "category": "cidades"
+  },
+  {
+    "word": "Goiânia",
+    "category": "cidades"
+  },
+  {
+    "word": "Cuiabá",
+    "category": "cidades"
+  },
+  {
+    "word": "Macapá",
+    "category": "cidades"
+  },
+  {
+    "word": "Teresina",
+    "category": "cidades"
+  },
+  {
+    "word": "amarelinha",
+    "category": "brincadeiras"
+  },
+  {
+    "word": "esconde-esconde",
+    "category": "brincadeiras"
+  },
+  {
+    "word": "pega-pega",
+    "category": "brincadeiras"
+  },
+  {
+    "word": "dominó",
+    "category": "brincadeiras"
+  },
+  {
+    "word": "xadrez",
+    "category": "brincadeiras"
+  },
+  {
+    "word": "damas",
+    "category": "brincadeiras"
+  },
+  {
+    "word": "peteca",
+    "category": "brincadeiras"
+  },
+  {
+    "word": "boliche",
+    "category": "brincadeiras"
+  },
+  {
+    "word": "pião",
+    "category": "brincadeiras"
+  },
+  {
+    "word": "bilboquê",
+    "category": "brincadeiras"
+  },
+  {
+    "word": "bambolê",
+    "category": "brincadeiras"
+  },
+  {
+    "word": "ioiô",
+    "category": "brincadeiras"
+  },
+  {
+    "word": "pipa",
+    "category": "brincadeiras"
+  },
+  {
+    "word": "quebra-cabeça",
+    "category": "brincadeiras"
+  },
+  {
+    "word": "mímica",
+    "category": "brincadeiras"
+  },
+  {
+    "word": "biblioteca",
+    "category": "lugares"
+  },
+  {
+    "word": "padaria",
+    "category": "lugares"
+  },
+  {
+    "word": "farmácia",
+    "category": "lugares"
+  },
+  {
+    "word": "hospital",
+    "category": "lugares"
+  },
+  {
+    "word": "mercado",
+    "category": "lugares"
+  },
+  {
+    "word": "museu",
+    "category": "lugares"
+  },
+  {
+    "word": "teatro",
+    "category": "lugares"
+  },
+  {
+    "word": "cinema",
+    "category": "lugares"
+  },
+  {
+    "word": "parque",
+    "category": "lugares"
+  },
+  {
+    "word": "praça",
+    "category": "lugares"
+  },
+  {
+    "word": "aeroporto",
+    "category": "lugares"
+  },
+  {
+    "word": "rodoviária",
+    "category": "lugares"
+  },
+  {
+    "word": "restaurante",
+    "category": "lugares"
+  },
+  {
+    "word": "hotel",
+    "category": "lugares"
+  },
+  {
+    "word": "estádio",
+    "category": "lugares"
+  },
+  {
+    "word": "paciência",
+    "category": "qualidades"
+  },
+  {
+    "word": "coragem",
+    "category": "qualidades"
+  },
+  {
+    "word": "alegria",
+    "category": "qualidades"
+  },
+  {
+    "word": "gentileza",
+    "category": "qualidades"
+  },
+  {
+    "word": "honestidade",
+    "category": "qualidades"
+  },
+  {
+    "word": "criatividade",
+    "category": "qualidades"
+  },
+  {
+    "word": "curiosidade",
+    "category": "qualidades"
+  },
+  {
+    "word": "lealdade",
+    "category": "qualidades"
+  },
+  {
+    "word": "humildade",
+    "category": "qualidades"
+  },
+  {
+    "word": "respeito",
+    "category": "qualidades"
+  },
+  {
+    "word": "generosidade",
+    "category": "qualidades"
+  },
+  {
+    "word": "equilíbrio",
+    "category": "qualidades"
+  },
+  {
+    "word": "serenidade",
+    "category": "qualidades"
+  },
+  {
+    "word": "empatia",
+    "category": "qualidades"
+  },
+  {
+    "word": "perseverança",
+    "category": "qualidades"
+  }
+]

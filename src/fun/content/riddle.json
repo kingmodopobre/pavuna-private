@@ -1,0 +1,502 @@
+[
+  {
+    "question": "Tenho teclas e espaço, mas não abro portas nem sou um quarto.",
+    "answer": "teclado",
+    "emoji": "⌨️🔤"
+  },
+  {
+    "question": "Tenho ponteiros e marco a passagem do tempo sem caminhar.",
+    "answer": "relógio",
+    "emoji": "🕒⏳"
+  },
+  {
+    "question": "Abro minha copa quando a chuva cai e fecho quando o céu melhora.",
+    "answer": "guarda-chuva",
+    "emoji": "☔🌧️"
+  },
+  {
+    "question": "Mostro seu rosto sem guardar sua fotografia.",
+    "answer": "espelho",
+    "emoji": "🪞🙂"
+  },
+  {
+    "question": "Tenho páginas e posso levar você longe sem sair do lugar.",
+    "answer": "livro",
+    "emoji": "📖🌍"
+  },
+  {
+    "question": "Fico menor cada vez que deixo uma ideia no papel.",
+    "answer": "lápis",
+    "emoji": "✏️📄"
+  },
+  {
+    "question": "Trabalho melhor apagando os rastros de um lápis.",
+    "answer": "borracha",
+    "emoji": "🧽✏️"
+  },
+  {
+    "question": "Tenho duas lâminas e corto papel sem ser uma faca.",
+    "answer": "tesoura",
+    "emoji": "✂️📄"
+  },
+  {
+    "question": "Guardo comida e mantenho o frio mesmo no verão.",
+    "answer": "geladeira",
+    "emoji": "🧊🥛"
+  },
+  {
+    "question": "Aqueço alimentos dentro de uma caixa sem ser micro-ondas.",
+    "answer": "forno",
+    "emoji": "🔥🍞"
+  },
+  {
+    "question": "Giro minhas pás para mandar o ar passear.",
+    "answer": "ventilador",
+    "emoji": "🌀💨"
+  },
+  {
+    "question": "Minha missão é apoiar sua cabeça na hora de dormir.",
+    "answer": "travesseiro",
+    "emoji": "🛏️😴"
+  },
+  {
+    "question": "Tenho degraus para levar você de um nível a outro.",
+    "answer": "escada",
+    "emoji": "🪜⬆️"
+  },
+  {
+    "question": "Viajo entre andares sem precisar de degraus.",
+    "answer": "elevador",
+    "emoji": "🏢↕️"
+  },
+  {
+    "question": "Deixo a luz entrar e mostro o lado de fora pela parede.",
+    "answer": "janela",
+    "emoji": "🪟☀️"
+  },
+  {
+    "question": "Tenho maçaneta e controlo a passagem entre ambientes.",
+    "answer": "porta",
+    "emoji": "🚪🔑"
+  },
+  {
+    "question": "Giro na fechadura para abrir o que está trancado.",
+    "answer": "chave",
+    "emoji": "🔑🔒"
+  },
+  {
+    "question": "Sou uma trava portátil que costuma abraçar uma corrente.",
+    "answer": "cadeado",
+    "emoji": "🔒⛓️"
+  },
+  {
+    "question": "Levo seus objetos nas costas e costumo ter alças.",
+    "answer": "mochila",
+    "emoji": "🎒📚"
+  },
+  {
+    "question": "Viajo com suas roupas e às vezes tenho rodinhas.",
+    "answer": "mala",
+    "emoji": "🧳✈️"
+  },
+  {
+    "question": "Tenho duas rodas, pedais e não preciso de combustível.",
+    "answer": "bicicleta",
+    "emoji": "🚲🦵"
+  },
+  {
+    "question": "Flutuo e transporto pessoas pela água.",
+    "answer": "barco",
+    "emoji": "🚤🌊"
+  },
+  {
+    "question": "Tenho asas e levo passageiros pelo céu.",
+    "answer": "avião",
+    "emoji": "✈️☁️"
+  },
+  {
+    "question": "Ando sobre trilhos e carrego vagões.",
+    "answer": "trem",
+    "emoji": "🚆🛤️"
+  },
+  {
+    "question": "Levo muitos passageiros pelas ruas e paro em pontos.",
+    "answer": "ônibus",
+    "emoji": "🚌🚏"
+  },
+  {
+    "question": "Uso três cores para organizar o trânsito.",
+    "answer": "semáforo",
+    "emoji": "🚦🚗"
+  },
+  {
+    "question": "Represento lugares e ajudo a encontrar caminhos.",
+    "answer": "mapa",
+    "emoji": "🗺️📍"
+  },
+  {
+    "question": "Minha agulha ajuda a descobrir onde fica o norte.",
+    "answer": "bússola",
+    "emoji": "🧭⬆️"
+  },
+  {
+    "question": "Faço objetos distantes do céu parecerem mais próximos.",
+    "answer": "telescópio",
+    "emoji": "🔭🌟"
+  },
+  {
+    "question": "Revelo detalhes tão pequenos que seus olhos não enxergam sozinhos.",
+    "answer": "microscópio",
+    "emoji": "🔬🦠"
+  },
+  {
+    "question": "Meço a temperatura e posso ajudar a conferir uma febre.",
+    "answer": "termômetro",
+    "emoji": "🌡️🤒"
+  },
+  {
+    "question": "Comparo massas e digo quanto algo pesa no uso cotidiano.",
+    "answer": "balança",
+    "emoji": "⚖️📦"
+  },
+  {
+    "question": "Guardo uma luz portátil para enfrentar o escuro.",
+    "answer": "lanterna",
+    "emoji": "🔦🌑"
+  },
+  {
+    "question": "Ilumino enquanto minha cera vai diminuindo.",
+    "answer": "vela",
+    "emoji": "🕯️🔥"
+  },
+  {
+    "question": "Uma raspada na caixa pode acender minha pequena cabeça.",
+    "answer": "fósforo",
+    "emoji": "🔥📦"
+  },
+  {
+    "question": "Tenho cerdas e ajudo a limpar seu sorriso.",
+    "answer": "escova de dentes",
+    "emoji": "🪥😁"
+  },
+  {
+    "question": "Tenho dentes, mas só organizo cabelos.",
+    "answer": "pente",
+    "emoji": "💇🦷"
+  },
+  {
+    "question": "Com água e movimento, viro espuma para ajudar na limpeza.",
+    "answer": "sabonete",
+    "emoji": "🧼🫧"
+  },
+  {
+    "question": "Fico molhada quando deixo seu corpo seco.",
+    "answer": "toalha",
+    "emoji": "🛁🧺"
+  },
+  {
+    "question": "Absorvo água e ajudo a lavar a louça.",
+    "answer": "esponja",
+    "emoji": "🧽🍽️"
+  },
+  {
+    "question": "Empurro a sujeira do chão com minhas cerdas.",
+    "answer": "vassoura",
+    "emoji": "🧹🏠"
+  },
+  {
+    "question": "Minha faixa de borracha empurra a água do piso.",
+    "answer": "rodo",
+    "emoji": "🧹💧"
+  },
+  {
+    "question": "Carrego líquidos com uma alça e uma boca aberta.",
+    "answer": "balde",
+    "emoji": "🪣💦"
+  },
+  {
+    "question": "Levo água às plantas com um bico de pequenos furos.",
+    "answer": "regador",
+    "emoji": "🪴🚿"
+  },
+  {
+    "question": "Sou a casa de uma planta, com terra dentro de mim.",
+    "answer": "vaso",
+    "emoji": "🪴🏺"
+  },
+  {
+    "question": "Posso virar uma planta quando encontro condições para germinar.",
+    "answer": "semente",
+    "emoji": "🌱🫘"
+  },
+  {
+    "question": "Posso ter pétalas coloridas e atrair polinizadores.",
+    "answer": "flor",
+    "emoji": "🌸🐝"
+  },
+  {
+    "question": "Costumo viver no solo e absorvo água para a planta.",
+    "answer": "raiz",
+    "emoji": "🌳⬇️"
+  },
+  {
+    "question": "Guardo água e muitas vezes uso espinhos como proteção.",
+    "answer": "cacto",
+    "emoji": "🌵💧"
+  },
+  {
+    "question": "Minha flor grande lembra um sol amarelo.",
+    "answer": "girassol",
+    "emoji": "🌻☀️"
+  },
+  {
+    "question": "Visito flores e algumas de nós produzem mel.",
+    "answer": "abelha",
+    "emoji": "🐝🍯"
+  },
+  {
+    "question": "Antes das asas coloridas, passei pela fase de lagarta.",
+    "answer": "borboleta",
+    "emoji": "🦋🐛"
+  },
+  {
+    "question": "Sou pequena e vivo em colônias que podem ter rainha.",
+    "answer": "formiga",
+    "emoji": "🐜👑"
+  },
+  {
+    "question": "Tenho oito pernas e muitas de nós tecemos fios de seda.",
+    "answer": "aranha",
+    "emoji": "🕷️🕸️"
+  },
+  {
+    "question": "Sou um besouro conhecido pelas pintinhas no corpo.",
+    "answer": "joaninha",
+    "emoji": "🐞⚫"
+  },
+  {
+    "question": "Ando devagar e levo uma concha nas costas.",
+    "answer": "caracol",
+    "emoji": "🐌🏠"
+  },
+  {
+    "question": "Sou um réptil protegido por um casco.",
+    "answer": "tartaruga",
+    "emoji": "🐢🛡️"
+  },
+  {
+    "question": "Sou ave, nado muito bem e minhas asas não servem para voar.",
+    "answer": "pinguim",
+    "emoji": "🐧❄️"
+  },
+  {
+    "question": "Sou uma ave famosa por grandes olhos e hábitos noturnos.",
+    "answer": "coruja",
+    "emoji": "🦉🌙"
+  },
+  {
+    "question": "Sou uma ave conhecida pelo bico grande e colorido.",
+    "answer": "tucano",
+    "emoji": "🐦🌈"
+  },
+  {
+    "question": "Meu pescoço comprido ajuda a alcançar folhas altas.",
+    "answer": "girafa",
+    "emoji": "🦒🌳"
+  },
+  {
+    "question": "Minha tromba funciona como nariz e ferramenta.",
+    "answer": "elefante",
+    "emoji": "🐘💦"
+  },
+  {
+    "question": "Meu corpo tem listras pretas e brancas.",
+    "answer": "zebra",
+    "emoji": "🦓⚫"
+  },
+  {
+    "question": "Sou um marsupial famoso por saltar e carregar filhotes numa bolsa.",
+    "answer": "canguru",
+    "emoji": "🦘👶"
+  },
+  {
+    "question": "Minhas corcovas guardam gordura, não reservatórios de água.",
+    "answer": "camelo",
+    "emoji": "🐪🏜️"
+  },
+  {
+    "question": "Sou mamífero marinho e uso sons para me orientar.",
+    "answer": "golfinho",
+    "emoji": "🐬🌊"
+  },
+  {
+    "question": "Sou um grande mamífero que vive na água e respira ar.",
+    "answer": "baleia",
+    "emoji": "🐋💨"
+  },
+  {
+    "question": "Tenho oito braços e posso liberar tinta para fugir.",
+    "answer": "polvo",
+    "emoji": "🐙🖋️"
+  },
+  {
+    "question": "Tenho pinças e muitos de nós andamos de lado.",
+    "answer": "caranguejo",
+    "emoji": "🦀↔️"
+  },
+  {
+    "question": "Sou peixe, mas minha cabeça lembra um cavalo.",
+    "answer": "cavalo-marinho",
+    "emoji": "🐴🌊"
+  },
+  {
+    "question": "Uso uma coroa de folhas sem ser rei.",
+    "answer": "abacaxi",
+    "emoji": "🍍👑"
+  },
+  {
+    "question": "Sou uma fruta comprida, curva e com casca que se abre em tiras.",
+    "answer": "banana",
+    "emoji": "🍌〰️"
+  },
+  {
+    "question": "Costumo ter casca verde e muita polpa vermelha cheia de água.",
+    "answer": "melancia",
+    "emoji": "🍉💧"
+  },
+  {
+    "question": "Sou pequeno, vermelho quando maduro e tenho pontinhos na superfície.",
+    "answer": "morango",
+    "emoji": "🍓🔴"
+  },
+  {
+    "question": "Cresço em cachos e posso ser verde ou roxa.",
+    "answer": "uva",
+    "emoji": "🍇🟣"
+  },
+  {
+    "question": "Sou uma fruta cítrica famosa pelo suco e pela cor do meu nome.",
+    "answer": "laranja",
+    "emoji": "🍊🥤"
+  },
+  {
+    "question": "Sou cítrico e azedinho; apareço em limonadas.",
+    "answer": "limão",
+    "emoji": "🍋🥤"
+  },
+  {
+    "question": "Tenho casca resistente e posso guardar água por dentro.",
+    "answer": "coco",
+    "emoji": "🥥💦"
+  },
+  {
+    "question": "Meus grãos se organizam numa espiga.",
+    "answer": "milho",
+    "emoji": "🌽🟡"
+  },
+  {
+    "question": "Eu era um grão de milho antes de estourar com o calor.",
+    "answer": "pipoca",
+    "emoji": "🍿🔥"
+  },
+  {
+    "question": "Costumo levar farinha e posso crescer com fermento.",
+    "answer": "pão",
+    "emoji": "🍞🌾"
+  },
+  {
+    "question": "Sou feito a partir do leite e tenho muitos tipos.",
+    "answer": "queijo",
+    "emoji": "🧀🥛"
+  },
+  {
+    "question": "Sou uma sobremesa congelada que pode vir na casquinha.",
+    "answer": "sorvete",
+    "emoji": "🍦❄️"
+  },
+  {
+    "question": "O cacau é um ingrediente fundamental do que sou.",
+    "answer": "chocolate",
+    "emoji": "🍫🌰"
+  },
+  {
+    "question": "Posso ser uma bebida escura feita de grãos torrados.",
+    "answer": "café",
+    "emoji": "☕🫘"
+  },
+  {
+    "question": "Tenho cordas e uma caixa acústica; apareço muito nas rodas de música.",
+    "answer": "violão",
+    "emoji": "🎸🎶"
+  },
+  {
+    "question": "Tenho teclas pretas e brancas e cordas percutidas internamente.",
+    "answer": "piano",
+    "emoji": "🎹⚫"
+  },
+  {
+    "question": "Sou um instrumento de sopro com furos para mudar as notas.",
+    "answer": "flauta",
+    "emoji": "🪈💨"
+  },
+  {
+    "question": "Meu som aparece quando batem na minha membrana.",
+    "answer": "tambor",
+    "emoji": "🥁👋"
+  },
+  {
+    "question": "Meu fole abre e fecha enquanto produzo música.",
+    "answer": "sanfona",
+    "emoji": "🪗↔️"
+  },
+  {
+    "question": "Sou redonda e apareço em muitos esportes.",
+    "answer": "bola",
+    "emoji": "⚽🏀"
+  },
+  {
+    "question": "Ajudo a rebater uma bola em esportes como o tênis.",
+    "answer": "raquete",
+    "emoji": "🎾🏸"
+  },
+  {
+    "question": "Costumo marcar uma conquista numa competição.",
+    "answer": "troféu",
+    "emoji": "🏆🎉"
+  },
+  {
+    "question": "Posso ser de ouro, prata ou bronze numa premiação.",
+    "answer": "medalha",
+    "emoji": "🥇🎖️"
+  },
+  {
+    "question": "Produzo um som agudo quando alguém sopra.",
+    "answer": "apito",
+    "emoji": "📣💨"
+  },
+  {
+    "question": "Organizo dias, semanas e meses.",
+    "answer": "calendário",
+    "emoji": "📅🗓️"
+  },
+  {
+    "question": "Protejo uma carta antes de ela chegar ao destino.",
+    "answer": "envelope",
+    "emoji": "✉️📬"
+  },
+  {
+    "question": "Fico colado na correspondência para indicar o pagamento postal.",
+    "answer": "selo",
+    "emoji": "✉️🏷️"
+  },
+  {
+    "question": "Congelo um momento em uma imagem.",
+    "answer": "fotografia",
+    "emoji": "📸🖼️"
+  },
+  {
+    "question": "Preciso juntar peças para revelar uma imagem completa.",
+    "answer": "quebra-cabeça",
+    "emoji": "🧩🖼️"
+  }
+]

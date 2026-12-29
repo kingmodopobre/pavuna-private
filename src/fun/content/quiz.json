@@ -1,0 +1,3302 @@
+[
+  {
+    "question": "Qual é a capital do Brasil?",
+    "category": "geografia",
+    "options": [
+      "Brasília",
+      "Recife",
+      "Salvador",
+      "Manaus"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual é a capital da Bahia?",
+    "category": "geografia",
+    "options": [
+      "Salvador",
+      "Fortaleza",
+      "Natal",
+      "Recife"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual é a capital de Pernambuco?",
+    "category": "geografia",
+    "options": [
+      "Recife",
+      "Maceió",
+      "Aracaju",
+      "Teresina"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual é a capital do Amazonas?",
+    "category": "geografia",
+    "options": [
+      "Manaus",
+      "Belém",
+      "Macapá",
+      "Rio Branco"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual é a capital do Paraná?",
+    "category": "geografia",
+    "options": [
+      "Curitiba",
+      "Florianópolis",
+      "Porto Alegre",
+      "Vitória"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual é a capital da França?",
+    "category": "geografia",
+    "options": [
+      "Paris",
+      "Roma",
+      "Berlim",
+      "Madri"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual é a capital de Portugal?",
+    "category": "geografia",
+    "options": [
+      "Lisboa",
+      "Porto",
+      "Coimbra",
+      "Braga"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual é a capital do Japão?",
+    "category": "geografia",
+    "options": [
+      "Tóquio",
+      "Osaka",
+      "Kyoto",
+      "Nagoya"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual é o maior oceano da Terra?",
+    "category": "geografia",
+    "options": [
+      "Pacífico",
+      "Atlântico",
+      "Índico",
+      "Ártico"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Em qual continente fica o Egito?",
+    "category": "geografia",
+    "options": [
+      "África",
+      "Europa",
+      "Oceania",
+      "América"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Em que ano foi proclamada a República no Brasil?",
+    "category": "historia",
+    "options": [
+      "1889",
+      "1822",
+      "1500",
+      "1930"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Em que ano foi declarada a independência do Brasil?",
+    "category": "historia",
+    "options": [
+      "1822",
+      "1889",
+      "1789",
+      "1922"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Em que ano terminou a Segunda Guerra Mundial?",
+    "category": "historia",
+    "options": [
+      "1945",
+      "1918",
+      "1939",
+      "1969"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Em que ano aconteceu a primeira chegada humana à Lua?",
+    "category": "historia",
+    "options": [
+      "1969",
+      "1957",
+      "1975",
+      "1984"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual civilização construiu as pirâmides de Gizé?",
+    "category": "historia",
+    "options": [
+      "Egípcia",
+      "Romana",
+      "Asteca",
+      "Viking"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual cidade foi soterrada pela erupção do Vesúvio em 79?",
+    "category": "historia",
+    "options": [
+      "Pompeia",
+      "Atenas",
+      "Cartago",
+      "Esparta"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual país teve uma revolução iniciada em 1789?",
+    "category": "historia",
+    "options": [
+      "França",
+      "Portugal",
+      "Canadá",
+      "Japão"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual foi a primeira capital do Brasil colonial?",
+    "category": "historia",
+    "options": [
+      "Salvador",
+      "Rio de Janeiro",
+      "Brasília",
+      "Recife"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quem assinou a Lei Áurea em 1888?",
+    "category": "historia",
+    "options": [
+      "Princesa Isabel",
+      "Maria Quitéria",
+      "Anita Garibaldi",
+      "Chiquinha Gonzaga"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quem liderou a Inconfidência e ficou conhecido como Tiradentes?",
+    "category": "historia",
+    "options": [
+      "Joaquim José da Silva Xavier",
+      "Dom Pedro I",
+      "Deodoro da Fonseca",
+      "José Bonifácio"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "O que significa a sigla CPU?",
+    "category": "tecnologia",
+    "options": [
+      "Unidade central de processamento",
+      "Memória de vídeo",
+      "Fonte de energia",
+      "Disco removível"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual componente armazena dados temporários de programas em execução?",
+    "category": "tecnologia",
+    "options": [
+      "RAM",
+      "Gabinete",
+      "Teclado",
+      "Monitor"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual linguagem usa tags como <p> para estruturar páginas?",
+    "category": "tecnologia",
+    "options": [
+      "HTML",
+      "SQL",
+      "Python",
+      "C"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual linguagem é usada para definir estilos de páginas web?",
+    "category": "tecnologia",
+    "options": [
+      "CSS",
+      "SQL",
+      "Bash",
+      "C"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual dispositivo encaminha tráfego entre redes?",
+    "category": "tecnologia",
+    "options": [
+      "Roteador",
+      "Teclado",
+      "Projetor",
+      "Scanner"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual símbolo aparece em endereços de e-mail?",
+    "category": "tecnologia",
+    "options": [
+      "@",
+      "%",
+      "&",
+      "#"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "O que um navegador web faz?",
+    "category": "tecnologia",
+    "options": [
+      "Abre páginas da internet",
+      "Recarrega baterias",
+      "Imprime plástico",
+      "Mede temperatura"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual destas unidades é maior?",
+    "category": "tecnologia",
+    "options": [
+      "Gigabyte",
+      "Megabyte",
+      "Kilobyte",
+      "Byte"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual destes é um sistema operacional?",
+    "category": "tecnologia",
+    "options": [
+      "Linux",
+      "HTML",
+      "JPEG",
+      "USB"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual formato é usado para imagens com compressão sem perdas?",
+    "category": "tecnologia",
+    "options": [
+      "PNG",
+      "MP3",
+      "WAV",
+      "TXT"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual prato é tradicionalmente feito com feijão e carnes?",
+    "category": "cultura",
+    "options": [
+      "Feijoada",
+      "Risoto",
+      "Sushi",
+      "Lasanha"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual dança é muito associada ao frevo pernambucano?",
+    "category": "cultura",
+    "options": [
+      "Frevo",
+      "Valsa",
+      "Tango",
+      "Balé clássico"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual instrumento pequeno de cordas é comum no samba?",
+    "category": "cultura",
+    "options": [
+      "Cavaquinho",
+      "Oboé",
+      "Trombone",
+      "Violoncelo"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual festa brasileira costuma ter quadrilha e bandeirinhas?",
+    "category": "cultura",
+    "options": [
+      "Festa junina",
+      "Réveillon",
+      "Páscoa",
+      "Dia do Trabalho"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual personagem do folclore tem uma perna só?",
+    "category": "cultura",
+    "options": [
+      "Saci",
+      "Curupira",
+      "Iara",
+      "Boitatá"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual personagem do folclore é conhecido pelos pés virados para trás?",
+    "category": "cultura",
+    "options": [
+      "Curupira",
+      "Saci",
+      "Boto",
+      "Cuca"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual alimento é a base da tapioca?",
+    "category": "cultura",
+    "options": [
+      "Mandioca",
+      "Trigo",
+      "Arroz",
+      "Aveia"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual cidade é conhecida pelo Cristo Redentor?",
+    "category": "cultura",
+    "options": [
+      "Rio de Janeiro",
+      "Curitiba",
+      "Belém",
+      "Goiânia"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual destes é um ritmo de origem brasileira?",
+    "category": "cultura",
+    "options": [
+      "Samba",
+      "Tango",
+      "Flamenco",
+      "Polca"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quem criou O Sítio do Picapau Amarelo?",
+    "category": "cultura",
+    "options": [
+      "Monteiro Lobato",
+      "Machado de Assis",
+      "José de Alencar",
+      "Carlos Drummond de Andrade"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quem é o brinquedo cowboy de Toy Story?",
+    "category": "filmes",
+    "options": [
+      "Woody",
+      "Buzz",
+      "Rex",
+      "Slinky"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual é o nome do leão protagonista de O Rei Leão?",
+    "category": "filmes",
+    "options": [
+      "Simba",
+      "Mufasa",
+      "Scar",
+      "Timon"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual filme tem um ogro verde como protagonista?",
+    "category": "filmes",
+    "options": [
+      "Shrek",
+      "Up",
+      "Carros",
+      "Procurando Nemo"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quem é o pai do peixe Nemo?",
+    "category": "filmes",
+    "options": [
+      "Marlin",
+      "Bruce",
+      "Nigel",
+      "Gill"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual personagem diz ser um patrulheiro espacial em Toy Story?",
+    "category": "filmes",
+    "options": [
+      "Buzz Lightyear",
+      "Woody",
+      "Rex",
+      "Sr. Cabeça de Batata"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual filme da Pixar tem uma casa erguida por balões?",
+    "category": "filmes",
+    "options": [
+      "Up",
+      "Ratatouille",
+      "Vida de Inseto",
+      "Os Incríveis"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual animal é o protagonista Remy de Ratatouille?",
+    "category": "filmes",
+    "options": [
+      "Rato",
+      "Gato",
+      "Cachorro",
+      "Coelho"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual família de heróis protagoniza Os Incríveis?",
+    "category": "filmes",
+    "options": [
+      "Família Pêra",
+      "Família Adams",
+      "Família Jetson",
+      "Família Flintstone"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual personagem de Frozen tem poderes de gelo?",
+    "category": "filmes",
+    "options": [
+      "Elsa",
+      "Anna",
+      "Kristoff",
+      "Sven"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual é o nome do robô coletor de lixo da Pixar?",
+    "category": "filmes",
+    "options": [
+      "WALL-E",
+      "Baymax",
+      "R2-D2",
+      "C-3PO"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual é o sobrenome de Naruto?",
+    "category": "animes",
+    "options": [
+      "Uzumaki",
+      "Uchiha",
+      "Hyuga",
+      "Nara"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual é o nome do protagonista de One Piece?",
+    "category": "animes",
+    "options": [
+      "Monkey D. Luffy",
+      "Roronoa Zoro",
+      "Sanji",
+      "Usopp"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual criatura é parceira de Ash no início de Pokémon?",
+    "category": "animes",
+    "options": [
+      "Pikachu",
+      "Eevee",
+      "Meowth",
+      "Psyduck"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual personagem de Dragon Ball é um príncipe saiyajin?",
+    "category": "animes",
+    "options": [
+      "Vegeta",
+      "Kuririn",
+      "Yamcha",
+      "Tenshinhan"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual é o sonho principal de Luffy?",
+    "category": "animes",
+    "options": [
+      "Ser o Rei dos Piratas",
+      "Ser Hokage",
+      "Ser astronauta",
+      "Ser detetive"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual anime tem um caderno que causa mortes quando nomes são escritos nele?",
+    "category": "animes",
+    "options": [
+      "Death Note",
+      "Haikyuu",
+      "K-On",
+      "Yuru Camp"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual esporte é central em Haikyuu?",
+    "category": "animes",
+    "options": [
+      "Vôlei",
+      "Futebol",
+      "Beisebol",
+      "Basquete"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual é o nome do irmão de Edward Elric?",
+    "category": "animes",
+    "options": [
+      "Alphonse",
+      "Roy",
+      "Maes",
+      "Ling"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual personagem usa o chapéu de palha em One Piece?",
+    "category": "animes",
+    "options": [
+      "Luffy",
+      "Shanks",
+      "Mihawk",
+      "Buggy"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual é o nome do protagonista de Dragon Ball?",
+    "category": "animes",
+    "options": [
+      "Goku",
+      "Freeza",
+      "Piccolo",
+      "Bills"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quantos jogadores cada time tem em campo no início de uma partida oficial de futebol?",
+    "category": "futebol",
+    "options": [
+      "11",
+      "9",
+      "10",
+      "12"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quanto dura o tempo regulamentar de uma partida adulta de futebol, sem acréscimos?",
+    "category": "futebol",
+    "options": [
+      "90 minutos",
+      "60 minutos",
+      "80 minutos",
+      "100 minutos"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual cartão determina a expulsão no futebol?",
+    "category": "futebol",
+    "options": [
+      "Vermelho",
+      "Amarelo",
+      "Verde",
+      "Azul"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quantos tempos regulamentares há numa partida adulta de futebol?",
+    "category": "futebol",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual parte do corpo o goleiro pode usar dentro da própria área para defender?",
+    "category": "futebol",
+    "options": [
+      "Mãos",
+      "Somente cabeça",
+      "Somente pés",
+      "Somente ombros"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Em qual país aconteceu a Copa do Mundo masculina de 2014?",
+    "category": "futebol",
+    "options": [
+      "Brasil",
+      "Rússia",
+      "África do Sul",
+      "Alemanha"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual seleção venceu a Copa do Mundo masculina de 2002?",
+    "category": "futebol",
+    "options": [
+      "Brasil",
+      "Alemanha",
+      "França",
+      "Itália"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual país sediou a primeira Copa do Mundo masculina em 1930?",
+    "category": "futebol",
+    "options": [
+      "Uruguai",
+      "Brasil",
+      "Itália",
+      "França"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual jogada reinicia a partida depois de a bola sair pela linha lateral?",
+    "category": "futebol",
+    "options": [
+      "Arremesso lateral",
+      "Pênalti",
+      "Escanteio",
+      "Tiro de meta"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual cobrança é realizada da marca penal após uma infração punível com pênalti?",
+    "category": "futebol",
+    "options": [
+      "Pênalti",
+      "Lateral",
+      "Bola ao chão",
+      "Tiro de meta"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Em Free Fire, o que significa sobreviver até o final de uma partida battle royale?",
+    "category": "freefire",
+    "options": [
+      "Buscar ser o último sobrevivente",
+      "Marcar gols",
+      "Completar voltas de corrida",
+      "Construir uma cidade"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual expressão é associada à vitória em Free Fire?",
+    "category": "freefire",
+    "options": [
+      "BOOYAH",
+      "Xeque-mate",
+      "Touchdown",
+      "Strike"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual empresa publica Free Fire?",
+    "category": "freefire",
+    "options": [
+      "Garena",
+      "Nintendo",
+      "SEGA",
+      "Valve"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Em Free Fire, qual item costuma ajudar a recuperar vida?",
+    "category": "freefire",
+    "options": [
+      "Kit médico",
+      "Volante",
+      "Régua",
+      "Bússola escolar"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Em Free Fire, qual equipamento ajuda a proteger a cabeça?",
+    "category": "freefire",
+    "options": [
+      "Capacete",
+      "Mochila",
+      "Panela",
+      "Prancha"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Em Free Fire, o que é jogar em dupla?",
+    "category": "freefire",
+    "options": [
+      "Jogar em equipe de dois",
+      "Jogar sem som",
+      "Jogar só de madrugada",
+      "Jogar sem itens"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Em jogos como Free Fire, o que significa loot?",
+    "category": "freefire",
+    "options": [
+      "Itens coletáveis na partida",
+      "Tela de login",
+      "Velocidade da internet",
+      "Nome do controle"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Em Free Fire, qual gênero descreve o modo de sobreviver até restar um vencedor?",
+    "category": "freefire",
+    "options": [
+      "Battle royale",
+      "Jogo de palavras",
+      "Simulador de fazenda",
+      "Quebra-cabeça"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Em Free Fire, o que um colete ajuda a fazer?",
+    "category": "freefire",
+    "options": [
+      "Reduzir danos recebidos",
+      "Aumentar a bateria do celular",
+      "Trocar o idioma",
+      "Criar um clã automaticamente"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual versão de Free Fire foi lançada com foco em experiência gráfica aprimorada?",
+    "category": "freefire",
+    "options": [
+      "Free Fire MAX",
+      "Free Fire Kart",
+      "Free Fire Chess",
+      "Free Fire Farm"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quantos lados tem um hexágono?",
+    "category": "gerais",
+    "options": [
+      "6",
+      "5",
+      "7",
+      "8"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual planeta é conhecido como planeta vermelho?",
+    "category": "gerais",
+    "options": [
+      "Marte",
+      "Vênus",
+      "Júpiter",
+      "Netuno"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual é a fórmula química da água?",
+    "category": "gerais",
+    "options": [
+      "H2O",
+      "CO2",
+      "O2",
+      "NaCl"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quantos minutos há em uma hora?",
+    "category": "gerais",
+    "options": [
+      "60",
+      "30",
+      "100",
+      "24"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual órgão bombeia o sangue pelo corpo humano?",
+    "category": "gerais",
+    "options": [
+      "Coração",
+      "Pulmão",
+      "Estômago",
+      "Rim"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual gás as plantas absorvem na fotossíntese?",
+    "category": "gerais",
+    "options": [
+      "Dióxido de carbono",
+      "Hélio",
+      "Hidrogênio",
+      "Neônio"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual é o satélite natural da Terra?",
+    "category": "gerais",
+    "options": [
+      "Lua",
+      "Marte",
+      "Sol",
+      "Vênus"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Quantas patas tem uma aranha?",
+    "category": "gerais",
+    "options": [
+      "8",
+      "6",
+      "10",
+      "4"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual é o maior animal vivo conhecido?",
+    "category": "gerais",
+    "options": [
+      "Baleia-azul",
+      "Elefante-africano",
+      "Girafa",
+      "Tubarão-branco"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Qual destes animais é um mamífero?",
+    "category": "gerais",
+    "options": [
+      "Golfinho",
+      "Jacaré",
+      "Sardinha",
+      "Sapo"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 8 + 3?",
+    "options": [
+      "11",
+      "12",
+      "14",
+      "9"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 8 − 3?",
+    "options": [
+      "5",
+      "6",
+      "8",
+      "3"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 8 × 3?",
+    "options": [
+      "24",
+      "25",
+      "27",
+      "22"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 9 + 4?",
+    "options": [
+      "13",
+      "14",
+      "16",
+      "11"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 9 − 4?",
+    "options": [
+      "5",
+      "6",
+      "8",
+      "3"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 9 × 4?",
+    "options": [
+      "36",
+      "37",
+      "39",
+      "34"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 10 + 5?",
+    "options": [
+      "15",
+      "16",
+      "18",
+      "13"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 10 − 5?",
+    "options": [
+      "5",
+      "6",
+      "8",
+      "3"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 10 × 5?",
+    "options": [
+      "50",
+      "51",
+      "53",
+      "48"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 11 + 6?",
+    "options": [
+      "17",
+      "18",
+      "20",
+      "15"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 11 − 6?",
+    "options": [
+      "5",
+      "6",
+      "8",
+      "3"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 11 × 6?",
+    "options": [
+      "66",
+      "67",
+      "69",
+      "64"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 12 + 7?",
+    "options": [
+      "19",
+      "20",
+      "22",
+      "17"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 12 − 7?",
+    "options": [
+      "5",
+      "6",
+      "8",
+      "3"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 12 × 7?",
+    "options": [
+      "84",
+      "85",
+      "87",
+      "82"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 13 + 8?",
+    "options": [
+      "21",
+      "22",
+      "24",
+      "19"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 13 − 8?",
+    "options": [
+      "5",
+      "6",
+      "8",
+      "3"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 13 × 8?",
+    "options": [
+      "104",
+      "105",
+      "107",
+      "102"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 14 + 9?",
+    "options": [
+      "23",
+      "24",
+      "26",
+      "21"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 14 − 9?",
+    "options": [
+      "5",
+      "6",
+      "8",
+      "3"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 14 × 9?",
+    "options": [
+      "126",
+      "127",
+      "129",
+      "124"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 15 + 10?",
+    "options": [
+      "25",
+      "26",
+      "28",
+      "23"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 15 − 10?",
+    "options": [
+      "5",
+      "6",
+      "8",
+      "3"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 15 × 10?",
+    "options": [
+      "150",
+      "151",
+      "153",
+      "148"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 16 + 2?",
+    "options": [
+      "18",
+      "19",
+      "21",
+      "16"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 16 − 2?",
+    "options": [
+      "14",
+      "15",
+      "17",
+      "12"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 16 × 2?",
+    "options": [
+      "32",
+      "33",
+      "35",
+      "30"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 17 + 3?",
+    "options": [
+      "20",
+      "21",
+      "23",
+      "18"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 17 − 3?",
+    "options": [
+      "14",
+      "15",
+      "17",
+      "12"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 17 × 3?",
+    "options": [
+      "51",
+      "52",
+      "54",
+      "49"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 18 + 4?",
+    "options": [
+      "22",
+      "23",
+      "25",
+      "20"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 18 − 4?",
+    "options": [
+      "14",
+      "15",
+      "17",
+      "12"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 18 × 4?",
+    "options": [
+      "72",
+      "73",
+      "75",
+      "70"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 19 + 5?",
+    "options": [
+      "24",
+      "25",
+      "27",
+      "22"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 19 − 5?",
+    "options": [
+      "14",
+      "15",
+      "17",
+      "12"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 19 × 5?",
+    "options": [
+      "95",
+      "96",
+      "98",
+      "93"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 20 + 6?",
+    "options": [
+      "26",
+      "27",
+      "29",
+      "24"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 20 − 6?",
+    "options": [
+      "14",
+      "15",
+      "17",
+      "12"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 20 × 6?",
+    "options": [
+      "120",
+      "121",
+      "123",
+      "118"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 21 + 7?",
+    "options": [
+      "28",
+      "29",
+      "31",
+      "26"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 21 − 7?",
+    "options": [
+      "14",
+      "15",
+      "17",
+      "12"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 21 × 7?",
+    "options": [
+      "147",
+      "148",
+      "150",
+      "145"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 22 + 8?",
+    "options": [
+      "30",
+      "31",
+      "33",
+      "28"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 22 − 8?",
+    "options": [
+      "14",
+      "15",
+      "17",
+      "12"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 22 × 8?",
+    "options": [
+      "176",
+      "177",
+      "179",
+      "174"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 23 + 9?",
+    "options": [
+      "32",
+      "33",
+      "35",
+      "30"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 23 − 9?",
+    "options": [
+      "14",
+      "15",
+      "17",
+      "12"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 23 × 9?",
+    "options": [
+      "207",
+      "208",
+      "210",
+      "205"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 24 + 10?",
+    "options": [
+      "34",
+      "35",
+      "37",
+      "32"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 24 − 10?",
+    "options": [
+      "14",
+      "15",
+      "17",
+      "12"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 24 × 10?",
+    "options": [
+      "240",
+      "241",
+      "243",
+      "238"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 25 + 2?",
+    "options": [
+      "27",
+      "28",
+      "30",
+      "25"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 25 − 2?",
+    "options": [
+      "23",
+      "24",
+      "26",
+      "21"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 25 × 2?",
+    "options": [
+      "50",
+      "51",
+      "53",
+      "48"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 26 + 3?",
+    "options": [
+      "29",
+      "30",
+      "32",
+      "27"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 26 − 3?",
+    "options": [
+      "23",
+      "24",
+      "26",
+      "21"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 26 × 3?",
+    "options": [
+      "78",
+      "79",
+      "81",
+      "76"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 27 + 4?",
+    "options": [
+      "31",
+      "32",
+      "34",
+      "29"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 27 − 4?",
+    "options": [
+      "23",
+      "24",
+      "26",
+      "21"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 27 × 4?",
+    "options": [
+      "108",
+      "109",
+      "111",
+      "106"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 28 + 5?",
+    "options": [
+      "33",
+      "34",
+      "36",
+      "31"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 28 − 5?",
+    "options": [
+      "23",
+      "24",
+      "26",
+      "21"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 28 × 5?",
+    "options": [
+      "140",
+      "141",
+      "143",
+      "138"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 29 + 6?",
+    "options": [
+      "35",
+      "36",
+      "38",
+      "33"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 29 − 6?",
+    "options": [
+      "23",
+      "24",
+      "26",
+      "21"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 29 × 6?",
+    "options": [
+      "174",
+      "175",
+      "177",
+      "172"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 30 + 7?",
+    "options": [
+      "37",
+      "38",
+      "40",
+      "35"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 30 − 7?",
+    "options": [
+      "23",
+      "24",
+      "26",
+      "21"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 30 × 7?",
+    "options": [
+      "210",
+      "211",
+      "213",
+      "208"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 31 + 8?",
+    "options": [
+      "39",
+      "40",
+      "42",
+      "37"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 31 − 8?",
+    "options": [
+      "23",
+      "24",
+      "26",
+      "21"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 31 × 8?",
+    "options": [
+      "248",
+      "249",
+      "251",
+      "246"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 32 + 9?",
+    "options": [
+      "41",
+      "42",
+      "44",
+      "39"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 32 − 9?",
+    "options": [
+      "23",
+      "24",
+      "26",
+      "21"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 32 × 9?",
+    "options": [
+      "288",
+      "289",
+      "291",
+      "286"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 33 + 10?",
+    "options": [
+      "43",
+      "44",
+      "46",
+      "41"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 33 − 10?",
+    "options": [
+      "23",
+      "24",
+      "26",
+      "21"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 33 × 10?",
+    "options": [
+      "330",
+      "331",
+      "333",
+      "328"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 34 + 2?",
+    "options": [
+      "36",
+      "37",
+      "39",
+      "34"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 34 − 2?",
+    "options": [
+      "32",
+      "33",
+      "35",
+      "30"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 34 × 2?",
+    "options": [
+      "68",
+      "69",
+      "71",
+      "66"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 35 + 3?",
+    "options": [
+      "38",
+      "39",
+      "41",
+      "36"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 35 − 3?",
+    "options": [
+      "32",
+      "33",
+      "35",
+      "30"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 35 × 3?",
+    "options": [
+      "105",
+      "106",
+      "108",
+      "103"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 36 + 4?",
+    "options": [
+      "40",
+      "41",
+      "43",
+      "38"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 36 − 4?",
+    "options": [
+      "32",
+      "33",
+      "35",
+      "30"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 36 × 4?",
+    "options": [
+      "144",
+      "145",
+      "147",
+      "142"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 37 + 5?",
+    "options": [
+      "42",
+      "43",
+      "45",
+      "40"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 37 − 5?",
+    "options": [
+      "32",
+      "33",
+      "35",
+      "30"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 37 × 5?",
+    "options": [
+      "185",
+      "186",
+      "188",
+      "183"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 38 + 6?",
+    "options": [
+      "44",
+      "45",
+      "47",
+      "42"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 38 − 6?",
+    "options": [
+      "32",
+      "33",
+      "35",
+      "30"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 38 × 6?",
+    "options": [
+      "228",
+      "229",
+      "231",
+      "226"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 39 + 7?",
+    "options": [
+      "46",
+      "47",
+      "49",
+      "44"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 39 − 7?",
+    "options": [
+      "32",
+      "33",
+      "35",
+      "30"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 39 × 7?",
+    "options": [
+      "273",
+      "274",
+      "276",
+      "271"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 40 + 8?",
+    "options": [
+      "48",
+      "49",
+      "51",
+      "46"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 40 − 8?",
+    "options": [
+      "32",
+      "33",
+      "35",
+      "30"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 40 × 8?",
+    "options": [
+      "320",
+      "321",
+      "323",
+      "318"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 41 + 9?",
+    "options": [
+      "50",
+      "51",
+      "53",
+      "48"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 41 − 9?",
+    "options": [
+      "32",
+      "33",
+      "35",
+      "30"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 41 × 9?",
+    "options": [
+      "369",
+      "370",
+      "372",
+      "367"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 42 + 10?",
+    "options": [
+      "52",
+      "53",
+      "55",
+      "50"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 42 − 10?",
+    "options": [
+      "32",
+      "33",
+      "35",
+      "30"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 42 × 10?",
+    "options": [
+      "420",
+      "421",
+      "423",
+      "418"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 43 + 2?",
+    "options": [
+      "45",
+      "46",
+      "48",
+      "43"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 43 − 2?",
+    "options": [
+      "41",
+      "42",
+      "44",
+      "39"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 43 × 2?",
+    "options": [
+      "86",
+      "87",
+      "89",
+      "84"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 44 + 3?",
+    "options": [
+      "47",
+      "48",
+      "50",
+      "45"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 44 − 3?",
+    "options": [
+      "41",
+      "42",
+      "44",
+      "39"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 44 × 3?",
+    "options": [
+      "132",
+      "133",
+      "135",
+      "130"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 45 + 4?",
+    "options": [
+      "49",
+      "50",
+      "52",
+      "47"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 45 − 4?",
+    "options": [
+      "41",
+      "42",
+      "44",
+      "39"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 45 × 4?",
+    "options": [
+      "180",
+      "181",
+      "183",
+      "178"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 46 + 5?",
+    "options": [
+      "51",
+      "52",
+      "54",
+      "49"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 46 − 5?",
+    "options": [
+      "41",
+      "42",
+      "44",
+      "39"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 46 × 5?",
+    "options": [
+      "230",
+      "231",
+      "233",
+      "228"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 47 + 6?",
+    "options": [
+      "53",
+      "54",
+      "56",
+      "51"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 47 − 6?",
+    "options": [
+      "41",
+      "42",
+      "44",
+      "39"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 47 × 6?",
+    "options": [
+      "282",
+      "283",
+      "285",
+      "280"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 48 + 7?",
+    "options": [
+      "55",
+      "56",
+      "58",
+      "53"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 48 − 7?",
+    "options": [
+      "41",
+      "42",
+      "44",
+      "39"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 48 × 7?",
+    "options": [
+      "336",
+      "337",
+      "339",
+      "334"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 49 + 8?",
+    "options": [
+      "57",
+      "58",
+      "60",
+      "55"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 49 − 8?",
+    "options": [
+      "41",
+      "42",
+      "44",
+      "39"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 49 × 8?",
+    "options": [
+      "392",
+      "393",
+      "395",
+      "390"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 50 + 9?",
+    "options": [
+      "59",
+      "60",
+      "62",
+      "57"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 50 − 9?",
+    "options": [
+      "41",
+      "42",
+      "44",
+      "39"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 50 × 9?",
+    "options": [
+      "450",
+      "451",
+      "453",
+      "448"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 51 + 10?",
+    "options": [
+      "61",
+      "62",
+      "64",
+      "59"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 51 − 10?",
+    "options": [
+      "41",
+      "42",
+      "44",
+      "39"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 51 × 10?",
+    "options": [
+      "510",
+      "511",
+      "513",
+      "508"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 52 + 2?",
+    "options": [
+      "54",
+      "55",
+      "57",
+      "52"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 52 − 2?",
+    "options": [
+      "50",
+      "51",
+      "53",
+      "48"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 52 × 2?",
+    "options": [
+      "104",
+      "105",
+      "107",
+      "102"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 53 + 3?",
+    "options": [
+      "56",
+      "57",
+      "59",
+      "54"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 53 − 3?",
+    "options": [
+      "50",
+      "51",
+      "53",
+      "48"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 53 × 3?",
+    "options": [
+      "159",
+      "160",
+      "162",
+      "157"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 54 + 4?",
+    "options": [
+      "58",
+      "59",
+      "61",
+      "56"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 54 − 4?",
+    "options": [
+      "50",
+      "51",
+      "53",
+      "48"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 54 × 4?",
+    "options": [
+      "216",
+      "217",
+      "219",
+      "214"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 55 + 5?",
+    "options": [
+      "60",
+      "61",
+      "63",
+      "58"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 55 − 5?",
+    "options": [
+      "50",
+      "51",
+      "53",
+      "48"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 55 × 5?",
+    "options": [
+      "275",
+      "276",
+      "278",
+      "273"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 56 + 6?",
+    "options": [
+      "62",
+      "63",
+      "65",
+      "60"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 56 − 6?",
+    "options": [
+      "50",
+      "51",
+      "53",
+      "48"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 56 × 6?",
+    "options": [
+      "336",
+      "337",
+      "339",
+      "334"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 57 + 7?",
+    "options": [
+      "64",
+      "65",
+      "67",
+      "62"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 57 − 7?",
+    "options": [
+      "50",
+      "51",
+      "53",
+      "48"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 57 × 7?",
+    "options": [
+      "399",
+      "400",
+      "402",
+      "397"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 58 + 8?",
+    "options": [
+      "66",
+      "67",
+      "69",
+      "64"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 58 − 8?",
+    "options": [
+      "50",
+      "51",
+      "53",
+      "48"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 58 × 8?",
+    "options": [
+      "464",
+      "465",
+      "467",
+      "462"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 59 + 9?",
+    "options": [
+      "68",
+      "69",
+      "71",
+      "66"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 59 − 9?",
+    "options": [
+      "50",
+      "51",
+      "53",
+      "48"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 59 × 9?",
+    "options": [
+      "531",
+      "532",
+      "534",
+      "529"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 60 + 10?",
+    "options": [
+      "70",
+      "71",
+      "73",
+      "68"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 60 − 10?",
+    "options": [
+      "50",
+      "51",
+      "53",
+      "48"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 60 × 10?",
+    "options": [
+      "600",
+      "601",
+      "603",
+      "598"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 61 + 2?",
+    "options": [
+      "63",
+      "64",
+      "66",
+      "61"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 61 − 2?",
+    "options": [
+      "59",
+      "60",
+      "62",
+      "57"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 61 × 2?",
+    "options": [
+      "122",
+      "123",
+      "125",
+      "120"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 62 + 3?",
+    "options": [
+      "65",
+      "66",
+      "68",
+      "63"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 62 − 3?",
+    "options": [
+      "59",
+      "60",
+      "62",
+      "57"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 62 × 3?",
+    "options": [
+      "186",
+      "187",
+      "189",
+      "184"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 63 + 4?",
+    "options": [
+      "67",
+      "68",
+      "70",
+      "65"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 63 − 4?",
+    "options": [
+      "59",
+      "60",
+      "62",
+      "57"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 63 × 4?",
+    "options": [
+      "252",
+      "253",
+      "255",
+      "250"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 64 + 5?",
+    "options": [
+      "69",
+      "70",
+      "72",
+      "67"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 64 − 5?",
+    "options": [
+      "59",
+      "60",
+      "62",
+      "57"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 64 × 5?",
+    "options": [
+      "320",
+      "321",
+      "323",
+      "318"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 65 + 6?",
+    "options": [
+      "71",
+      "72",
+      "74",
+      "69"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 65 − 6?",
+    "options": [
+      "59",
+      "60",
+      "62",
+      "57"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 65 × 6?",
+    "options": [
+      "390",
+      "391",
+      "393",
+      "388"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 66 + 7?",
+    "options": [
+      "73",
+      "74",
+      "76",
+      "71"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 66 − 7?",
+    "options": [
+      "59",
+      "60",
+      "62",
+      "57"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 66 × 7?",
+    "options": [
+      "462",
+      "463",
+      "465",
+      "460"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 67 + 8?",
+    "options": [
+      "75",
+      "76",
+      "78",
+      "73"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 67 − 8?",
+    "options": [
+      "59",
+      "60",
+      "62",
+      "57"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 67 × 8?",
+    "options": [
+      "536",
+      "537",
+      "539",
+      "534"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 68 + 9?",
+    "options": [
+      "77",
+      "78",
+      "80",
+      "75"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 68 − 9?",
+    "options": [
+      "59",
+      "60",
+      "62",
+      "57"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 68 × 9?",
+    "options": [
+      "612",
+      "613",
+      "615",
+      "610"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 69 + 10?",
+    "options": [
+      "79",
+      "80",
+      "82",
+      "77"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 69 − 10?",
+    "options": [
+      "59",
+      "60",
+      "62",
+      "57"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 69 × 10?",
+    "options": [
+      "690",
+      "691",
+      "693",
+      "688"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 70 + 2?",
+    "options": [
+      "72",
+      "73",
+      "75",
+      "70"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 70 − 2?",
+    "options": [
+      "68",
+      "69",
+      "71",
+      "66"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 70 × 2?",
+    "options": [
+      "140",
+      "141",
+      "143",
+      "138"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 71 + 3?",
+    "options": [
+      "74",
+      "75",
+      "77",
+      "72"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 71 − 3?",
+    "options": [
+      "68",
+      "69",
+      "71",
+      "66"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 71 × 3?",
+    "options": [
+      "213",
+      "214",
+      "216",
+      "211"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 72 + 4?",
+    "options": [
+      "76",
+      "77",
+      "79",
+      "74"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 72 − 4?",
+    "options": [
+      "68",
+      "69",
+      "71",
+      "66"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 72 × 4?",
+    "options": [
+      "288",
+      "289",
+      "291",
+      "286"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 73 + 5?",
+    "options": [
+      "78",
+      "79",
+      "81",
+      "76"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 73 − 5?",
+    "options": [
+      "68",
+      "69",
+      "71",
+      "66"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 73 × 5?",
+    "options": [
+      "365",
+      "366",
+      "368",
+      "363"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 74 + 6?",
+    "options": [
+      "80",
+      "81",
+      "83",
+      "78"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 74 − 6?",
+    "options": [
+      "68",
+      "69",
+      "71",
+      "66"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 74 × 6?",
+    "options": [
+      "444",
+      "445",
+      "447",
+      "442"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 75 + 7?",
+    "options": [
+      "82",
+      "83",
+      "85",
+      "80"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 75 − 7?",
+    "options": [
+      "68",
+      "69",
+      "71",
+      "66"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 75 × 7?",
+    "options": [
+      "525",
+      "526",
+      "528",
+      "523"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 76 + 8?",
+    "options": [
+      "84",
+      "85",
+      "87",
+      "82"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 76 − 8?",
+    "options": [
+      "68",
+      "69",
+      "71",
+      "66"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 76 × 8?",
+    "options": [
+      "608",
+      "609",
+      "611",
+      "606"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 77 + 9?",
+    "options": [
+      "86",
+      "87",
+      "89",
+      "84"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 77 − 9?",
+    "options": [
+      "68",
+      "69",
+      "71",
+      "66"
+    ],
+    "answer": 0
+  },
+  {
+    "category": "matematica",
+    "question": "Quanto é 77 × 9?",
+    "options": [
+      "693",
+      "694",
+      "696",
+      "691"
+    ],
+    "answer": 0
+  }
+]

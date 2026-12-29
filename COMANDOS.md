@@ -242,3 +242,11 @@ Esses comandos enviam amostras para mostrar como o WhatsApp apresenta cada tipo 
 | `$obter-dados-grupo` | | Mostra informações detalhadas do grupo. |
 | `$obter-metadados-mensagem` | `metadados`, `info-msg` | Mostra metadados da mensagem atual ou da mensagem respondida. |
 | `$raw-message` | `raw` | Exibe os dados brutos da mensagem recebida. |
+
+## ✰ Modo brincadeiras
+
+Administrador ou dono ativado: `$brincadeiras on/off/status`. O modo começa desligado em cada grupo. `$menubrincadeiras` abre as categorias; `$menujogos`, `$menuinteracoes`, `$menurank`, `$menurelacoes`, `$menusocial` e `$menuresenha` mostram os detalhes para administradores.
+
+Os rankings sorteiam entre todos os integrantes. Pares aleatórios e enquetes sociais permitem inscrição com `$participar on/off`, também disponível como `$brincar`.
+
+Consulte a [lista completa de comandos, aliases, regras dos jogos e pontuação](./docs/BRINCADEIRAS.md). Os comandos antigos de abraçar, beijar, socar, tapa, dado e seus aliases continuam disponíveis dentro do modo.

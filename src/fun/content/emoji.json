@@ -1,0 +1,402 @@
+[
+  {
+    "prompt": "⌨️🔤",
+    "answer": "teclado"
+  },
+  {
+    "prompt": "🕒⏳",
+    "answer": "relógio"
+  },
+  {
+    "prompt": "☔🌧️",
+    "answer": "guarda-chuva"
+  },
+  {
+    "prompt": "🪞🙂",
+    "answer": "espelho"
+  },
+  {
+    "prompt": "📖🌍",
+    "answer": "livro"
+  },
+  {
+    "prompt": "✏️📄",
+    "answer": "lápis"
+  },
+  {
+    "prompt": "🧽✏️",
+    "answer": "borracha"
+  },
+  {
+    "prompt": "✂️📄",
+    "answer": "tesoura"
+  },
+  {
+    "prompt": "🧊🥛",
+    "answer": "geladeira"
+  },
+  {
+    "prompt": "🔥🍞",
+    "answer": "forno"
+  },
+  {
+    "prompt": "🌀💨",
+    "answer": "ventilador"
+  },
+  {
+    "prompt": "🛏️😴",
+    "answer": "travesseiro"
+  },
+  {
+    "prompt": "🪜⬆️",
+    "answer": "escada"
+  },
+  {
+    "prompt": "🏢↕️",
+    "answer": "elevador"
+  },
+  {
+    "prompt": "🪟☀️",
+    "answer": "janela"
+  },
+  {
+    "prompt": "🚪🔑",
+    "answer": "porta"
+  },
+  {
+    "prompt": "🔑🔒",
+    "answer": "chave"
+  },
+  {
+    "prompt": "🔒⛓️",
+    "answer": "cadeado"
+  },
+  {
+    "prompt": "🎒📚",
+    "answer": "mochila"
+  },
+  {
+    "prompt": "🧳✈️",
+    "answer": "mala"
+  },
+  {
+    "prompt": "🚲🦵",
+    "answer": "bicicleta"
+  },
+  {
+    "prompt": "🚤🌊",
+    "answer": "barco"
+  },
+  {
+    "prompt": "✈️☁️",
+    "answer": "avião"
+  },
+  {
+    "prompt": "🚆🛤️",
+    "answer": "trem"
+  },
+  {
+    "prompt": "🚌🚏",
+    "answer": "ônibus"
+  },
+  {
+    "prompt": "🚦🚗",
+    "answer": "semáforo"
+  },
+  {
+    "prompt": "🗺️📍",
+    "answer": "mapa"
+  },
+  {
+    "prompt": "🧭⬆️",
+    "answer": "bússola"
+  },
+  {
+    "prompt": "🔭🌟",
+    "answer": "telescópio"
+  },
+  {
+    "prompt": "🔬🦠",
+    "answer": "microscópio"
+  },
+  {
+    "prompt": "🌡️🤒",
+    "answer": "termômetro"
+  },
+  {
+    "prompt": "⚖️📦",
+    "answer": "balança"
+  },
+  {
+    "prompt": "🔦🌑",
+    "answer": "lanterna"
+  },
+  {
+    "prompt": "🕯️🔥",
+    "answer": "vela"
+  },
+  {
+    "prompt": "🔥📦",
+    "answer": "fósforo"
+  },
+  {
+    "prompt": "🪥😁",
+    "answer": "escova de dentes"
+  },
+  {
+    "prompt": "💇🦷",
+    "answer": "pente"
+  },
+  {
+    "prompt": "🧼🫧",
+    "answer": "sabonete"
+  },
+  {
+    "prompt": "🛁🧺",
+    "answer": "toalha"
+  },
+  {
+    "prompt": "🧽🍽️",
+    "answer": "esponja"
+  },
+  {
+    "prompt": "🧹🏠",
+    "answer": "vassoura"
+  },
+  {
+    "prompt": "🧹💧",
+    "answer": "rodo"
+  },
+  {
+    "prompt": "🪣💦",
+    "answer": "balde"
+  },
+  {
+    "prompt": "🪴🚿",
+    "answer": "regador"
+  },
+  {
+    "prompt": "🪴🏺",
+    "answer": "vaso"
+  },
+  {
+    "prompt": "🌱🫘",
+    "answer": "semente"
+  },
+  {
+    "prompt": "🌸🐝",
+    "answer": "flor"
+  },
+  {
+    "prompt": "🌳⬇️",
+    "answer": "raiz"
+  },
+  {
+    "prompt": "🌵💧",
+    "answer": "cacto"
+  },
+  {
+    "prompt": "🌻☀️",
+    "answer": "girassol"
+  },
+  {
+    "prompt": "🐝🍯",
+    "answer": "abelha"
+  },
+  {
+    "prompt": "🦋🐛",
+    "answer": "borboleta"
+  },
+  {
+    "prompt": "🐜👑",
+    "answer": "formiga"
+  },
+  {
+    "prompt": "🕷️🕸️",
+    "answer": "aranha"
+  },
+  {
+    "prompt": "🐞⚫",
+    "answer": "joaninha"
+  },
+  {
+    "prompt": "🐌🏠",
+    "answer": "caracol"
+  },
+  {
+    "prompt": "🐢🛡️",
+    "answer": "tartaruga"
+  },
+  {
+    "prompt": "🐧❄️",
+    "answer": "pinguim"
+  },
+  {
+    "prompt": "🦉🌙",
+    "answer": "coruja"
+  },
+  {
+    "prompt": "🐦🌈",
+    "answer": "tucano"
+  },
+  {
+    "prompt": "🦒🌳",
+    "answer": "girafa"
+  },
+  {
+    "prompt": "🐘💦",
+    "answer": "elefante"
+  },
+  {
+    "prompt": "🦓⚫",
+    "answer": "zebra"
+  },
+  {
+    "prompt": "🦘👶",
+    "answer": "canguru"
+  },
+  {
+    "prompt": "🐪🏜️",
+    "answer": "camelo"
+  },
+  {
+    "prompt": "🐬🌊",
+    "answer": "golfinho"
+  },
+  {
+    "prompt": "🐋💨",
+    "answer": "baleia"
+  },
+  {
+    "prompt": "🐙🖋️",
+    "answer": "polvo"
+  },
+  {
+    "prompt": "🦀↔️",
+    "answer": "caranguejo"
+  },
+  {
+    "prompt": "🐴🌊",
+    "answer": "cavalo-marinho"
+  },
+  {
+    "prompt": "🍍👑",
+    "answer": "abacaxi"
+  },
+  {
+    "prompt": "🍌〰️",
+    "answer": "banana"
+  },
+  {
+    "prompt": "🍉💧",
+    "answer": "melancia"
+  },
+  {
+    "prompt": "🍓🔴",
+    "answer": "morango"
+  },
+  {
+    "prompt": "🍇🟣",
+    "answer": "uva"
+  },
+  {
+    "prompt": "🍊🥤",
+    "answer": "laranja"
+  },
+  {
+    "prompt": "🍋🥤",
+    "answer": "limão"
+  },
+  {
+    "prompt": "🥥💦",
+    "answer": "coco"
+  },
+  {
+    "prompt": "🌽🟡",
+    "answer": "milho"
+  },
+  {
+    "prompt": "🍿🔥",
+    "answer": "pipoca"
+  },
+  {
+    "prompt": "🍞🌾",
+    "answer": "pão"
+  },
+  {
+    "prompt": "🧀🥛",
+    "answer": "queijo"
+  },
+  {
+    "prompt": "🍦❄️",
+    "answer": "sorvete"
+  },
+  {
+    "prompt": "🍫🌰",
+    "answer": "chocolate"
+  },
+  {
+    "prompt": "☕🫘",
+    "answer": "café"
+  },
+  {
+    "prompt": "🎸🎶",
+    "answer": "violão"
+  },
+  {
+    "prompt": "🎹⚫",
+    "answer": "piano"
+  },
+  {
+    "prompt": "🪈💨",
+    "answer": "flauta"
+  },
+  {
+    "prompt": "🥁👋",
+    "answer": "tambor"
+  },
+  {
+    "prompt": "🪗↔️",
+    "answer": "sanfona"
+  },
+  {
+    "prompt": "⚽🏀",
+    "answer": "bola"
+  },
+  {
+    "prompt": "🎾🏸",
+    "answer": "raquete"
+  },
+  {
+    "prompt": "🏆🎉",
+    "answer": "troféu"
+  },
+  {
+    "prompt": "🥇🎖️",
+    "answer": "medalha"
+  },
+  {
+    "prompt": "📣💨",
+    "answer": "apito"
+  },
+  {
+    "prompt": "📅🗓️",
+    "answer": "calendário"
+  },
+  {
+    "prompt": "✉️📬",
+    "answer": "envelope"
+  },
+  {
+    "prompt": "✉️🏷️",
+    "answer": "selo"
+  },
+  {
+    "prompt": "📸🖼️",
+    "answer": "fotografia"
+  },
+  {
+    "prompt": "🧩🖼️",
+    "answer": "quebra-cabeça"
+  }
+]

@@ -77,10 +77,12 @@ export function menuMessage(type = "principal", context = {}) {
     ],
     brincadeiras: [
       section("brincadeiras", [
-        command("dado"), command("abracar", "@pessoa"), command("beijar", "@pessoa"),
-        command("tapa", "@pessoa"), command("socar", "@pessoa"), command("lutar", "@pessoa"),
-        command("jantar", "@pessoa"), command("matar", "@pessoa"),
+        command("brincadeiras", "on/off/status"), command("menujogos"),
+        command("menuinteracoes"), command("menurank"), command("menurelacoes"),
+        command("menusocial"), command("menuresenha"),
+        command("pontos"), command("rankjogos"), command("participar", "on/off"),
       ]),
+      `✰ ${toSmallCaps("rankings sorteiam entre todos os integrantes do grupo.")}`,
     ],
     ia: [
       section("inteligencia artificial", [

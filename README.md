@@ -100,6 +100,14 @@ Cadastre a nova conta e envie **`king private`** no privado do bot a partir dela
 
 O [avatar original da Pavuna Private](./assets/images/pavuna-private-avatar.jpg) acompanha o projeto. Para usá-lo no perfil público, selecione-o nas configurações da conta do bot no WhatsApp. As variantes com estrelas continuam em `assets/images` como alternativas.
 
+## Modo brincadeiras
+
+Um administrador ou dono ativado pode usar `$brincadeiras on` no grupo. O padrão é desligado e a configuração é independente por grupo. `$brincadeiras off` encerra partidas e pedidos pendentes; pontos e relacionamentos continuam salvos. Veja `$menubrincadeiras` e os [comandos, regras, aliases e conteúdo local](./docs/BRINCADEIRAS.md).
+
+**Os rankings aleatórios incluem todos os integrantes do grupo**, sem exigir inscrição. Cada lista sorteia até 10 diferentes, com resultado fictício estável durante o dia. `$participar on/off` só controla pares sorteados e votações sociais.
+
+São 16 comandos de jogos, interações animadas, relacionamentos fictícios, enquetes e placar por grupo. As partidas usam comandos explícitos; conversas comuns não viram jogadas. No jokenpo entre duas pessoas, o bot recebe as escolhas no privado e só as revela juntas. As perguntas têm tradução gratuita, cache e alternativa local em português. Há 1.850 registros locais em 13 bancos e nenhuma nova dependência.
+
 ## TikTok e figurinhas de texto
 
 `$tik-tok`, `$ttk`, `$tik` e `$tiktok` usam exclusivamente a DrummerDuck. Aceitam links completos, móveis e curtos, inclusive no texto compartilhado ou na mensagem respondida. O vídeo é enviado como mídia, citando o pedido. `$tik-tok-audio` e seus aliases também usam a DrummerDuck e extraem o áudio com o FFmpeg já instalado no Termux. Os outros downloads continuam com suas integrações anteriores. Não há download automático de links sem comando.

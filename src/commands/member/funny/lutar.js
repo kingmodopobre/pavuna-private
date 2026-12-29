@@ -1,9 +1,10 @@
+import { withFunGuard } from "../../../fun/guard.js";
 import path from "node:path";
 import { ASSETS_DIR, PREFIX } from "../../../config.js";
 import { InvalidParameterError } from "../../../errors/index.js";
 import { onlyNumbers } from "../../../utils/index.js";
 
-export default {
+const command = {
   name: "lutar",
   description: "Lute um mano a mano ou bata no seu inimigo!",
   commands: ["lutar", "luta"],
@@ -49,3 +50,5 @@ export default {
     );
   },
 };
+
+export default { ...command, category: "brincadeiras", handle: withFunGuard(command.handle) };
