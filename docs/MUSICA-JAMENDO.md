@@ -8,16 +8,17 @@ O alias `play` foi transferido da integração antiga para a pesquisa Jamendo;
 
 ## Configurar a aplicação
 
-1. Entre ou cadastre sua conta no [portal Jamendo](https://devportal.jamendo.com/).
-2. Crie uma aplicação de leitura para o bot e obtenha o Client ID individual.
-   A descrição deve informar o repositório público do projeto.
-3. Acrescente `JAMENDO_CLIENT_ID=seu_client_id` ao `.env` local sem apagar outras
-   variáveis. Reinicie o bot. Não publique o arquivo `.env`.
+1. Obtenha o Client ID da sua aplicação no [portal Jamendo](https://devportal.jamendo.com/).
+   A aplicação padrão criada no cadastro também pode ser usada.
+2. Execute `node scripts/configure-jamendo.mjs` na pasta do bot em cada aparelho.
+3. Cole somente o Client ID. O script valida o acesso antes de salvar e atualiza
+   `JAMENDO_CLIENT_ID` no `.env` privado sem apagar outras variáveis. Reinicie o bot.
 
-O cadastro encontrado no portal exige usuário, e-mail, senha, organização e país.
-Nesta entrega não havia conta conectada nem Client ID fornecido; a geração da
-credencial está pendente dessa etapa de cadastro/login. Nenhuma chave de terceiros
-ou valor inventado foi configurado.
+O Client ID fornecido pelo proprietário foi configurado e validado nesta cópia
+local do computador. O Client Secret não é necessário para estas consultas e não
+foi usado nem salvo. O `.env` não é publicado: configure o celular separadamente
+depois de atualizar o código. Também é possível editar `JAMENDO_CLIENT_ID`
+diretamente no `.env` local.
 
 As opções também estão no `.env.example`:
 
@@ -101,6 +102,8 @@ Criados:
 - `src/music/command.js` e `private.js`: apresentação, escolhas, cooldown e rota privada.
 - `src/commands/member/downloads/musica.js`: registro dos comandos.
 - `scripts/music-library.mjs`: importação e listagem da biblioteca local.
+- `scripts/configure-jamendo.mjs`: validação e configuração privada do Client ID.
+- `scripts/configure-jamendo.test.mjs`: preservação da configuração existente.
 - `src/test/jamendo.test.js`, `musicCommand.test.js` e `musicLibrary.test.js`.
 
 Alterados: `.env.example`, `src/menu.js` apenas na categoria de downloads,
@@ -113,7 +116,7 @@ de vídeo não foram substituídos. **Nenhuma dependência instalada ou removida
 
 ## Testes executados
 
-`npm run test:all`: **359 testes passaram**, 62 suítes, zero falhas, cancelados ou
+`npm run test:all`: **360 testes passaram**, 62 suítes, zero falhas, cancelados ou
 ignorados. A verificação inclui os testes anteriores do projeto.
 
 Os novos testes cobrem nome/artista/álbum, acentos, resultado ausente, campo opcional,
@@ -123,22 +126,37 @@ prefixo real e alternativo nos exemplos gerados, escolha privada por usuário e
 conversa, expiração, botões Baileys, capa e alternativa em texto, permissões de grupo,
 privado, cooldown, eventos repetidos, envio local, bytes, formato e bloqueio de
 arquivos que saiam da biblioteca. A restrição de redirects foi testada no helper.
+O configurador também foi testado: preserva as demais variáveis, substitui uma
+configuração anterior e mantém o arquivo intacto quando a validação falha.
 
 Provas adicionais reais:
 
+- O comando `node scripts/configure-jamendo.mjs` foi executado com o Client ID
+  fornecido: validou a API, preservou as outras variáveis do `.env` e não exibiu
+  a credencial na saída.
 - A API Jamendo foi consultada com um ID propositalmente inválido e respondeu com
   o código documentado **5**. O módulo identificou a configuração inválida.
+- Com o Client ID válido, as buscas por `instrumental`, `lofi` e `eletrônica`
+  retornaram dez faixas cada, incluindo licença, opção oficial de download e capa.
+- A busca pelo artista `Shenoz` retornou dez faixas e incluiu o artista procurado.
+  Uma sequência alfabética sem correspondência retornou zero resultados. A consulta
+  por ID de uma faixa existente também funcionou. O campo de busca livre da API
+  pode interpretar pontuação e sugerir resultados mais amplos; a ordem final leva
+  em conta os metadados e a relevância fornecida pelo catálogo.
+- A capa real de uma busca `instrumental` foi recebida: **19.841 bytes**. O
+  controlador montou a mensagem com a identidade visual e cinco botões, entregue
+  a um socket simulado. Nenhum conteúdo de áudio externo foi solicitado.
 - O áudio de exemplo já presente no projeto passou por cabeçalho e FFprobe real:
   MP3, **69.696 bytes**, **5 segundos**.
 - O importador foi executado numa cópia temporária isolada com esse arquivo local:
   uma faixa foi cadastrada, `authorized: true`, e os bytes copiados eram idênticos.
   A cópia temporária foi removida; a biblioteca real do usuário não foi alterada.
 
-Limites da validação: a pesquisa real com Client ID válido e a criação da aplicação
-dependem do cadastro/login no portal. Pesquisas bem-sucedidas, capas e envios WhatsApp
-foram testados com respostas/sockets simulados. Não foi feita conexão com uma conta
-WhatsApp real nem baixado áudio externo. A licença e a disponibilidade efetiva
-continuam sujeitas ao catálogo e ao download oficial da plataforma.
+Limites da validação: não foi feita conexão com uma conta WhatsApp real. A entrega
+e as interações do WhatsApp foram testadas com sockets simulados; as consultas e a
+capa acima vieram da API real. Não foi baixado áudio externo. A licença e a
+disponibilidade efetiva continuam sujeitas ao catálogo e ao download oficial da
+plataforma.
 
 Referências: [tracks](https://developer.jamendo.com/v3.0/tracks),
 [códigos de resposta](https://developer.jamendo.com/v3.0/response-codes),
