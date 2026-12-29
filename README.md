@@ -110,7 +110,23 @@ São 16 comandos de jogos, interações animadas, relacionamentos fictícios, en
 
 As respostas mostram o resultado sem rodapés explicativos sobre sorteios, participação ou avaliações. As molduras e menus usam `☠`, mantendo o banner original e as menções nativas.
 
-## TikTok e figurinhas de texto
+## Pesquisa de músicas
+
+`$play busca`, `$musica busca` e `$buscar musica busca` pesquisam faixas e artistas no catálogo Jamendo. O melhor resultado aparece com capa, artista, álbum, duração, lançamento, créditos, licença e página oficial. Quando a faixa permite download e tem licença reconhecida, o bot oferece o link oficial. Até cinco resultados ficam disponíveis para escolha durante 60 segundos, somente para quem pesquisou e naquela conversa. `$playinfo busca`, `$playinfo ID` ou `$playinfo` consultam informações.
+
+Configure `JAMENDO_CLIENT_ID` no `.env` local com o Client ID da sua aplicação criada no [painel Jamendo](https://devportal.jamendo.com/). Reinicie o bot depois de configurar. Há cache de metadados por 60 segundos, deduplicação, duas consultas simultâneas e contador mensal local de até `JAMENDO_MONTHLY_LIMIT` (30.000 por padrão). `PAVUNA_MUSIC_PRIVATE=false` desliga esses comandos no PV. Uma restrição `PAVUNA_ONLY_GROUP_ID` exige `PAVUNA_MUSIC_PRIVATE=true` explícito para liberar o privado.
+
+Para enviar um áudio próprio ou de sua biblioteca local autorizada, importe o arquivo no aparelho:
+
+```bash
+node scripts/music-library.mjs add "$HOME/storage/downloads/minha-faixa.mp3" --name "Minha faixa" --artist "Meu nome" --authorized
+```
+
+Depois use `$play local Minha faixa`. O áudio local é enviado como música, sem mensagem de voz e sem recompressão. Os arquivos e o catálogo ficam em `assets/local/music/`, fora do Git. O limite é de 16 MiB por áudio. Os resultados remotos oferecem os links oficiais; o bot não baixa áudio externo da Jamendo.
+
+`$play` passou a ser o comando da nova pesquisa. Os comandos antigos `$play-audio` e `$pa` continuam disponíveis com o funcionamento anterior. A integração não exige novas dependências. Veja [configuração, arquivos, testes e limitações](./docs/MUSICA-JAMENDO.md).
+
+## Vídeos e figurinhas
 
 `$tik-tok`, `$ttk`, `$tik` e `$tiktok` usam a DrummerDuck como principal e a TikWM como reserva automática. Aceitam links completos, móveis e curtos, inclusive no texto compartilhado ou na mensagem respondida, em grupos e no privado. O vídeo é enviado como mídia, citando o pedido. `$tik-tok-audio` e seus aliases usam o mesmo fluxo e extraem o áudio com o FFmpeg já instalado no Termux. Os outros downloads continuam com suas integrações anteriores. Não há download automático de links sem comando.
 

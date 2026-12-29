@@ -35,10 +35,11 @@ export function parsePublicURL(value) {
 /** HTTPS com DNS validado e fixado na conexão; redirects são revalidados. */
 export async function safeRequest(value, options = {}) {
   const { method = "GET", headers = {}, body, timeoutMs = 30_000,
-    signal = AbortSignal.timeout(timeoutMs), authorizationOrigin, resolve = lookup } = options;
+    signal = AbortSignal.timeout(timeoutMs), authorizationOrigin, allowedOrigins, resolve = lookup } = options;
   let url = parsePublicURL(value);
   for (let redirects = 0; redirects <= 4; redirects++) {
     signal.throwIfAborted();
+    if (allowedOrigins && !allowedOrigins.includes(url.origin)) throw new Error("UNSAFE_REDIRECT_ORIGIN");
     const hostname = url.hostname.replace(/^\[|\]$/g, "");
     const addresses = isIP(hostname) ? [{ address: hostname, family: isIP(hostname) }]
       : await new Promise((accept, reject) => {

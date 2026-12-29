@@ -67,6 +67,8 @@ export function menuMessage(type = "principal", context = {}) {
     ],
     downloads: [
       section("downloads", [
+        command("play", toSmallCaps("busca")), command("musica", toSmallCaps("busca")),
+        command("buscar", toSmallCaps("musica busca")), command("playinfo"),
         command("play-audio", toSmallCaps("busca")), command("play-video", toSmallCaps("busca")),
         command("yt-mp3", "url"), command("yt-mp4", "url"),
         command("tik-tok", "url"), command("tik-tok-audio", "url"),

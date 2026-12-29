@@ -151,7 +151,10 @@ Os filtros podem remover automaticamente membros que violem uma regra ativa.
 | `$xtwitter <URL>` | `twitter`, `x` | Baixa vídeos ou imagens de uma publicação do X. |
 | `$yt-mp3 <URL>` | `youtube-mp3`, `yt-audio`, `youtube-audio`, `mp3` | Baixa o áudio de um vídeo do YouTube. |
 | `$yt-mp4 <URL>` | `youtube-mp4`, `yt-video`, `youtube-video`, `mp4` | Baixa vídeo do YouTube. |
-| `$play-audio <busca>` | `play`, `pa` | Busca pelo título ou artista e envia o áudio. |
+| `$play <busca>` | `musica` | Pesquisa catálogo, capa, créditos e link oficial; envia áudio da biblioteca local autorizada. |
+| `$buscar musica <busca>` | | Pesquisa músicas ou artistas no catálogo. |
+| `$playinfo [busca ou ID]` | | Consulta informações; sem argumento, mostra o último resultado da pessoa nesta conversa. |
+| `$play-audio <busca>` | `pa` | Mantém a busca e o envio de áudio da integração anterior. |
 | `$play-video <busca>` | `pv` | Busca pelo título e envia o vídeo. |
 | `$pinterest <busca>` | `pin` | Busca imagens no Pinterest e as envia separadamente. |
 | `$yt-search <busca>` | `youtube-search` | Mostra os resultados da busca de vídeos no YouTube. |

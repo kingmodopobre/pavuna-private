@@ -1,0 +1,146 @@
+# Pesquisa de música e biblioteca local
+
+Comandos: `{prefix}play busca`, `{prefix}musica busca`, `{prefix}buscar musica busca`
+e `{prefix}playinfo [busca ou ID]`. O prefixo vem de `getPrefix`, que atualmente
+retorna `$` neste projeto. O reconhecimento de comandos não foi modificado.
+O alias `play` foi transferido da integração antiga para a pesquisa Jamendo;
+`play-audio` e `pa` mantêm o handler anterior. Não há aliases duplicados.
+
+## Configurar a aplicação
+
+1. Entre ou cadastre sua conta no [portal Jamendo](https://devportal.jamendo.com/).
+2. Crie uma aplicação de leitura para o bot e obtenha o Client ID individual.
+   A descrição deve informar o repositório público do projeto.
+3. Acrescente `JAMENDO_CLIENT_ID=seu_client_id` ao `.env` local sem apagar outras
+   variáveis. Reinicie o bot. Não publique o arquivo `.env`.
+
+O cadastro encontrado no portal exige usuário, e-mail, senha, organização e país.
+Nesta entrega não havia conta conectada nem Client ID fornecido; a geração da
+credencial está pendente dessa etapa de cadastro/login. Nenhuma chave de terceiros
+ou valor inventado foi configurado.
+
+As opções também estão no `.env.example`:
+
+| Variável | Uso |
+|---|---|
+| `JAMENDO_CLIENT_ID` | Credencial da aplicação de leitura. |
+| `JAMENDO_MONTHLY_LIMIT` | Orçamento local mensal, padrão 30.000 e máximo 35.000 consultas. A franquia efetiva é a do plano contratado no portal. |
+| `PAVUNA_MUSIC_PRIVATE` | `false` desliga o módulo no privado. Com `PAVUNA_ONLY_GROUP_ID`, o privado exige `true` explícito. |
+
+O contador fica em `database/jamendo-usage.json`, ignorado pelo Git. As reservas
+são síncronas e a gravação é atômica. Reiniciar não zera a contagem do mês. Hits de
+cache e consultas simultâneas deduplicadas não consomem novas chamadas.
+
+## Pesquisa e escolha
+
+A API é consultada por HTTPS, com `include=licenses`, MP3 de boa qualidade indicado
+nos metadados, `limit=10`, `order=relevance` e inclusão de singles e faixas de álbum.
+Nome, artista e álbum são considerados no ajuste de relevância, com normalização
+de acentos, caixa, espaços e pequenas diferenças nas palavras. O melhor resultado
+é apresentado automaticamente. Até quatro alternativas, somadas ao resultado
+principal, completam as cinco opções. Se botões não forem aceitos pelo cliente,
+as opções são enviadas em texto com o comando de seleção e o prefixo real.
+
+As escolhas têm token, autor e conversa vinculados e expiram em 60 segundos.
+Uma seleção de outra pessoa ou de outro grupo é recusada. Eventos duplicados
+e cliques repetidos na mesma opção não repetem o envio. Há cooldown de três
+segundos por pessoa/conversa, duas consultas simultâneas e fila máxima de 20.
+As consultas têm prazo de 15 segundos incluindo fila, validação e resposta.
+
+O cache só mantém metadados em memória durante 60 segundos, até 200 pesquisas.
+Seleções são limitadas a 500 e a consulta do último resultado dura cinco minutos.
+Um coletor único remove sessões vencidas. Não são gravadas cópias de áudios externos.
+Os dados da consulta vão à Jamendo; identificadores do WhatsApp não vão à API.
+
+A mensagem apresenta capa quando disponível, título, artista, álbum, duração,
+data quando informada, licença e página oficial. Os créditos ao artista e à Jamendo
+são mantidos. O link de download só é mostrado com `audiodownload_allowed === true`,
+URL HTTPS oficial e licença Creative Commons identificável. Sem autorização, a
+página oficial continua disponível. Capas são limitadas a 2 MiB; capa indisponível
+não impede o envio das informações. O módulo não solicita o conteúdo dos campos
+de áudio remoto; o usuário pode abrir o download oficial oferecido pelo catálogo.
+
+URLs são analisadas por parser. O cliente restringe a consulta à origem da API,
+usa DNS público validado e impede redirects com credenciais para outro domínio.
+Chaves não aparecem em legendas, botões ou logs. As falhas são apresentadas em
+português e sem respostas técnicas da API; códigos de diagnóstico ficam no console.
+
+## Áudio local autorizado
+
+No Termux, importe um arquivo seu ou autorizado por você:
+
+```bash
+node scripts/music-library.mjs add "$HOME/storage/downloads/faixa.mp3" --name "Minha faixa" --artist "Meu nome" --album "Meu álbum" --authorized
+node scripts/music-library.mjs list
+```
+
+Use `{prefix}play local Minha faixa` para buscar somente na biblioteca. A busca normal
+também considera os arquivos cadastrados. Se a API estiver sem chave ou indisponível,
+um resultado local correspondente continua funcionando.
+
+O importador copia o arquivo, preserva os bytes e grava o catálogo atomicamente em
+`assets/local/music/catalog.json`. Esse diretório já é ignorado pelo Git. A marca
+`authorized: true` é obrigatória. Existem até 500 faixas; cada arquivo pode ter até
+16 MiB. MP3, AAC, M4A, Ogg/Opus e WAV compatíveis são aceitos após validar cabeçalho,
+tamanho, caminho e FFprobe. O instalador Termux já inclui FFmpeg/FFprobe.
+
+O envio usa arquivo local em streaming, `ptt: false`, formato original e citação do
+pedido. `playinfo` mostra dados sem enviar o áudio, inclusive quando se escolhe uma
+alternativa. Caminhos fora da biblioteca e atalhos que saiam dela são recusados.
+A autorização é conferida novamente antes do envio. Uma capa local opcional pode
+ser indicada no campo `cover` do catálogo com caminho relativo à mesma pasta.
+
+## Arquivos e dependências
+
+Criados:
+
+- `src/services/jamendo.js`: consulta, timeout, fila, cache, deduplicação e erros.
+- `src/music/metadata.js`, `errors.js` e `usage.js`: validação, relevância, licenças,
+  mensagens, logs e cota mensal.
+- `src/music/library.js`: catálogo autorizado e validação de áudio local.
+- `src/music/command.js` e `private.js`: apresentação, escolhas, cooldown e rota privada.
+- `src/commands/member/downloads/musica.js`: registro dos comandos.
+- `scripts/music-library.mjs`: importação e listagem da biblioteca local.
+- `src/test/jamendo.test.js`, `musicCommand.test.js` e `musicLibrary.test.js`.
+
+Alterados: `.env.example`, `src/menu.js` apenas na categoria de downloads,
+`src/commands/member/downloads/play-audio.js` apenas para realocar o alias `play`,
+`src/middlewares/onMesssagesUpsert.js` para acrescentar a rota privada específica,
+`src/services/httpMedia.js` com uma restrição opcional de origem, seu teste e a
+documentação. O comportamento padrão do helper HTTP continua igual para os outros
+serviços. Banners, figurinhas, brincadeiras, regras administrativas e integrações
+de vídeo não foram substituídos. **Nenhuma dependência instalada ou removida.**
+
+## Testes executados
+
+`npm run test:all`: **359 testes passaram**, 62 suítes, zero falhas, cancelados ou
+ignorados. A verificação inclui os testes anteriores do projeto.
+
+Os novos testes cobrem nome/artista/álbum, acentos, resultado ausente, campo opcional,
+licença e flag de download, URL inválida, chave ausente/inválida, HTTP 429/503,
+timeout, JSON inválido, cache e deduplicação, orçamento mensal entre reinicializações,
+prefixo real e alternativo nos exemplos gerados, escolha privada por usuário e
+conversa, expiração, botões Baileys, capa e alternativa em texto, permissões de grupo,
+privado, cooldown, eventos repetidos, envio local, bytes, formato e bloqueio de
+arquivos que saiam da biblioteca. A restrição de redirects foi testada no helper.
+
+Provas adicionais reais:
+
+- A API Jamendo foi consultada com um ID propositalmente inválido e respondeu com
+  o código documentado **5**. O módulo identificou a configuração inválida.
+- O áudio de exemplo já presente no projeto passou por cabeçalho e FFprobe real:
+  MP3, **69.696 bytes**, **5 segundos**.
+- O importador foi executado numa cópia temporária isolada com esse arquivo local:
+  uma faixa foi cadastrada, `authorized: true`, e os bytes copiados eram idênticos.
+  A cópia temporária foi removida; a biblioteca real do usuário não foi alterada.
+
+Limites da validação: a pesquisa real com Client ID válido e a criação da aplicação
+dependem do cadastro/login no portal. Pesquisas bem-sucedidas, capas e envios WhatsApp
+foram testados com respostas/sockets simulados. Não foi feita conexão com uma conta
+WhatsApp real nem baixado áudio externo. A licença e a disponibilidade efetiva
+continuam sujeitas ao catálogo e ao download oficial da plataforma.
+
+Referências: [tracks](https://developer.jamendo.com/v3.0/tracks),
+[códigos de resposta](https://developer.jamendo.com/v3.0/response-codes),
+[portal](https://devportal.jamendo.com/) e
+[termos de uso](https://devportal.jamendo.com/api_terms_of_use).

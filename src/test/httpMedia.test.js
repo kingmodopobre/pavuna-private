@@ -49,3 +49,21 @@ test("body limits apply even without content-length", async () => {
   await assert.rejects(readLimitedBody({ headers: {}, body: Readable.from([Buffer.alloc(10), Buffer.alloc(10)]) }, 15), /SIZE_LIMIT/);
   await assert.rejects(readLimitedBody({ headers: { "content-length": "100" }, body: Readable.from([]) }, 10), /SIZE_LIMIT/);
 });
+
+test("a metadata endpoint can forbid redirects to another origin before credentials leave its host", async (t) => {
+  let requests = 0;
+  const mocked = mock.method(https, "request", (_url, _options, callback) => {
+    requests++;
+    const handle = new EventEmitter();
+    handle.end = () => {
+      const response = Readable.from([]); response.statusCode = 302; response.headers = { location: "https://elsewhere.example/path?client_id=test-only" };
+      queueMicrotask(() => callback(response));
+    };
+    return handle;
+  });
+  t.after(() => mocked.mock.restore());
+  await assert.rejects(safeRequest("https://api.jamendo.com/v3.0/tracks/?client_id=test-only", {
+    allowedOrigins: ["https://api.jamendo.com"], resolve: async () => [{ address: "8.8.8.8", family: 4 }],
+  }), /UNSAFE_REDIRECT_ORIGIN/);
+  assert.equal(requests, 1);
+});

@@ -9,7 +9,7 @@ import {
 export default {
   name: "play-audio",
   description: "Faço o download de músicas",
-  commands: ["play-audio", "play", "pa"],
+  commands: ["play-audio", "pa"],
   usage: `${PREFIX}play-audio MC Hariel`,
   /**
    * @param {CommandHandleProps} props
