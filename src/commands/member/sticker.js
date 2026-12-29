@@ -10,7 +10,7 @@ import { createSticker } from "../../services/sticker.js";
 
 export default {
   name: "sticker",
-  description: "Cria figurinhas de imagem, gif ou vídeo (máximo 10 segundos).",
+  description: "Cria figurinhas com seu nome no pacote e a assinatura do bot (vídeos de até 10 segundos).",
   commands: ["f", "s", "sticker", "fig"],
   usage: `${PREFIX}sticker (marque ou responda uma imagem/gif/vídeo)`,
   /**

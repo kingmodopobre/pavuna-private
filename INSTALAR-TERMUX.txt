@@ -17,6 +17,13 @@ dispositivo > Conectar com numero de telefone. Use o codigo do Termux.
 Depois envie king private no PV do bot, pela conta cadastrada como dona.
 Adicione o bot ao grupo como administrador e envie $menu.
 
+Menus e catalogo sao de administracao do grupo: $menu, $menuadm,
+$menudono, $menufig e $comandos. O dono ativado tambem tem acesso.
+Admin pode enviar l sozinho para receber o convite com botao Copiar link.
+O bot tambem precisa ser administrador para consultar o convite.
+No $fig, o pacote tem o nome de quem pediu e o autor e 🎈 Pavuna Private.
+O tk continua sem prefixo, com o nome de quem pediu e autor vazio.
+
 O bot confere o GitHub a cada 60 segundos enquanto esta rodando.
 Ao encontrar uma versao publicada, baixa os arquivos e reinicia.
 database/, .env, assets/auth/ e a imagem personalizada ficam no celular.

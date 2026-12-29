@@ -5,10 +5,10 @@ import { tmpdir } from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import webp from "node-webpmux";
-import menuCommand from "../commands/member/menu.js";
+import menuCommand from "../commands/admin/menu.js";
 import { getMenuBannerPath } from "../branding.js";
 import { extractDataFromMessage, findCommandImport, baileysIs } from "../utils/index.js";
-import { verifyPrefix } from "../middlewares/index.js";
+import { checkPermission, verifyPrefix } from "../middlewares/index.js";
 
 function groupMessage(text, quotedMessage) {
   return {
@@ -77,10 +77,10 @@ test("replying with bare tk returns a valid sticker with the sender name and the
 test("all menu aliases send a real image and the selected section within the caption budget", async () => {
   await access(getMenuBannerPath());
   for (const [name, label] of [
-    ["menu", "menu"], ["help", "menu"],
-    ["menuadm", "administração"], ["menuadmin", "administração"],
-    ["menudono", "dono"], ["menuowner", "dono"],
-    ["menufig", "figurinhas"], ["menufigurinhas", "figurinhas"],
+    ["menu", "MENU PRINCIPAL"], ["help", "MENU PRINCIPAL"],
+    ["menuadm", "ADMINISTRAÇÃO"], ["menuadmin", "ADMINISTRAÇÃO"],
+    ["menudono", "DONO"], ["menuowner", "DONO"],
+    ["menufig", "FIGURINHAS"], ["menufigurinhas", "FIGURINHAS"],
   ]) {
     const found = await findCommandImport(name);
     assert.equal(found.command.name, "menu", name);
@@ -96,4 +96,24 @@ test("all menu aliases send a real image and the selected section within the cap
     assert(sent[0].caption.length <= 1000, `${name}: ${sent[0].caption.length}`);
     assert.equal(sent[0].file, getMenuBannerPath());
   }
+});
+
+test("every menu and catalog alias requires group administration while tk remains a member command", async () => {
+  const webMessage = groupMessage("$menu");
+  for (const alias of [...menuCommand.commands, "comandos", "catalogo"]) {
+    const { type } = await findCommandImport(alias);
+    assert.equal(type, "admin", alias);
+    const context = {
+      type, webMessage, remoteJid: webMessage.key.remoteJid,
+      userLid: webMessage.key.participant,
+    };
+    for (const [role, allowed] of [[null, false], ["admin", true], ["superadmin", true]]) {
+      const socket = { groupMetadata: async () => ({ participants: [{ id: context.userLid, admin: role }] }) };
+      assert.equal(await checkPermission({ ...context, socket }), allowed, `${alias}: ${role}`);
+    }
+    const unavailable = { groupMetadata: async () => { throw new Error("offline"); } };
+    assert.equal(await checkPermission({ ...context, socket: unavailable }), false, alias);
+  }
+  assert.equal((await findCommandImport("tk")).type, "member");
+  assert.equal((await findCommandImport("fig")).type, "member");
 });

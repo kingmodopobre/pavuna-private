@@ -4,7 +4,7 @@ import { menuMessage } from "../../menu.js";
 
 export default {
   name: "menu",
-  description: "Abre os menus da Pavuna Private",
+  description: "Abre os menus da Pavuna Private para administradores",
   commands: ["menu", "help", "menuadm", "menuadmin", "menudono", "menuowner", "menufig", "menufigurinhas"],
   usage: PREFIX + "menu",
   /** @param {CommandHandleProps} props */

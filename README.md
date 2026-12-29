@@ -1,10 +1,12 @@
 # ✦ Pavuna Private
 
-![Banner da Pavuna Private](./assets/images/pavuna-private-banner-estrelas.png)
+![Banner da Pavuna Private](./assets/images/pavuna-private-banner.jpg)
 
 **Bot de moderação e utilidades para grupos de WhatsApp.** O prefixo é **`$`**. Use **`$menu`** para abrir o menu e **`$comandos`** para receber o [catálogo completo](./COMANDOS.md).
 
-Os menus têm molduras de estrelas e uma identidade própria com o balão vermelho. Use `$menuadm`, `$menudono` e `$menufig` para abrir cada seção. O banner acompanha as imagens de menu; uma imagem sua definida por `$set-menu-image` continua tendo prioridade.
+O banner e o avatar originais, com o balão vermelho, são o padrão. Os textos usam molduras, estrelas e negrito. `$menu`, `$menuadm`, `$menudono`, `$menufig` e `$comandos`, incluindo seus aliases, são comandos de administração do grupo; o dono ativado também tem acesso. Uma imagem sua definida por `$set-menu-image` continua tendo prioridade.
+
+A identidade também aparece nas respostas de comandos, avisos, boas-vindas, saídas e legendas. Links, menções e blocos de código são preservados; a decoração não altera os metadados das figurinhas nem o conteúdo copiado pelos botões.
 
 ## GitHub e instalação no Termux
 
@@ -87,11 +89,13 @@ Cadastre a nova conta e envie **`king private`** no privado do bot a partir dela
 ## Atalhos no grupo
 
 - **`a`** abre o grupo, **`f`** fecha e **`d`** apaga a mensagem à qual responde. Envie uma letra minúscula sozinha.
+- **`l`**, sozinho, envia o convite do grupo com botão **Copiar link**. É de administração e o bot também precisa ser administrador para consultar o convite. O endereço acompanha a mensagem; se o envio interativo falhar, ele é enviado em texto. A exibição do botão depende do aplicativo do WhatsApp.
 - **`$antinuke 1`** ativa a proteção de cargos do grupo. Consulte [as regras de moderação e os aliases](./COMANDOS.md).
 - **`$mute`** apaga novas mensagens recebidas da pessoa enquanto durar o mute. **`$unmute`** libera o envio.
 - **`tk`**, sem prefixo, reutiliza a figurinha respondida com seu nome de exibição no WhatsApp no pacote. Responda à figurinha no grupo e mande só `tk`. Os aliases `,tk`, `$tk` e `$roubo` continuam disponíveis.
+- **`$fig`**, `$sticker`, `$s` e `$f` criam figurinhas com o nome de quem pediu no pacote e **🎈 Pavuna Private** como autor. No `tk`, o autor continua vazio. O comando `$rename` continua permitindo pacote e autor definidos manualmente.
 
-O [avatar da Pavuna Private](./assets/images/pavuna-private-avatar-estrelas.png) acompanha o projeto. Para usá-lo no perfil público, selecione-o nas configurações da conta do bot no WhatsApp. As artes anteriores também continuam na pasta `assets/images`.
+O [avatar original da Pavuna Private](./assets/images/pavuna-private-avatar.jpg) acompanha o projeto. Para usá-lo no perfil público, selecione-o nas configurações da conta do bot no WhatsApp. As variantes com estrelas continuam em `assets/images` como alternativas.
 
 ## Créditos
 

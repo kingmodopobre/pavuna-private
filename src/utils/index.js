@@ -19,6 +19,7 @@ const bareGroupCommands = new Map([
   ["a", "abrir"],
   ["f", "fechar"],
   ["d", "delete"],
+  ["l", "linkgrupo"],
   ["tk", "tk"],
   [",tk", "tk"],
 ]);

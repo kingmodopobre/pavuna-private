@@ -11,9 +11,10 @@
 | `a` | Abre o grupo para todos enviarem mensagens. |
 | `f` | Fecha o grupo para que só administradores enviem mensagens. |
 | `d` | Apaga a mensagem à qual você respondeu. |
+| `l` | Envia o link do grupo com botão para copiar. |
 | `tk` | Responda a uma figurinha para reutilizá-la com seu nome no pacote, sem prefixo. |
 
-`a`, `f` e `d` são atalhos de **administração**. Use a letra exata, minúscula e sozinha. Para `d`, responda à mensagem e envie só a letra. O atalho `tk` é de **membros**: responda à figurinha e mande só `tk`. Também aceita `TK` e espaços antes ou depois. `,tk`, `$tk` e `$roubo` continuam disponíveis.
+`a`, `f`, `d` e `l` são atalhos de **administração**. Use a letra exata, minúscula e sozinha. Para `d`, responda à mensagem e envie só a letra. O atalho `tk` é de **membros**: responda à figurinha e mande só `tk`. Também aceita `TK` e espaços antes ou depois. `,tk`, `$tk` e `$roubo` continuam disponíveis.
 
 ### Ativação do dono
 
@@ -59,7 +60,7 @@ Se a ativação ficar sem resposta, envie `$meu-lid` no privado do bot pela cont
 | `$only-admin <1/0>` | `only-adm`, `only-administrator`, `only-administrators`, `only-admins`, `so-adm`, `so-admin`, `so-administrador`, `so-administradores`, `so-admins` | Limita a execução de comandos a administradores. |
 | `$hide-tag [texto]` | `to-tag`, `marcar`, `marca`, `tag-all` | Envia um aviso mencionando os participantes do grupo. |
 | `$set-name <nome>` | `set-group-name`, `mudar-nome-grupo`, `nome-grupo` | Altera o nome do grupo. |
-| `$link-grupo` | `link-gp` | Mostra o link de convite do grupo. |
+| `$link-grupo` ou `l` sozinho | `link-gp` | Envia o convite com botão **Copiar link** e o endereço visível. Se o envio do botão falhar, envia o convite em texto. |
 | `$limpar-chat` | `clean-chat`, `clean`, `clear-chat`, `clear`, `lc`, `limpa-chat`, `limpa`, `limpar` | Envia um separador no chat. As mensagens anteriores continuam no histórico. |
 | `$agendar-mensagem <mensagem> / <tempo>` | `agendar` | Agenda uma mensagem na conversa, com atraso como `10s`, `5m` ou `2h`. |
 | `$afk [motivo]` | `ausente` | Registra sua ausência no grupo e o motivo. |
@@ -73,6 +74,18 @@ Se a ativação ficar sem resposta, envie `$meu-lid` no privado do bot pela cont
 | `$block-wpp <telefone>` | `blok-wpp`, `bloquear-wpp` | Bloqueia esse número na conta de WhatsApp do bot. |
 | `$saldo` | `balance` | Consulta as requisições restantes na Spider X API. |
 | `$revelar` | `rv`, `reveal` | Reenvia mídia de visualização única quando o bot ainda consegue acessar seu conteúdo. |
+
+### Menus e catálogo · administração
+
+| Comando | Aliases | O que faz |
+| --- | --- | --- |
+| `$menu` | `help` | Mostra o banner original e o menu principal. |
+| `$menuadm` | `menuadmin` | Abre o menu de administração. |
+| `$menudono` | `menuowner` | Mostra os comandos do dono. A execução deles continua exigindo o dono ativado. |
+| `$menufig` | `menufigurinhas` | Abre o menu de figurinhas. |
+| `$comandos` | `catalogo` | Envia este guia como documento. |
+
+Os menus e o catálogo exigem cargo de administrador no grupo ou acesso de dono ativado. `tk` e `$fig` continuam sendo comandos de membros.
 
 ### Filtros do grupo
 
@@ -99,17 +112,12 @@ Os filtros podem remover automaticamente membros que violem uma regra ativa.
 
 | Comando | Aliases | O que faz |
 | --- | --- | --- |
-| `$menu` | `help` | Mostra o banner e os comandos principais. |
-| `$menuadm` | `menuadmin` | Abre o menu de administração com o banner do bot. |
-| `$menudono` | `menuowner` | Abre o menu dos comandos do dono. As permissões de execução continuam valendo. |
-| `$menufig` | `menufigurinhas` | Abre o menu de figurinhas e explica o atalho `tk`. |
-| `$comandos` | `catalogo` | Envia este guia como documento no WhatsApp. |
 | `$info <comando>` | `info-cmd`, `info-comando`, `info-command` | Consulta uma ficha de comando pelo nome do arquivo, como `$info menu`. |
 | `$meu-lid` | `my-lid`, `lid` | Mostra o identificador da sua conta no WhatsApp ou da conta autora da mensagem à qual você respondeu. |
 | `$ping` | `pong` | Mostra o tempo de resposta e informações do bot. |
 | `$perfil [@pessoa]` | `profile` | Mostra o perfil da pessoa marcada ou o seu perfil no grupo. |
 | `$suporte <pergunta>` | `ajuda` | Responde perguntas sobre o bot e a instalação. |
-| `$sticker` | `f`, `s`, `fig` | Cria figurinha a partir da imagem, GIF ou vídeo de até 10 segundos enviado ou respondido. Com prefixo, `$f` também cria figurinha. |
+| `$sticker` | `f`, `s`, `fig` | Cria figurinha da imagem, GIF ou vídeo de até 10 segundos enviado ou respondido. Pacote: nome de quem pediu; autor: **🎈 Pavuna Private**. |
 | `tk` sem prefixo | `$tk`, `$roubo`, `,tk` | Responda a uma figurinha no grupo. Grava apenas seu nome de exibição no WhatsApp no campo de pacote, com autor vazio. Preserva a imagem e a animação. |
 | `$rename <pacote> / <autor>` | `renomear`, `rn` | Regrava manualmente pacote e autor da figurinha respondida. |
 | `$attp <texto>` | | Cria figurinha animada de texto. |

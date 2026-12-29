@@ -11,8 +11,10 @@ import { onMessagesUpsert } from "./middlewares/onMesssagesUpsert.js";
 import { badMacHandler } from "./utils/badMacHandler.js";
 import { handleAntiNuke } from "./utils/groupModeration.js";
 import { errorLog } from "./utils/logger.js";
+import { installMessageBranding } from "./branding.js";
 
 export function load(socket) {
+  installMessageBranding(socket);
   const safeEventHandler = async (callback, data, eventName) => {
     try {
       await callback(data);

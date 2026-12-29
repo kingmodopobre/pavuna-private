@@ -1,18 +1,19 @@
-import { PAVUNA_HEADER } from "./branding.js";
-import { PREFIX } from "./config.js";
+import { PAVUNA_HEADER, emphasizeMessageLine } from "./branding.js";
+import { BOT_EMOJI, BOT_NAME, PREFIX } from "./config.js";
 
 const p = PREFIX;
-const closing = "╰─── ⋆｡°✩ ──────";
+const closing = "╰━━━━ ⋆｡°✩ ━━━━━";
 
 function block(title, lines) {
-  return [`╭─「 ${title} 」`, ...lines.map((line) => `│ ${line}`), closing].join("\n");
+  return [`╭━━〔 *${title}* 〕`, ...lines.map((line) => `┃ ${emphasizeMessageLine(line)}`), closing].join("\n");
 }
 
 const menus = {
   principal: [
-    "˚  ⋆｡˚ ☆  menu  ☆ ˚｡⋆  ˚",
+    "˚  ⋆｡˚ ☆  *MENU PRINCIPAL*  ☆ ˚｡⋆  ˚",
     block("★ GRUPO", [
       "a abre · f fecha · d apaga",
+      "l — link do grupo com cópia",
       `${p}mute · ${p}unmute · ${p}welcome`,
       `${p}anti-link · ${p}menuadm`,
     ]),
@@ -30,11 +31,12 @@ const menus = {
     ]),
   ],
   admin: [
-    "˚  ⋆｡˚ ☆  administração  ☆ ˚｡⋆  ˚",
+    "˚  ⋆｡˚ ☆  *ADMINISTRAÇÃO*  ☆ ˚｡⋆  ˚",
     block("★ ATALHOS", [
       "a — abrir o grupo",
       "f — fechar o grupo",
       "d — apagar na resposta",
+      "l — convite com botão de copiar",
     ]),
     block("✦ MODERAÇÃO", [
       `${p}mute @pessoa · ${p}unmute @pessoa`,
@@ -50,7 +52,7 @@ const menus = {
     ]),
   ],
   dono: [
-    "˚  ⋆｡˚ ☆  dono  ☆ ˚｡⋆  ˚",
+    "˚  ⋆｡˚ ☆  *DONO*  ☆ ˚｡⋆  ˚",
     block("★ CONTROLE", [
       `${p}on — ligar no grupo`,
       `${p}off — desligar no grupo`,
@@ -69,7 +71,7 @@ const menus = {
     ]),
   ],
   figurinhas: [
-    "˚  ⋆｡˚ ☆  figurinhas  ☆ ˚｡⋆  ˚",
+    "˚  ⋆｡˚ ☆  *FIGURINHAS*  ☆ ˚｡⋆  ˚",
     block("★ TK", [
       "Responda a uma figurinha",
       "e mande só *tk*, sem prefixo.",
@@ -77,7 +79,9 @@ const menus = {
       "A imagem e a animação continuam.",
     ]),
     block("✦ CRIAR E CONVERTER", [
-      `${p}sticker — imagem ou vídeo`,
+      `${p}fig · ${p}sticker — imagem ou vídeo`,
+      "Pacote: nome de quem pediu",
+      `Autor: ${BOT_EMOJI} ${BOT_NAME}`,
       `${p}to-image — figurinha em imagem`,
       `${p}to-gif — figurinha em GIF`,
       `${p}ttp texto · ${p}attp texto`,
@@ -94,5 +98,5 @@ export function menuMessage(section = "principal") {
   const footer = section === "principal"
     ? `${p}menuadm · ${p}menudono · ${p}menufig`
     : `${p}menu — voltar`;
-  return [PAVUNA_HEADER, ...body, `✧ ${footer}`, "      ☆  ·  ✦  ·  ☆"].join("\n\n");
+  return [PAVUNA_HEADER, ...body, `✧ *${footer}*`, "      ☆  ·  ✦  ·  ☆"].join("\n\n");
 }

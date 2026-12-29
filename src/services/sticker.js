@@ -8,12 +8,19 @@ import webp from "node-webpmux";
 import fs from "node:fs";
 import path from "node:path";
 import { BOT_EMOJI, BOT_NAME, TEMP_DIR } from "../config.js";
+import { WarningError } from "../errors/index.js";
 import {
   getRandomName,
   getRandomNumber,
-  getUserName,
   removeFileIfExists,
 } from "../utils/index.js";
+
+export function getRequesterStickerMetadata(webMessage) {
+  const name = [webMessage?.pushName, webMessage?.notifyName]
+    .find((value) => typeof value === "string" && value.trim());
+  if (!name) throw new WarningError("O WhatsApp não informou seu nome de exibição.");
+  return { username: name.trim(), botName: "" };
+}
 
 async function loadStickerWithMetadata(media, metadata) {
   const img = new webp.Image();
@@ -141,11 +148,10 @@ export async function createSticker(paramsHandler) {
     downloadVideo,
     webMessage,
     sendStickerFromFile,
-    userLid,
   } = paramsHandler;
 
   const metadata = {
-    username: getUserName(webMessage, userLid),
+    ...getRequesterStickerMetadata(webMessage),
     botName: `${BOT_EMOJI} ${BOT_NAME}`,
   };
 

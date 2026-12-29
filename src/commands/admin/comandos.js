@@ -5,7 +5,7 @@ const catalogPath = fileURLToPath(new URL("../../../COMANDOS.md", import.meta.ur
 
 export default {
   name: "comandos",
-  description: "Envia a lista completa dos comandos e permissões",
+  description: "Envia o catálogo de comandos para administradores",
   commands: ["comandos", "catalogo"],
   usage: PREFIX + "comandos",
   /** @param {CommandHandleProps} props */

@@ -1,6 +1,6 @@
 import { PREFIX } from "../../config.js";
-import { InvalidParameterError, WarningError } from "../../errors/index.js";
-import { resendStickerWithMetadata } from "../../services/sticker.js";
+import { InvalidParameterError } from "../../errors/index.js";
+import { getRequesterStickerMetadata, resendStickerWithMetadata } from "../../services/sticker.js";
 
 export default {
   name: "tk",
@@ -16,18 +16,6 @@ export default {
       );
     }
 
-    const names = [webMessage?.pushName, webMessage?.notifyName];
-    const displayName = names.find(
-      (name) => typeof name === "string" && name.trim(),
-    );
-
-    if (!displayName) {
-      throw new WarningError("O WhatsApp não informou seu nome de exibição.");
-    }
-
-    await resendStickerWithMetadata(props, {
-      username: displayName.trim(),
-      botName: "",
-    });
+    await resendStickerWithMetadata(props, getRequesterStickerMetadata(webMessage));
   },
 };

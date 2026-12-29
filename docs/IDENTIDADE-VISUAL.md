@@ -1,9 +1,11 @@
 # Pavuna Private · estrelas
 
-Artes feitas com a ferramenta integrada imagegen, usando o banner e o avatar anteriores como referência de identidade. O nome Pavuna Private, o balão vermelho e a paleta escura foram mantidos; o acabamento passou para gravura e impressão de zine, com estrelas desenhadas.
+As artes originais são o padrão do bot: `assets/images/pavuna-private-banner.jpg` e `assets/images/pavuna-private-avatar.jpg`. Elas foram preservadas sem alterações.
 
-- Banner do menu: `assets/images/pavuna-private-banner-estrelas.png`.
-- Avatar de perfil: `assets/images/pavuna-private-avatar-estrelas.png`.
+As variantes abaixo são alternativas feitas com a ferramenta integrada imagegen, usando as artes originais como referência. Os textos do bot usam estrelas, molduras e negrito independentemente da imagem escolhida.
+
+- Banner alternativo: `assets/images/pavuna-private-banner-estrelas.png`.
+- Avatar alternativo: `assets/images/pavuna-private-avatar-estrelas.png`.
 - Os arquivos anteriores continuam em `assets/images`.
 - Uma imagem personalizada em `assets/local/menu-banner.jpg` mantém prioridade sobre o banner padrão.
 
