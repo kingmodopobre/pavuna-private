@@ -104,6 +104,7 @@ function sameOwner(first, second) {
 }
 
 export function hasOwnerActivation(owner) {
+  if (!owner) return false;
   const activation = readJson(activationFile);
   if (activation || owner.source === "local") {
     return sameOwner(activation, owner);
@@ -112,13 +113,20 @@ export function hasOwnerActivation(owner) {
   return readJson(legacyConfigFile)?.pavuna_owner_activation === owner.jid;
 }
 
-export function activateConfiguredOwner(owner) {
+export function getActivatedOwnerIdentities(owner = getOwnerConfiguration()) {
+  const activation = readJson(activationFile);
+  if (!sameOwner(activation, owner)) return [];
+  return [owner.jid, ...(Array.isArray(activation.identities) ? activation.identities : [])]
+    .map(normalizeUserJid).filter(Boolean);
+}
+
+export function activateConfiguredOwner(owner, verifiedIdentities = []) {
   if (!sameOwner(getOwnerConfiguration(), owner)) {
     return false;
   }
 
-  if (!hasOwnerActivation(owner)) {
-    writeJson(activationFile, { jid: owner.jid, revision: owner.revision });
-  }
+  const identities = [...new Set([owner.jid, ...getActivatedOwnerIdentities(owner), ...verifiedIdentities]
+    .map(normalizeUserJid).filter(Boolean))];
+  writeJson(activationFile, { jid: owner.jid, revision: owner.revision, identities });
   return sameOwner(getOwnerConfiguration(), owner);
 }

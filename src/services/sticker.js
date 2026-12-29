@@ -53,6 +53,11 @@ export async function addStickerMetadata(media, metadata) {
   return outputPath;
 }
 
+export async function addStickerMetadataToBuffer(media, metadata) {
+  const image = await loadStickerWithMetadata(media, metadata);
+  return image.save(null, { xmp: false });
+}
+
 export async function resendStickerWithMetadata(
   {
     downloadSticker,

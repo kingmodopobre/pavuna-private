@@ -100,6 +100,22 @@ Cadastre a nova conta e envie **`king private`** no privado do bot a partir dela
 
 O [avatar original da Pavuna Private](./assets/images/pavuna-private-avatar.jpg) acompanha o projeto. Para usá-lo no perfil público, selecione-o nas configurações da conta do bot no WhatsApp. As variantes com estrelas continuam em `assets/images` como alternativas.
 
-## Créditos
+## TikTok e figurinhas de texto
+
+`$tik-tok`, `$ttk`, `$tik` e `$tiktok` usam exclusivamente a DrummerDuck. Aceitam links completos, móveis e curtos, inclusive no texto compartilhado ou na mensagem respondida. O vídeo é enviado como mídia, citando o pedido. `$tik-tok-audio` e seus aliases também usam a DrummerDuck e extraem o áudio com o FFmpeg já instalado no Termux. Os outros downloads continuam com suas integrações anteriores. Não há download automático de links sem comando.
+
+A chave é opcional. Para criar uma chave gratuita no aparelho e salvá-la no `.env` sem apagar outras variáveis, execute uma vez:
+
+```bash
+node scripts/configure-drummerduck.mjs --create-key
+```
+
+O script não cria outra chave se já houver uma configurada. Reinicie o bot após criar a chave. Nunca publique `.env`. A chave gerada no computador fica apenas nessa cópia local e não é transferida pelo Git. Sem chave, o download usa o acesso anônimo. Os limites efetivos são acompanhados pelos cabeçalhos da API. O limite local conservador é 64 MiB por vídeo; `DRUMMERDUCK_MAX_VIDEO_MB` aceita de 1 a 100 MiB. MP4/H.264 com áudio AAC/MP3 é validado pelo FFprobe, sem recompressão. Os arquivos são descartados após o envio, inclusive em caso de erro.
+
+`$brat sua frase` cria uma figurinha estática e `$bratvid sua frase` cria uma animada; `$abrat` continua disponível. Sem frase, o comando usa o texto respondido. A Zone API não exige chave nem cadastro. Os quadros WebP são mantidos e os metadados continuam com seu nome no pacote e **🎈 Pavuna Private** no autor. O limite de espera é de 15 segundos para consulta e download juntos. As permissões e o bloqueio atual de comandos comuns no privado são preservados.
+
+Na ativação do dono, `king private` aceita diferenças de maiúsculas e espaços. O vínculo entre telefone e LID é confirmado pelo Baileys e salvo com a revisão do cadastro. Uma troca de dono invalida os vínculos anteriores. Se a conta não corresponder, o bot responde no privado com instruções para conferir o cadastro. A ativação depende de o bot estar conectado ao WhatsApp.
+
+## Créditos da base
 
 Pavuna Private é uma adaptação da base [Takeshi Bot](https://github.com/guiireal/takeshi-bot) de Guilherme França (Dev Gui). Consulte a [licença](./LICENSE) para os termos da base.

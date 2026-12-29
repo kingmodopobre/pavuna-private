@@ -130,8 +130,8 @@ Os filtros podem remover automaticamente membros que violem uma regra ativa.
 | `$rename <pacote> / <autor>` | `renomear`, `rn` | Regrava manualmente pacote e autor da figurinha respondida. |
 | `$attp <texto>` | | Cria figurinha animada de texto. |
 | `$ttp <texto>` | | Cria figurinha estática de texto. |
-| `$brat <texto>` | | Cria uma imagem tipográfica estilo Brat. |
-| `$bratvid <texto>` | `abrat` | Cria uma figurinha animada estilo Brat. |
+| `$brat <texto>` | | Cria figurinha estática gratuita pela Zone API; também aceita uma mensagem de texto respondida. |
+| `$bratvid <texto>` | `abrat` | Cria figurinha animada gratuita pela Zone API; também aceita uma mensagem de texto respondida. |
 | `$removebg` | `rmbg`, `remove-bg` | Remove o fundo da imagem ou figurinha enviada ou respondida. |
 | `$toimage` | `toimg` | Converte uma figurinha estática em imagem. |
 | `$togif` | `gif` | Converte uma figurinha animada em GIF. |
@@ -146,7 +146,7 @@ Os filtros podem remover automaticamente membros que violem uma regra ativa.
 | --- | --- | --- |
 | `$facebook <URL>` | `face`, `fb` | Baixa vídeo ou Reel do Facebook. |
 | `$instagram <URL>` | `ig`, `inst`, `insta` | Baixa vídeo ou Reel do Instagram. |
-| `$tik-tok <URL>` | `ttk`, `tik` | Baixa vídeo do TikTok. |
+| `$tik-tok <URL>` | `ttk`, `tik`, `tiktok` | Baixa vídeo do TikTok pela DrummerDuck; também aceita um link em uma mensagem respondida. |
 | `$tik-tok-audio <URL>` | `tik-tok-mp3`, `tik-audio`, `tik-mp3`, `ttk-audio`, `ttk-mp3` | Baixa o áudio de um vídeo do TikTok. |
 | `$xtwitter <URL>` | `twitter`, `x` | Baixa vídeos ou imagens de uma publicação do X. |
 | `$yt-mp3 <URL>` | `youtube-mp3`, `yt-audio`, `youtube-audio`, `mp3` | Baixa o áudio de um vídeo do YouTube. |

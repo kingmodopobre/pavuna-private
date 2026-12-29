@@ -242,30 +242,6 @@ export async function ttp(text) {
   )}&api_key=${spiderApiToken}`;
 }
 
-export async function brat(text) {
-  if (!text) {
-    throw new Error("Você precisa informar o parâmetro de texto!");
-  }
-
-  const spiderApiToken = requireSpiderApiToken();
-
-  return `${SPIDER_API_BASE_URL}/stickers/brat?text=${encodeURIComponent(
-    text,
-  )}&api_key=${spiderApiToken}`;
-}
-
-export async function abrat(text) {
-  if (!text) {
-    throw new Error("Você precisa informar o parâmetro de texto!");
-  }
-
-  const spiderApiToken = requireSpiderApiToken();
-
-  return `${SPIDER_API_BASE_URL}/stickers/abrat?text=${encodeURIComponent(
-    text,
-  )}&api_key=${spiderApiToken}`;
-}
-
 export async function pinterest(search) {
   if (!search) {
     throw new Error("Você precisa informar o parâmetro de pesquisa!");
