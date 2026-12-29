@@ -10,14 +10,14 @@ export function getMenuBannerPath() {
 }
 export const AVATAR_PATH = path.join(ASSETS_DIR, "images", "pavuna-private-avatar.jpg");
 export const PAVUNA_HEADER = [
-  "╔═━✰『 *" + BOT_NAME.toLowerCase() + "* 』═━✰",
-  "╚═━══━✰",
+  "╔═━☠『 *" + BOT_NAME.toLowerCase() + "* 』═━☠",
+  "╚═━══━☠",
 ].join("\n");
 
 const socketBranding = Symbol("pavuna-message-branding");
 
 export function emphasizeMessageLine(line) {
-  if (!line.trim() || /^[\s╭╮╰╯┏┓┗┛┣┫╔╗╚╝╠╣═─━┈┉┊┋│┃║⋆✦☆★✧˚｡°∘·]+$/u.test(line)) return line;
+  if (!line.trim() || /^[\s╭╮╰╯┏┓┗┛┣┫╔╗╚╝╠╣═─━┈┉┊┋│┃║⋆☠☆★✧˚｡°∘·]+$/u.test(line)) return line;
   if (/[*_~`]/.test(line)) return line;
   if (/(?:https?:\/\/|www\.|@\d)/i.test(line)) {
     return line.replace(/^([^:]{1,45}:)(?=\s)/, "*$1*");
@@ -46,7 +46,7 @@ export function formatPavunaMessage(text) {
     "║╭━━━━──────━━━━╮",
     ...lines,
     "║╰━━━━──────━━━━╯",
-    "╚═━═━═━ *" + BOT_NAME.toLowerCase() + "* ━═━═━✰",
+    "╚═━═━═━ *" + BOT_NAME.toLowerCase() + "* ━═━═━☠",
   ].join("\n");
   return PAVUNA_HEADER + "\n\n" + content;
 }

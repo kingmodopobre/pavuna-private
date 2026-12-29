@@ -14,7 +14,7 @@ export default {
     if (!remoteJid?.endsWith("@g.us")) throw new WarningError("Use este comando dentro de um grupo.");
     const { participants } = await socket.groupMetadata(remoteJid);
     const mentions = [...new Set((participants || []).map((person) => getParticipantJids(person)[0]).filter(Boolean))];
-    const text = fullArgs?.trim() || replyText?.trim() || "✰ *chamando geral* ✰\n⊹ ࣪ ˖ 🎈 ▸ atenção ao grupo";
+    const text = fullArgs?.trim() || replyText?.trim() || "☠ *chamando geral* ☠\n⊹ ࣪ ˖ 🎈 ▸ atenção ao grupo";
     await sendReact("📢").catch(() => {});
     await sendText(text, mentions);
   },

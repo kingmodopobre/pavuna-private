@@ -22,7 +22,7 @@ export function answerMatches(input, expected) {
 }
 const lines = [[0, 1, 2], [3, 4, 5], [6, 7, 8], [0, 3, 6], [1, 4, 7], [2, 5, 8], [0, 4, 8], [2, 4, 6]];
 export function ticTacToeMove(state, user, position) {
-  if (state.players[state.turn] !== user) throw new WarningError("Agora é a vez da outra pessoa. ✰");
+  if (state.players[state.turn] !== user) throw new WarningError("Agora é a vez da outra pessoa. ☠");
   if (!Number.isInteger(position) || position < 1 || position > 9 || state.board[position - 1]) throw new WarningError("Escolha uma casa vazia de 1 a 9.");
   state.board[position - 1] = state.turn === 0 ? "❌" : "⭕";
   const winner = lines.some((line) => line.every((index) => state.board[index] === state.board[position - 1]));
@@ -37,7 +37,7 @@ export function boardText(board) {
 export function hangmanGuess(state, input) {
   const guess = normalize(input);
   if (!/^[a-z]+$/.test(guess)) throw new WarningError("Envie uma letra ou tente a palavra inteira.");
-  if (state.guesses.includes(guess)) throw new WarningError("Essa tentativa já foi usada. Tente outra! ✰");
+  if (state.guesses.includes(guess)) throw new WarningError("Essa tentativa já foi usada. Tente outra! ☠");
   state.guesses.push(guess);
   const word = normalize(state.word);
   if (guess === word) return "win";
@@ -48,7 +48,7 @@ export function hangmanGuess(state, input) {
 }
 export function hangmanText(state) {
   const masked = [...state.word].map((letter) => /\p{L}/u.test(letter) && !state.guesses.includes(normalize(letter)) ? "▢" : letter).join(" ");
-  return `🎈 *forca* · ${state.category}\n${masked}\n✰ Tentativas: ${state.remaining}\n✰ Já usadas: ${state.guesses.join(", ") || "nenhuma"}`;
+  return `🎈 *forca* · ${state.category}\n${masked}\n☠ Tentativas: ${state.remaining}\n☠ Já usadas: ${state.guesses.join(", ") || "nenhuma"}`;
 }
 export function rockPaperScissors(first, second) {
   if (![first, second].every((value) => ["pedra", "papel", "tesoura"].includes(value))) throw new WarningError("Escolha pedra, papel ou tesoura.");

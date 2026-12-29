@@ -1,12 +1,12 @@
-# ✰ pavuna private
+# ☠ pavuna private
 
 ![Banner da Pavuna Private](./assets/images/pavuna-private-banner.jpg)
 
 **Bot de moderação e utilidades para grupos de WhatsApp.** O prefixo é **`$`**. Use **`$menu`** para abrir o menu e **`$comandos`** para receber o [catálogo completo](./COMANDOS.md).
 
-O banner e o avatar originais, com o balão vermelho, são o padrão. Os textos usam molduras, estrelas e negrito. `$menu`, suas categorias e `$comandos`, incluindo seus aliases, são comandos de administração do grupo; o dono ativado também tem acesso. Uma imagem sua definida por `$set-menu-image` continua tendo prioridade.
+O banner e o avatar originais, com o balão vermelho, são o padrão. Os textos usam molduras, caveiras e negrito. `$menu`, suas categorias e `$comandos`, incluindo seus aliases, são comandos de administração do grupo; o dono ativado também tem acesso. Uma imagem sua definida por `$set-menu-image` continua tendo prioridade.
 
-O menu segue o estilo `╔═━✰『 ᴍᴇɴᴜs 』`, com letras pequenas e assinatura **pavuna private** em minúsculas. As categorias são `$menuadm`, `$menudono`, `$menufig`, `$menudl`, `$menubn`, `$menuia`, `$menuutil` e `$noprefix`. Os comandos com letras estilizadas também podem ser copiados e enviados ao bot. O prefixo continua sendo `$`. O campo `grupo: on/off` reflete a ativação do bot naquele grupo.
+O menu segue o estilo `╔═━☠『 ᴍᴇɴᴜs 』`, com letras pequenas e assinatura **pavuna private** em minúsculas. As categorias são `$menuadm`, `$menudono`, `$menufig`, `$menudl`, `$menubn`, `$menuia`, `$menuutil` e `$noprefix`. Os comandos com letras estilizadas também podem ser copiados e enviados ao bot. O prefixo continua sendo `$`. O campo `grupo: on/off` reflete a ativação do bot naquele grupo.
 
 A identidade também aparece nas respostas de comandos, avisos, boas-vindas, saídas e legendas. Links, menções e blocos de código são preservados; a decoração não altera os metadados das figurinhas nem o conteúdo copiado pelos botões.
 
@@ -107,6 +107,8 @@ Um administrador ou dono ativado pode usar `$brincadeiras on` no grupo. O padrã
 **Os rankings aleatórios incluem todos os integrantes do grupo**, sem exigir inscrição. Cada lista sorteia até 3 diferentes, com resultado fictício estável durante o dia. `$participar on/off` só controla pares sorteados e votações sociais.
 
 São 16 comandos de jogos, interações animadas, relacionamentos fictícios, enquetes e placar por grupo. As partidas usam comandos explícitos; conversas comuns não viram jogadas. No jokenpo entre duas pessoas, o bot recebe as escolhas no privado e só as revela juntas. As perguntas têm tradução gratuita, cache e alternativa local em português. Há 1.850 registros locais em 13 bancos e nenhuma nova dependência.
+
+As respostas mostram o resultado sem rodapés explicativos sobre sorteios, participação ou avaliações. As molduras e menus usam `☠`, mantendo o banner original e as menções nativas.
 
 ## TikTok e figurinhas de texto
 

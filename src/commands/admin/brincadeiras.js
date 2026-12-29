@@ -12,17 +12,17 @@ export default {
     const prefix = getPrefix(remoteJid); const option = fullArgs.trim().toLowerCase();
     if (!option || option === "status") {
       const state = funStore.group(remoteJid);
-      return sendReply(`🎈 *brincadeiras: ${state.enabled ? "on ✅" : "off ⛔"}*\n✰ ${prefix}brincadeiras on\n✰ ${prefix}brincadeiras off\n✰ ${prefix}menubrincadeiras\nFotos em ship: ${state.photos ? "ligadas" : "desligadas"}.\n✰ ${prefix}brincadeiras fotos on/off`);
+      return sendReply(`🎈 *brincadeiras: ${state.enabled ? "on ✅" : "off ⛔"}*\n☠ ${prefix}brincadeiras on\n☠ ${prefix}brincadeiras off\n☠ ${prefix}menubrincadeiras\nFotos em ship: ${state.photos ? "ligadas" : "desligadas"}.\n☠ ${prefix}brincadeiras fotos on/off`);
     }
     if (/^fotos (on|off)$/.test(option)) {
       funStore.change(remoteJid, (state) => { state.photos = option.endsWith("on"); });
-      return sendReply(`✰ Fotos dos pares ${option.endsWith("on") ? "permitidas quando o WhatsApp disponibilizar" : "desligadas"}. A privacidade das contas continua valendo. 🎈`);
+      return sendReply(`☠ *fotos dos pares: ${option.endsWith("on") ? "on ✅" : "off ⛔"}*`);
     }
     if (!["on", "off", "1", "0"].includes(option)) throw new WarningError(`Use ${prefix}brincadeiras on, off ou status.`);
     const enabled = ["on", "1"].includes(option);
     funStore.change(remoteJid, (state) => { state.enabled = enabled; if (!enabled) state.proposals = {}; });
     if (!enabled) sessions.clearGroup(remoteJid);
     await sendSuccessReact();
-    await sendReply(enabled ? `✰ *brincadeiras ligadas!* 🎈\nOs jogos estão liberados aqui. Veja ${prefix}menubrincadeiras.\nPara sorteios de pares e votações sociais, use ${prefix}participar on. Os rankings incluem todos os integrantes.` : "✰ *brincadeiras desligadas.* 🎈\nAs partidas e os pedidos pendentes foram encerrados. Os relacionamentos e pontos continuam salvos.");
+    await sendReply(enabled ? `☠ *brincadeiras ligadas!* 🎈\n${prefix}menubrincadeiras` : "☠ *brincadeiras desligadas.* 🎈");
   },
 };

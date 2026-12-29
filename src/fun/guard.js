@@ -17,7 +17,7 @@ export function withFunGuard(handle) {
     if (identity && (seen.get(identity) || 0) > now) return;
     if (seen.size > 5000) for (const [id, expires] of seen) if (expires <= now) seen.delete(id);
     if (seen.size > 10000) throw new WarningError("Muita gente brincando agora. Tente novamente em instantes.");
-    if ((cooldowns.get(key) || 0) > now) throw new WarningError("Calma, estrela! Espere 2 segundos entre as brincadeiras. ✰");
+    if ((cooldowns.get(key) || 0) > now) throw new WarningError("Espere 2 segundos antes de outro comando. ☠");
     if (cooldowns.size > 5000) for (const [id, expires] of cooldowns) if (expires <= now) cooldowns.delete(id);
     if (cooldowns.size > 10000) throw new WarningError("Muita gente brincando agora. Tente novamente em instantes.");
     cooldowns.set(key, now + 2000);
@@ -25,7 +25,7 @@ export function withFunGuard(handle) {
     try { return await handle({ ...context, prefix: getPrefix(context.remoteJid) }); }
     catch (error) {
       if (error instanceof WarningError) throw error;
-      throw new WarningError("Essa brincadeira não terminou agora. Tente novamente em instantes. ✰");
+      throw new WarningError("Essa brincadeira não terminou agora. Tente novamente em instantes. ☠");
     }
   };
 }

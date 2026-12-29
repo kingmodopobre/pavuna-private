@@ -29,9 +29,9 @@ function finish(session, winner, { draw = false, correct = 1 } = {}) {
   const players = [...new Set(session.players)];
   funStore.award(session.group, session.id, players.map((jid) => ({ jid, result: draw ? "draw" : jid === winner ? "win" : "lose", points: draw ? 3 : jid === winner ? 10 : 0, correct: jid === winner ? correct : 0 })));
 }
-function origin(message) { return { key: message.key, message: { conversation: "✰ partida iniciada aqui" } }; }
+function origin(message) { return { key: message.key, message: { conversation: "☠ partida iniciada aqui" } }; }
 function gameHelp(context, type) {
-  return `✰ Use ${context.prefix}${type} para iniciar. Responda com ${context.prefix}${type} sua resposta.\n${context.prefix}${type} desistir encerra sua rodada. As partidas expiram por inatividade.`;
+  return `☠ Use ${context.prefix}${type} para iniciar. Responda com ${context.prefix}${type} sua resposta.\n${context.prefix}${type} desistir encerra sua rodada. As partidas expiram por inatividade.`;
 }
 function memoryBoard(session) {
   return Array.from({ length: 3 }, (_, row) => session.cards.slice(row * 4, row * 4 + 4)
@@ -44,12 +44,12 @@ async function acceptVersus(context, session, from) {
   if (session.type === "jokenpo") {
     const errors = [];
     for (const player of session.people) {
-      const text = `🎈 *pedra, papel e tesoura*\nEscolha no privado para manter o segredo.\n✰ ${context.prefix}jokenpo ${session.token} pedra\n✰ ${context.prefix}jokenpo ${session.token} papel\n✰ ${context.prefix}jokenpo ${session.token} tesoura`;
+      const text = `🎈 *pedra, papel e tesoura*\nEscolha no privado para manter o segredo.\n☠ ${context.prefix}jokenpo ${session.token} pedra\n☠ ${context.prefix}jokenpo ${session.token} papel\n☠ ${context.prefix}jokenpo ${session.token} tesoura`;
       try { await context.socket.sendMessage(player.jid, { text }); } catch { errors.push(player); }
     }
-    return context.sendReply(`✰ Desafio aceito! As escolhas são feitas *no privado do bot* e só aparecem juntas no resultado.\nCódigo da rodada: *${session.token}*\n${errors.length ? `Se a mensagem não chegou, envie ${context.prefix}jokenpo ${session.token} pedra (ou papel/tesoura) no PV.` : "O convite foi enviado aos dois participantes."}`);
+    return context.sendReply(`☠ Desafio aceito! As escolhas são feitas *no privado do bot* e só aparecem juntas no resultado.\nCódigo da rodada: *${session.token}*\n${errors.length ? `Se a mensagem não chegou, envie ${context.prefix}jokenpo ${session.token} pedra (ou papel/tesoura) no PV.` : "O convite foi enviado aos dois participantes."}`);
   }
-  return context.sendReply(session.type === "jogodavelha" ? `🎈 *jogo da velha*\n${boardText(session.board)}\n✰ ${label(session.people[0], session.people)} começa com ❌.\nJogue: ${context.prefix}jogodavelha 5` : `⚔️ *duelo de matemática*\n${session.question}\nPrimeira resposta correta vence.\n✰ ${context.prefix}duelo resposta`, mentionIds(session.players));
+  return context.sendReply(session.type === "jogodavelha" ? `🎈 *jogo da velha*\n${boardText(session.board)}\n☠ ${label(session.people[0], session.people)} começa com ❌.\nJogue: ${context.prefix}jogodavelha 5` : `⚔️ *duelo de matemática*\n${session.question}\nPrimeira resposta correta vence.\n☠ ${context.prefix}duelo resposta`, mentionIds(session.players));
 }
 
 export async function handleGame(context) {
@@ -63,10 +63,10 @@ export async function handleGame(context) {
     if (!session.players.includes(from.jid)) throw new WarningError("Você não participa desta rodada.");
     if (["jogodavelha", "jokenpo", "duelo"].includes(type) && session.phase === "playing") {
       const winner = session.players.find((jid) => jid !== from.jid); finish(session, winner);
-      return context.sendReply("✰ Partida encerrada por desistência. A vitória ficou com a outra pessoa. 🎈", mentionIds(session.players));
+      return context.sendReply("☠ Partida encerrada por desistência. A vitória ficou com a outra pessoa. 🎈", mentionIds(session.players));
     }
     if (session.owner !== from.jid) throw new WarningError("Só quem iniciou pode encerrar essa rodada.");
-    sessions.end(context.remoteJid, type); return context.sendReply("🎈 Rodada encerrada. O balão guardou o tabuleiro.");
+    sessions.end(context.remoteJid, type); return context.sendReply("🎈 Rodada encerrada.");
   }
   if (["jogodavelha", "jokenpo", "duelo"].includes(type)) {
     if (session?.phase === "pending") {
@@ -82,7 +82,7 @@ export async function handleGame(context) {
       if (type === "jokenpo" && !target && ["pedra", "papel", "tesoura"].includes(normalized)) {
         const bot = choose(["pedra", "papel", "tesoura"]); const result = rockPaperScissors(normalized, bot);
         funStore.award(context.remoteJid, randomUUID(), [{ jid: from.jid, result, points: result === "win" ? 5 : result === "draw" ? 1 : 0 }]);
-        return context.sendReply(`✰ Você: *${normalized}*\n✰ Bot: *${bot}*\n🎈 Resultado: *${resultText(result)}*!`);
+        return context.sendReply(`☠ Você: *${normalized}*\n☠ Bot: *${bot}*\n🎈 Resultado: *${resultText(result)}*!`);
       }
       if (!target || target.jid === from.jid) throw new WarningError(type === "jokenpo" ? `Use ${context.prefix}jokenpo pedra contra o bot ou marque outra pessoa para um duelo secreto.` : `Marque outra pessoa: ${context.prefix}${type} @pessoa`);
       const quiz = choose(bank("quiz").filter((item) => item.category === "matematica"));
@@ -90,7 +90,7 @@ export async function handleGame(context) {
         people: [from, target], identities: [getParticipantJids(from), getParticipantJids(target)], origin: origin(context.webMessage),
         board: Array(9).fill(null), turn: 0, choices: {}, token: randomUUID().slice(0, 8), question: quiz.question,
         answer: normalize(quiz.options[quiz.answer]), attempted: [] }, 60_000);
-      return context.sendReply(`🎈 ${label(from, list)} desafiou ${label(target, list)} para *${type}*!\n✰ ${context.prefix}${type} aceitar\n✰ ${context.prefix}${type} recusar\nSó quem recebeu pode responder. O convite dura 60 segundos.`, mentionIds(from, target));
+      return context.sendReply(`🎈 ${label(from, list)} desafiou ${label(target, list)} para *${type}*!\n☠ ${context.prefix}${type} aceitar\n☠ ${context.prefix}${type} recusar\nSó quem recebeu pode responder. O convite dura 60 segundos.`, mentionIds(from, target));
     }
     if (!session.players.includes(from.jid)) throw new WarningError("Esta partida pertence aos dois participantes do desafio.");
     if (type === "jogodavelha") {
@@ -100,11 +100,11 @@ export async function handleGame(context) {
         return context.sendReply(`${boardText(session.board)}\n🎈 ${result === "draw" ? "Empate!" : `${label(from, list)} venceu!`}`, mentionIds(session.players));
       }
       sessions.touch(session);
-      return context.sendReply(`${boardText(session.board)}\n✰ Vez de ${label(session.people[session.turn], list)}.`, mentionIds(session.players[session.turn]));
+      return context.sendReply(`${boardText(session.board)}\n☠ Vez de ${label(session.people[session.turn], list)}.`, mentionIds(session.players[session.turn]));
     }
     if (type === "jokenpo") throw new WarningError("Escolha pelo convite no privado do bot. O grupo só recebe o resultado depois das duas escolhas.");
-    if (!answerMatches(text, session.answer)) return context.sendReply("✰ Ainda não foi dessa vez. O duelo continua! 🎈");
-    finish(session, from.jid); return context.sendReply(`⚔️ ${label(from, list)} respondeu primeiro e venceu o duelo!\n✰ Resposta: *${text}*`, mentionIds(session.players));
+    if (!answerMatches(text, session.answer)) return context.sendReply("☠ Ainda não foi dessa vez. O duelo continua! 🎈");
+    finish(session, from.jid); return context.sendReply(`⚔️ ${label(from, list)} respondeu primeiro e venceu o duelo!\n☠ Resposta: *${text}*`, mentionIds(session.players));
   }
   if (!session) {
     if (text && !["quiz", "forca", "anagrama"].includes(type)) throw new WarningError(gameHelp(context, type));
@@ -117,8 +117,8 @@ export async function handleGame(context) {
       const item = nonRepeating(context.remoteJid, `word-${type}`, words);
       Object.assign(base, item, { answer: normalize(item.word) });
       description = type === "forca" ? hangmanText(base) : type === "anagrama"
-        ? `🔀 *anagrama*\n${scrambled(item.word)}\n✰ Categoria: ${item.category}\nQuem desembaralha primeiro?`
-        : `🔐 *palavra secreta*\n✰ Categoria: ${item.category}\n✰ ${normalize(item.word).length} letras. Começa com *${item.word[0].toUpperCase()}*.`;
+        ? `🔀 *anagrama*\n${scrambled(item.word)}\n☠ Categoria: ${item.category}\nQuem desembaralha primeiro?`
+        : `🔐 *palavra secreta*\n☠ Categoria: ${item.category}\n☠ ${normalize(item.word).length} letras. Começa com *${item.word[0].toUpperCase()}*.`;
     } else if (["quiz", "matematica"].includes(type)) {
       const category = type === "matematica" ? "matematica" : normalize(text);
       const aliases = { anime: "animes", filme: "filmes", conhecimentosgerais: "gerais", culturabrasileira: "cultura" };
@@ -144,16 +144,16 @@ export async function handleGame(context) {
       description = type === "adivinheemoji" ? `🎭 Qual palavra está nos emojis?\n${item.prompt}` : `❔ *${type}*\n${item.question}`;
     }
     session = sessions.start(context.remoteJid, type, base, ["forca", "memoria"].includes(type) ? 180_000 : 60_000);
-    return context.sendReply(`${description}\n\n✰ Responda com ${context.prefix}${type} sua resposta.\n🎈 Rodada com tempo limitado.`);
+    return context.sendReply(`${description}\n\n☠ Responda com ${context.prefix}${type} sua resposta.`);
   }
-  if (!text) return context.sendReply(`✰ Já existe uma rodada de ${type} aqui.\n${gameHelp(context, type)}`);
+  if (!text) return context.sendReply(`☠ Já existe uma rodada de ${type} aqui.\n${gameHelp(context, type)}`);
   if (type === "adivinhenumero" && session.owner !== from.jid) throw new WarningError("Quem iniciou tenta adivinhar esse número. Outros jogos do grupo continuam liberados.");
   if (!session.players.includes(from.jid)) session.players.push(from.jid);
   if (type === "forca") {
     const result = hangmanGuess(session, text);
     if (result === "continue") { sessions.touch(session); return context.sendReply(hangmanText(session)); }
     finish(session, result === "win" ? from.jid : null);
-    return context.sendReply(`${hangmanText(session)}\n✰ A palavra era *${session.word}*.\n🎈 ${result === "win" ? `${label(from, list)} acertou!` : "Acabaram as tentativas!"}`, mentionIds(session.players));
+    return context.sendReply(`${hangmanText(session)}\n☠ A palavra era *${session.word}*.\n🎈 ${result === "win" ? `${label(from, list)} acertou!` : "Acabaram as tentativas!"}`, mentionIds(session.players));
   }
   if (type === "memoria") {
     const match = /^(\d{1,2})\s+(\d{1,2})$/.exec(text);
@@ -165,9 +165,9 @@ export async function handleGame(context) {
       const best = Math.max(...Object.values(session.matches));
       const winners = Object.keys(session.matches).filter((jid) => session.matches[jid] === best);
       funStore.award(context.remoteJid, session.id, session.players.map((jid) => ({ jid, result: winners.includes(jid) ? winners.length === 1 ? "win" : "draw" : "lose", points: (session.matches[jid] || 0) * 2, correct: session.matches[jid] || 0 })));
-      return context.sendReply(`${result.visible}\n${memoryBoard(session)}\n🎈 Todos os pares encontrados!\n✰ ${winners.length === 1 ? "Uma vitória" : "Empate no topo"}: ${best} pares.`, mentionIds(winners));
+      return context.sendReply(`${result.visible}\n${memoryBoard(session)}\n🎈 Todos os pares encontrados!\n☠ ${winners.length === 1 ? "Uma vitória" : "Empate no topo"}: ${best} pares.`, mentionIds(winners));
     }
-    sessions.touch(session); return context.sendReply(`${result.visible}\n${result.match ? "✰ Formou um par!" : "✰ Não combinou. Guarde as posições!"}\n${memoryBoard(session)}`);
+    sessions.touch(session); return context.sendReply(`${result.visible}\n${result.match ? "☠ Formou um par!" : "☠ Não combinou. Guarde as posições!"}\n${memoryBoard(session)}`);
   }
   if (type === "adivinhenumero") {
     if (session.owner !== from.jid) throw new WarningError("Quem iniciou tenta adivinhar esse número. Outros jogos do grupo continuam liberados.");
@@ -180,19 +180,19 @@ export async function handleGame(context) {
     return context.sendReply(`🔢 Tente um número *${Number(text) < session.number ? "maior" : "menor"}*. Restam ${session.remaining} tentativas.`);
   }
   if (["anagrama", "palavrasecreta"].includes(type) && normalized === "dica") {
-    if (session.hints >= 2) throw new WarningError("As duas dicas já foram usadas. Agora é com o grupo! ✰");
+    if (session.hints >= 2) throw new WarningError("As duas dicas já foram usadas. Agora é com o grupo! ☠");
     session.hints++;
-    return context.sendReply(`✰ Começa com *${session.word.slice(0, session.hints + 1)}* e tem ${normalize(session.word).length} letras. Categoria: ${session.category}.`);
+    return context.sendReply(`☠ Começa com *${session.word.slice(0, session.hints + 1)}* e tem ${normalize(session.word).length} letras. Categoria: ${session.category}.`);
   }
-  if (type === "quiz" && session.attempted.includes(from.jid)) throw new WarningError("Você já respondeu esta pergunta. Espere a próxima rodada. ✰");
+  if (type === "quiz" && session.attempted.includes(from.jid)) throw new WarningError("Você já respondeu esta pergunta. Espere a próxima rodada. ☠");
   const correct = answerMatches(text, session.solution || session.word || session.answer) || (type === "quiz" && text.toLowerCase() === session.correctLetter);
   if (type === "quiz") session.attempted.push(from.jid);
   if (correct) {
     const solution = session.solution || session.word;
     finish(session, from.jid);
-    return context.sendReply(`🏆 ${label(from, list)} acertou primeiro!\n✰ Resposta: *${solution}*\n🎈 +10 pontos no grupo.`, mentionIds(session.players));
+    return context.sendReply(`🏆 ${label(from, list)} acertou primeiro!\n☠ Resposta: *${solution}*\n🎈 +10 pontos no grupo.`, mentionIds(session.players));
   }
-  return context.sendReply("✰ Ainda não foi essa! A rodada continua. 🎈");
+  return context.sendReply("☠ Ainda não foi essa! A rodada continua. 🎈");
 }
 
 export async function acceptGameProposal(context) {
@@ -225,7 +225,7 @@ export async function handlePrivateGameChoice(socket, webMessage) {
   if (sessions.get(session.group, session.type) !== session || !funStore.enabled(session.group)) return true;
   const jid = session.players[player];
   if (session.choices[jid]) {
-    await socket.sendMessage(webMessage.key.remoteJid, { text: "✰ Sua escolha já foi guardada. Agora falta a outra pessoa." }, { quoted: webMessage }); return true;
+    await socket.sendMessage(webMessage.key.remoteJid, { text: "☠ Sua escolha já foi guardada. Agora falta a outra pessoa." }, { quoted: webMessage }); return true;
   }
   session.choices[jid] = match[2].toLowerCase();
   const both = session.players.every((id) => session.choices[id]);
@@ -233,8 +233,8 @@ export async function handlePrivateGameChoice(socket, webMessage) {
     const [first, second] = session.players.map((id) => session.choices[id]);
     const result = rockPaperScissors(first, second);
     finish(session, result === "win" ? session.players[0] : session.players[1], { draw: result === "draw", correct: 0 });
-    await socket.sendMessage(session.group, { text: `🎈 *pedra, papel e tesoura*\n${label(session.people[0], session.people)}: *${first}*\n${label(session.people[1], session.people)}: *${second}*\n✰ ${result === "draw" ? "Empate!" : `${label(session.people[result === "win" ? 0 : 1], session.people)} venceu!`}`, mentions: mentionIds(session.players) }, { quoted: session.origin });
+    await socket.sendMessage(session.group, { text: `🎈 *pedra, papel e tesoura*\n${label(session.people[0], session.people)}: *${first}*\n${label(session.people[1], session.people)}: *${second}*\n☠ ${result === "draw" ? "Empate!" : `${label(session.people[result === "win" ? 0 : 1], session.people)} venceu!`}`, mentions: mentionIds(session.players) }, { quoted: session.origin });
   }
-  await socket.sendMessage(webMessage.key.remoteJid, { text: both ? "✰ As duas escolhas chegaram. O resultado foi enviado ao grupo! 🎈" : "✰ Escolha guardada em segredo. Aguardando a outra pessoa. 🎈" }, { quoted: webMessage });
+  await socket.sendMessage(webMessage.key.remoteJid, { text: both ? "☠ As duas escolhas chegaram. O resultado foi enviado ao grupo! 🎈" : "☠ Escolha guardada em segredo. Aguardando a outra pessoa. 🎈" }, { quoted: webMessage });
   return true;
 }

@@ -7,7 +7,7 @@ const bare = (name, hint) => `*${name}*  ⤷ ${toSmallCaps(hint)}`;
 
 function section(title, lines) {
   return [
-    `╠═✰『 *${toSmallCaps(title)}* 』✰`,
+    `╠═☠『 *${toSmallCaps(title)}* 』☠`,
     "║╭━━━━──────━━━━╮",
     ...lines.map((line) => `║╎⊹ ࣪ ˖ ${BOT_EMOJI} ▸ ${line}`),
     "║╰━━━━──────━━━━╯",
@@ -62,8 +62,8 @@ export function menuMessage(type = "principal", context = {}) {
         command("rename", toSmallCaps("pacote / autor")), command("auto-sticker", "1/0"),
         bare("tk", "responda a figurinha"),
       ]),
-      `✰ *${toSmallCaps("fig")}:* ${toSmallCaps("pacote com seu nome; autor")} ${BOT_EMOJI} ${BOT_NAME.toLowerCase()}`,
-      `✰ *tk:* ${toSmallCaps("seu nome no pacote, autor vazio")}`,
+      `☠ *${toSmallCaps("fig")}:* ${toSmallCaps("pacote com seu nome; autor")} ${BOT_EMOJI} ${BOT_NAME.toLowerCase()}`,
+      `☠ *tk:* ${toSmallCaps("seu nome no pacote, autor vazio")}`,
     ],
     downloads: [
       section("downloads", [
@@ -82,7 +82,6 @@ export function menuMessage(type = "principal", context = {}) {
         command("menusocial"), command("menuresenha"),
         command("pontos"), command("rankjogos"), command("participar", "on/off"),
       ]),
-      `✰ ${toSmallCaps("rankings sorteiam entre todos os integrantes do grupo.")}`,
     ],
     ia: [
       section("inteligencia artificial", [
@@ -104,11 +103,11 @@ export function menuMessage(type = "principal", context = {}) {
         bare("l", "link com botao de copiar"), bare("t", "marcar todos sem listar nomes"),
         bare("tk", "reutilizar figurinha"),
       ]),
-      `✰ ${toSmallCaps("a, f, d, l e t sao de administracao; tk e de membros.")}`,
+      `☠ ${toSmallCaps("a, f, d, l e t sao de administracao; tk e de membros.")}`,
     ],
   };
   const body = menus[type] || menus.principal;
-  const back = type === "principal" ? "" : `║╎⊹ ࣪ ˖ ✰ ▸ ${command("menu", toSmallCaps("voltar"))}`;
-  return [menuIntro(context), ...body, back, `╚═━═━═━ *${BOT_NAME.toLowerCase()}* ━═━═━✰`]
+  const back = type === "principal" ? "" : `║╎⊹ ࣪ ˖ ☠ ▸ ${command("menu", toSmallCaps("voltar"))}`;
+  return [menuIntro(context), ...body, back, `╚═━═━═━ *${BOT_NAME.toLowerCase()}* ━═━═━☠`]
     .filter(Boolean).join("\n\n");
 }

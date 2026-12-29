@@ -12,12 +12,12 @@ export default {
     if (!context.remoteJid.endsWith("@g.us")) throw new WarningError("Use essa opção no grupo.");
     const list = await participants(context); const from = author(context, list);
     const option = context.fullArgs?.trim().toLowerCase();
-    if (!["on", "off", "1", "0"].includes(option)) return context.sendReply(`✰ Use ${getPrefix(context.remoteJid)}participar on ou off.\nEssa escolha vale para pares sorteados e votações sociais. Rankings de resenha sorteiam entre todos os integrantes.`);
+    if (!["on", "off", "1", "0"].includes(option)) return context.sendReply(`☠ ${getPrefix(context.remoteJid)}participar on/off`);
     const enabled = ["on", "1"].includes(option);
     funStore.change(context.remoteJid, (state) => {
       state.volunteers = state.volunteers.filter((jid) => jid !== from.jid);
       if (enabled) state.volunteers.push(from.jid);
     });
-    return context.sendReply(`✰ Você ${enabled ? "entrou nos" : "saiu dos"} sorteios de pares e votações sociais deste grupo. 🎈\nOs rankings continuam incluindo todos.`);
+    return context.sendReply(`☠ *participação: ${enabled ? "on ✅" : "off ⛔"}*`);
   },
 };

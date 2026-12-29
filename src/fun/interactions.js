@@ -60,8 +60,8 @@ const blockedCategories = new Map();
 export function createInteractionMedia({ request = safeRequest, run = promisify(execFile), temporary = TEMP_DIR } = {}) {
   return async (category, consume) => {
     if (!interactions.some((entry) => entry[0] === category)) throw new Error("INVALID_CATEGORY");
-    if ((blockedCategories.get(category) || 0) > Date.now()) throw new WarningError("Essa animação precisa de um intervalo. Tente novamente em instantes. ✰");
-    if (running >= 2) throw new WarningError("Já tem animações sendo preparadas. Espere um instante. ✰");
+    if ((blockedCategories.get(category) || 0) > Date.now()) throw new WarningError("Essa animação precisa de um intervalo. Tente novamente em instantes. ☠");
+    if (running >= 2) throw new WarningError("Já tem animações sendo preparadas. Espere um instante. ☠");
     running++;
     let directory;
     try {
@@ -107,10 +107,10 @@ export async function handleInteraction(context, media = interactionMedia) {
   const variants = solo ? [
     `${fromLabel} ${action}! ${emoji}`, `${emoji} Olha só: ${fromLabel} ${action}.`,
     `${fromLabel} apareceu e ${action}. O grupo ganhou uma cena! ${emoji}`,
-    `Cena do dia: ${fromLabel} ${action}. ${emoji}`, `✰ Câmera ligada: ${fromLabel} ${action}! ${emoji}`,
+    `Cena do dia: ${fromLabel} ${action}. ${emoji}`, `☠ Câmera ligada: ${fromLabel} ${action}! ${emoji}`,
   ] : [
     `${fromLabel} ${action} ${targetLabel}! ${emoji}`,
-    `✰ De repente, ${fromLabel} ${action} ${targetLabel}. O grupo viu! ${emoji}`,
+    `☠ De repente, ${fromLabel} ${action} ${targetLabel}. O grupo viu! ${emoji}`,
     `${fromLabel} chegou sem fazer barulho e ${action} ${targetLabel}. ${emoji}`,
     `Cena de desenho: ${fromLabel} ${action} ${targetLabel}. Cadê a pipoca? ${emoji}`,
     `${fromLabel} ${action} ${targetLabel}. Essa foi para o álbum do grupo! ${emoji}`,
@@ -129,6 +129,6 @@ export async function handleInteraction(context, media = interactionMedia) {
       { video: { url: file }, gifPlayback: true, mimetype: "video/mp4", caption: text, mentions }, { quoted: context.webMessage }));
   } catch (error) {
     if (error instanceof WarningError) throw error;
-    throw new WarningError("A animação não ficou pronta agora. Tente novamente em instantes. ✰");
+    throw new WarningError("A animação não ficou pronta agora. Tente novamente em instantes. ☠");
   }
 }

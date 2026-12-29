@@ -63,9 +63,9 @@ export function warningLog(message) {
 }
 
 export function bannerLog() {
-  console.log("\x1b[31m      ⋆        ✦        ⋆\x1b[0m");
+  console.log("\x1b[31m      ⋆        ☠        ⋆\x1b[0m");
   console.log("\x1b[31m╭─────── ⋆｡°✩ ─────────╮\x1b[0m");
   console.log("\x1b[1m     " + LOG_NAME + "\x1b[0m");
-  console.log("\x1b[31m╰───────── ✦ ──────────╯\x1b[0m");
+  console.log("\x1b[31m╰───────── ☠ ──────────╯\x1b[0m");
   console.log("       Versão " + pkg.version + "\n");
 }

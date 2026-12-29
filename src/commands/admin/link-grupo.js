@@ -37,7 +37,7 @@ export default {
     }
     const groupInviteLink = `https://chat.whatsapp.com/${groupCode}`;
     const text = formatPavunaMessage([
-      "✦ *CONVITE DO GRUPO* ✦",
+      "☠ *CONVITE DO GRUPO* ☠",
       "Toque em *Copiar link* para compartilhar.",
       "",
       groupInviteLink,
@@ -46,10 +46,10 @@ export default {
     try {
       await socket.sendMessage(remoteJid, {
         text,
-        footer: `⋆｡˚ ✦ 🎈 ${BOT_NAME} ✦ ˚｡⋆`,
+        footer: `⋆｡˚ ☠ 🎈 ${BOT_NAME} ☠ ˚｡⋆`,
         interactiveButtons: [{
           name: "cta_copy",
-          buttonParamsJson: JSON.stringify({ display_text: "✦ Copiar link", copy_code: groupInviteLink }),
+          buttonParamsJson: JSON.stringify({ display_text: "☠ Copiar link", copy_code: groupInviteLink }),
         }],
         viewOnce: true,
       });

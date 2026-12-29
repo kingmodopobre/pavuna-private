@@ -10,6 +10,6 @@ export default {
     const text = funMenu(commandName, getPrefix(remoteJid));
     await sendSuccessReact();
     if (text.length <= 1000) await sendImageFromFile(getMenuBannerPath(), text);
-    else { await sendImageFromFile(getMenuBannerPath(), `✰ *${BOT_NAME.toLowerCase()}* ${BOT_EMOJI}\nO menu completo está logo abaixo.`); await sendText(text); }
+    else { await sendImageFromFile(getMenuBannerPath(), `☠ *${BOT_NAME.toLowerCase()}* ${BOT_EMOJI}\nO menu completo está logo abaixo.`); await sendText(text); }
   },
 };

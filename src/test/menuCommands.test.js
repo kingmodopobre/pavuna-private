@@ -97,7 +97,7 @@ test("all menu aliases send a real image and the selected section within the cap
     });
     assert.equal(sent.length, 1);
     assert(fromSmallCaps(sent[0].caption).includes(label), name);
-    assert(sent[0].caption.includes("✰"), name);
+    assert(sent[0].caption.includes("☠"), name);
     assert(sent[0].caption.length <= 1000, `${name}: ${sent[0].caption.length}`);
     assert.equal(sent[0].file, getMenuBannerPath());
   }

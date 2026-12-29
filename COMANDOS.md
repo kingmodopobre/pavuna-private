@@ -1,4 +1,4 @@
-# ✰ pavuna private ✰
+# ☠ pavuna private ☠
 
 ## Guia de comandos
 
@@ -243,7 +243,7 @@ Esses comandos enviam amostras para mostrar como o WhatsApp apresenta cada tipo 
 | `$obter-metadados-mensagem` | `metadados`, `info-msg` | Mostra metadados da mensagem atual ou da mensagem respondida. |
 | `$raw-message` | `raw` | Exibe os dados brutos da mensagem recebida. |
 
-## ✰ Modo brincadeiras
+## ☠ Modo brincadeiras
 
 Administrador ou dono ativado: `$brincadeiras on/off/status`. O modo começa desligado em cada grupo. `$menubrincadeiras` abre as categorias; `$menujogos`, `$menuinteracoes`, `$menurank`, `$menurelacoes`, `$menusocial` e `$menuresenha` mostram os detalhes para administradores.
 

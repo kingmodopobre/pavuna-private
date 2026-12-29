@@ -1,6 +1,6 @@
 import { randomUUID } from "node:crypto";
 import { funStore } from "./store.js";
-import { digest, today, choose } from "./content.js";
+import { digest, today } from "./content.js";
 import { participants } from "./identity.js";
 import { getParticipantJids } from "../utils/participantIdentity.js";
 
@@ -24,5 +24,5 @@ export async function handleRanking(context) {
   // A marcação precisa conter @ + a parte numérica do MESMO JID da lista de
   // mentions. @nome e @participante não viram menções nativas no WhatsApp.
   const rows = result.map(({ percentage }, index) => `${["🥇", "🥈", "🥉"][index]} ▸ @${mentions[index].split("@")[0]} — *${percentage}%*`);
-  return context.sendReply(`✰ *top 3 · ranking de ${title}*\n\n${rows.join("\n")}\n\n🎈 ${choose(["Sorteio do dia: zero laudo, muita resenha.", "O balão sorteou. Ninguém está sendo avaliado de verdade.", "Amanhã tem outro roteiro para essa novela.", "Esse troféu só vale no universo da brincadeira.", "A ciência não assinou esse ranking; o balão assinou."])}\nTodos os integrantes entram no sorteio.`, [...new Set(mentions)]);
+  return context.sendReply(`☠ *top 3 · ranking de ${title}*\n\n${rows.join("\n")}`, [...new Set(mentions)]);
 }
