@@ -1,0 +1,39 @@
+PAVUNA PRIVATE - GITHUB E TERMUX
+
+No Termux, execute:
+
+pkg update -y
+pkg install -y git
+git clone https://github.com/kingmodopobre/pavuna-private.git
+cd pavuna-private
+bash termux.sh
+
+O script instala as dependencias, cadastra a conta do dono e inicia o pareamento.
+Digite o numero pessoal do dono com DDI e DDD. Para parear, digite o numero
+da conta do bot. As duas contas precisam ser diferentes para a ativacao no PV.
+
+No WhatsApp da conta do bot, abra Dispositivos conectados > Conectar
+dispositivo > Conectar com numero de telefone. Use o codigo do Termux.
+Depois envie king private no PV do bot, pela conta cadastrada como dona.
+Adicione o bot ao grupo como administrador e envie $menu.
+
+O bot confere o GitHub a cada 60 segundos enquanto esta rodando.
+Ao encontrar uma versao publicada, baixa os arquivos e reinicia.
+database/, .env, assets/auth/ e a imagem personalizada ficam no celular.
+Alteracoes locais no codigo pausam a atualizacao para preservar seu trabalho.
+
+Para sair da tela sem parar: Ctrl+B, solte, depois d.
+Para voltar: cd ~/pavuna-private && bash termux.sh
+Para consultar: bash termux.sh status
+Para parar: bash termux.sh parar
+
+No PC, edite D:\Users\king\Documents\pavuna-private e publique com:
+powershell -ExecutionPolicy Bypass -File .\scripts\publicar.ps1
+
+Para configurar chaves sem editar o codigo:
+cp .env.example .env
+nano .env
+
+Para desligar atualizacao automatica, coloque PAVUNA_AUTO_UPDATE=false em .env.
+Depois pare e inicie o bot. O Termux precisa permanecer rodando com internet.
+Esta instalacao nao configura inicio automatico ao reiniciar o telefone.

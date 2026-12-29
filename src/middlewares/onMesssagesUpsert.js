@@ -1,0 +1,204 @@
+/**
+ * Evento chamado quando uma mensagem
+ * é enviada para o grupo do WhatsApp
+ *
+ * @author Dev Gui
+ */
+import { WAMessageStubType } from "baileys";
+import ownerIdentityCommand from "../commands/member/meu-lid.js";
+import { DEVELOPER_MODE, ONLY_GROUP_ID, PREFIX } from "../config.js";
+import { badMacHandler } from "../utils/badMacHandler.js";
+import { checkIfMemberIsMuted } from "../utils/database.js";
+import { dynamicCommand } from "../utils/dynamicCommand.js";
+import {
+  GROUP_PARTICIPANT_ADD,
+  GROUP_PARTICIPANT_LEAVE,
+  isAddOrLeave,
+  isAtLeastMinutesInPast,
+} from "../utils/index.js";
+import { loadCommonFunctions } from "../utils/loadCommonFunctions.js";
+import {
+  handleOwnerActivation,
+  isBotAccount,
+  isConfiguredOwner,
+} from "../utils/ownerAccess.js";
+import { normalizeUserJid } from "../utils/participantIdentity.js";
+import { errorLog, infoLog } from "../utils/logger.js";
+import { customMiddleware } from "./customMiddleware.js";
+import { messageHandler } from "./messageHandler.js";
+import { recordMessageEnvelope } from "../utils/messageEnvelopeRegistry.js";
+import { hasPaymentMessage } from "../utils/paymentMessage.js";
+import { handleAfkReferences } from "./afkHandler.js";
+import { onGroupParticipantsUpdate } from "./onGroupParticipantsUpdate.js";
+
+export async function onMessagesUpsert({
+  socket,
+  messages,
+  startProcess,
+  upsertType = "notify",
+}) {
+  if (!messages.length) {
+    return;
+  }
+
+  for (const webMessage of messages) {
+    if (DEVELOPER_MODE) {
+      infoLog(
+        `\n\n⪨========== [ MENSAGEM RECEBIDA ] ==========⪩ \n\n${JSON.stringify(
+          messages,
+          null,
+          2,
+        )}`,
+      );
+    }
+
+    try {
+      const key = webMessage?.key;
+      if (!key?.remoteJid) {
+        continue;
+      }
+
+      const timestamp = webMessage.messageTimestamp;
+      const stale = isAtLeastMinutesInPast(timestamp);
+      const ephemeral = webMessage.message?.ephemeralMessage?.message;
+      const commandMessage = ephemeral ? { ...webMessage, message: ephemeral } : webMessage;
+
+      if (!key.remoteJid.endsWith("@g.us")) {
+        if (
+          upsertType !== "notify" ||
+          stale ||
+          key.fromMe ||
+          !normalizeUserJid(key.remoteJid)
+        ) {
+          continue;
+        }
+
+        if (await handleOwnerActivation(socket, commandMessage)) {
+          continue;
+        }
+
+        const text =
+          commandMessage.message?.conversation ??
+          commandMessage.message?.extendedTextMessage?.text;
+        if ([`${PREFIX}meu-lid`, `${PREFIX}my-lid`, `${PREFIX}lid`].includes(text)) {
+          const commonFunctions = loadCommonFunctions({ socket, webMessage: commandMessage });
+          if (commonFunctions?.userLid) {
+            await ownerIdentityCommand.handle({ ...commonFunctions, replyLid: null });
+          }
+        }
+        continue;
+      }
+
+      if (ONLY_GROUP_ID && key.remoteJid !== ONLY_GROUP_ID) {
+        continue;
+      }
+
+      // Registra o envelope (id -> autor/estado) de TODA mensagem de grupo,
+      // para corroborar marcações de pagamento e impedir forja (banir inocente).
+      recordMessageEnvelope(webMessage, hasPaymentMessage(webMessage));
+
+      const participant = key.participant || key.participantAlt;
+      const senderJids = [key.participant, key.participantAlt]
+        .map(normalizeUserJid)
+        .filter(Boolean);
+      const isUserMessage =
+        !!webMessage.message || webMessage.messageStubType === WAMessageStubType.CIPHERTEXT;
+      if (
+        upsertType === "notify" &&
+        !stale &&
+        isUserMessage &&
+        key.id &&
+        participant &&
+        !key.fromMe &&
+        !isConfiguredOwner(...senderJids) &&
+        !isBotAccount(socket, ...senderJids) &&
+        checkIfMemberIsMuted(key.remoteJid, ...senderJids)
+      ) {
+        try {
+          await socket.sendMessage(key.remoteJid, {
+            delete: {
+              remoteJid: key.remoteJid,
+              fromMe: false,
+              id: key.id,
+              participant,
+            },
+          });
+        } catch (error) {
+          errorLog(`Erro ao apagar mensagem de membro silenciado: ${error.message}`);
+        }
+        continue;
+      }
+
+      if (webMessage?.message) {
+        messageHandler(socket, webMessage);
+      }
+
+      if (stale) {
+        continue;
+      }
+
+      if (isAddOrLeave.includes(webMessage.messageStubType)) {
+        let action = "";
+        if (webMessage.messageStubType === GROUP_PARTICIPANT_ADD) {
+          action = "add";
+        } else if (webMessage.messageStubType === GROUP_PARTICIPANT_LEAVE) {
+          action = "remove";
+        }
+
+        await customMiddleware({
+          socket,
+          webMessage,
+          type: "participant",
+          action,
+          data: webMessage.messageStubParameters[0],
+          commonFunctions: null,
+        });
+
+        await onGroupParticipantsUpdate({
+          data: webMessage.messageStubParameters[0],
+          remoteJid: webMessage.key.remoteJid,
+          socket,
+          action,
+        });
+
+        continue;
+      }
+
+      if (upsertType !== "notify" || key.fromMe) {
+        continue;
+      }
+
+      const commonFunctions = loadCommonFunctions({ socket, webMessage: commandMessage });
+
+      if (!commonFunctions) {
+        continue;
+      }
+
+      await customMiddleware({
+        socket,
+        webMessage,
+        type: "message",
+        commonFunctions,
+      });
+
+      await handleAfkReferences({ webMessage, commonFunctions });
+
+      await dynamicCommand(commonFunctions, startProcess);
+    } catch (error) {
+      if (badMacHandler.handleError(error, "message-processing")) {
+        continue;
+      }
+
+      if (badMacHandler.isSessionError(error)) {
+        errorLog(`Erro de sessão ao processar mensagem: ${error.message}`);
+        continue;
+      }
+
+      errorLog(
+        `Erro ao processar mensagem: ${error.message} | Stack: ${error.stack}`,
+      );
+
+      continue;
+    }
+  }
+}

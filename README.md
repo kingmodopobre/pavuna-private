@@ -1,0 +1,96 @@
+# ⛧ Pavuna Private
+
+![Banner da Pavuna Private](./assets/images/pavuna-private-banner.jpg)
+
+**Bot de moderação e utilidades para grupos de WhatsApp.** O prefixo é **`$`**. Use **`$menu`** para abrir o painel e **`$comandos`** para receber o [catálogo completo](./COMANDOS.md).
+
+## GitHub e instalação no Termux
+
+O código fica no GitHub. A execução continua no celular, dentro do Termux.
+Para instalar por Git, execute:
+
+```bash
+pkg update -y &&
+pkg install -y git &&
+git clone https://github.com/kingmodopobre/pavuna-private.git &&
+cd pavuna-private &&
+bash termux.sh
+```
+
+O assistente instala Node.js, npm, FFmpeg e tmux. O cadastro e pareamento são os mesmos descritos abaixo. Também há um [tutorial em texto](./INSTALAR-TERMUX.txt).
+
+Se já instalou a versão ZIP em `~/pavuna-private`, ela precisa virar um clone Git para receber atualizações. Pare o bot, guarde a pasta antiga como backup e faça o clone. Copie apenas `database/`, `assets/auth/`, `.env` (se existir) e a imagem personalizada para a nova pasta antes de iniciar. Mantenha o backup até confirmar o funcionamento.
+
+## Atualização automática
+
+Enquanto a sessão está rodando, o bot verifica `origin/main` a cada 60 segundos. Quando uma nova versão é publicada, para o processo, aplica um avanço direto do Git, prepara as dependências e reinicia usando a sessão salva. Se a instalação da nova versão falhar, tenta restaurar a versão anterior. Uma falha de rede adia a busca.
+
+`database/`, `.env`, `assets/auth/`, temporários e a imagem personalizada em `assets/local/` são locais e ficam fora do repositório. Alterações ou commits locais no código pausam a atualização automática até você resolver essas diferenças. Evite editar o código diretamente no celular; use `.env` para configurações e os comandos do bot para os dados dos grupos.
+
+Para mudar as opções, copie `.env.example` para `.env`, edite e reinicie a sessão. `PAVUNA_AUTO_UPDATE=false` desliga as buscas; `PAVUNA_UPDATE_INTERVAL_SECONDS=300` muda o intervalo para cinco minutos.
+
+No computador, a cópia de trabalho é `D:\Users\king\Documents\pavuna-private`. Depois de editar, publique com:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\scripts\publicar.ps1
+```
+
+Esse comando cria o commit das alterações e envia para o GitHub. O celular recebe a versão publicada na próxima busca. Para atualizar manualmente com o bot parado, use `bash termux.sh atualizar`.
+
+## Instalação alternativa por ZIP
+
+1. Coloque `pavuna-private-termux.zip` na pasta **Downloads** do Android.
+2. No Termux, rode `termux-setup-storage` e permita o acesso aos arquivos quando o Android pedir. [Manual do Termux](https://github.com/termux/termux-tools/blob/master/doc/termux.1.md.in)
+3. Execute este bloco no Termux para extrair no diretório privado e iniciar.
+
+```bash
+pkg install -y unzip &&
+unzip -o "$HOME/storage/downloads/pavuna-private-termux.zip" -d "$HOME" &&
+cd "$HOME/pavuna-private" &&
+bash termux.sh
+```
+
+No primeiro uso, o script instala as dependências e abre a sessão do bot no tmux. No cadastro de **dono**, informe seu número pessoal com DDI e DDD ou o identificador com `@lid`. No pareamento, informe o número da conta de WhatsApp que será usada pelo **bot**, também com DDI e DDD. Use contas distintas para poder mandar a mensagem de ativação no privado.
+
+Quando o código aparecer no Termux, abra o WhatsApp da conta do bot e toque em **⋮ → Dispositivos conectados → Conectar dispositivo → Conectar com número de telefone**. Digite o código que o terminal mostrou. [Central de Ajuda do WhatsApp](https://faq.whatsapp.com/1324084875126592/?cms_platform=web&locale=pt_BR)
+
+Quando o terminal confirmar a conexão, envie **`king private`** sozinho no privado do bot, pela sua conta de dono, e aguarde **Acesso de dono ativado.** Adicione a conta do bot ao grupo como administradora para usar a moderação.
+
+## Deixar ligado e voltar ao terminal
+
+Dentro da sessão do bot, pressione **Ctrl+B**, solte as teclas e pressione **d** minúsculo para voltar ao terminal com o bot rodando. No celular, segure o botão de baixar o volume e toque **b** para enviar **Ctrl+B**. [Guia do tmux](https://github.com/tmux/tmux/wiki/Getting-Started#attaching-and-detaching) [Manual do Termux](https://github.com/termux/termux-tools/blob/master/doc/termux.1.md.in)
+
+O script solicita o wake lock enquanto o bot roda. Nas configurações de bateria do Android, permita uso sem restrições para o Termux, se disponível. [Limites de processos no Android](https://github.com/termux/termux-app#readme)
+
+Para voltar à sessão ou iniciar o bot novamente, execute o mesmo bloco abaixo. Mantenha `assets/auth/baileys` para reaproveitar o pareamento enquanto ele estiver válido.
+
+```bash
+cd "$HOME/pavuna-private" &&
+bash termux.sh
+```
+
+Na pasta do bot, use **`bash termux.sh status`** para consultar se a sessão está rodando e **`bash termux.sh parar`** para encerrá-la.
+
+## Trocar o dono com o bot ligado
+
+Abra outra sessão do Termux e execute este bloco.
+
+```bash
+cd "$HOME/pavuna-private" &&
+bash termux.sh dono
+```
+
+Cadastre a nova conta e envie **`king private`** no privado do bot a partir dela. A troca vale com o bot em execução. Você também pode passar o telefone internacional ou o JID diretamente como argumento de **`bash termux.sh dono`**. Se a ativação ficar sem resposta, envie **`$meu-lid`** no privado do bot pela sua conta pessoal, copie o identificador e rode **`bash termux.sh dono`** outra vez para cadastrá-lo.
+
+## Atalhos no grupo
+
+- **`a`** abre o grupo, **`f`** fecha e **`d`** apaga a mensagem à qual responde. Envie uma letra minúscula sozinha.
+- **`$antinuke 1`** ativa a proteção de cargos do grupo. Consulte [as regras de moderação e os aliases](./COMANDOS.md).
+- **`$mute`** apaga novas mensagens recebidas da pessoa enquanto durar o mute. **`$unmute`** libera o envio.
+- **`,tk`**, **`$tk`** e **`$roubo`** reutilizam a figurinha respondida com o seu nome de exibição do WhatsApp no pacote.
+
+O [avatar da Pavuna Private](./assets/images/pavuna-private-avatar.jpg) acompanha o projeto. Para usá-lo no perfil público, selecione-o nas configurações da conta do bot no WhatsApp.
+
+## Créditos
+
+Pavuna Private é uma adaptação da base [Takeshi Bot](https://github.com/guiireal/takeshi-bot) de Guilherme França (Dev Gui). Consulte a [licença](./LICENSE) para os termos da base.
