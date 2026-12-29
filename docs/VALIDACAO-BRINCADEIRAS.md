@@ -1,5 +1,11 @@
 # Validação do modo brincadeiras
 
+Correção posterior: os rankings passaram a **top 3**, com porcentagens e menções
+nativas `@número` ligadas ao mesmo JID informado em `mentions`. Isso corrige o
+`@participante` que aparecia quando o WhatsApp não fornecia nomes nos metadados.
+O telefone é usado quando disponível; dados somente com LID também são suportados.
+Os 15 testes direcionados de brincadeiras/rankings passaram nesta correção.
+
 Implementação no projeto existente: `src/fun/` reúne armazenamento, sessões,
 identidades, conteúdo, serviços externos, jogos, pontuação, rankings, pares,
 interações e menus. Os bancos estão em `src/fun/content/` (13 JSON, **1.850 itens**).

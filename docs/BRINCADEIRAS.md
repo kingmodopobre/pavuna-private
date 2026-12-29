@@ -8,7 +8,7 @@ Somente administrador ou dono ativado: `{prefix}brincadeiras on`, `off` ou `stat
 
 Os menus são `{prefix}menubrincadeiras`, `menujogos`, `menuinteracoes`, `menurank`, `menurelacoes`, `menusocial` e `menuresenha`. Use o prefixo em cada nome.
 
-**Rankings sorteiam entre todos os integrantes, inclusive contas sem inscrição, sem excluir membros por cargo ou cadastro.** Cada lista exibe até 10 diferentes. O sorteio muda a cada dia no fuso de São Paulo; é fictício e não avalia atributos reais. O bot também pode ser sorteado, conforme o pedido de incluir todos.
+**Rankings sorteiam entre todos os integrantes, inclusive contas sem inscrição, sem excluir membros por cargo ou cadastro.** Cada lista exibe até 3 diferentes. O sorteio muda a cada dia no fuso de São Paulo; é fictício e não avalia atributos reais. O bot também pode ser sorteado, conforme o pedido de incluir todos.
 
 `{prefix}participar on/off` (alias `brincar`) controla somente pares aleatórios e votações sociais. Não exclui ninguém dos rankings. Ship também aceita duas menções ou uma menção junto do autor.
 

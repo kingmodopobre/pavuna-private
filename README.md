@@ -104,7 +104,7 @@ O [avatar original da Pavuna Private](./assets/images/pavuna-private-avatar.jpg)
 
 Um administrador ou dono ativado pode usar `$brincadeiras on` no grupo. O padrão é desligado e a configuração é independente por grupo. `$brincadeiras off` encerra partidas e pedidos pendentes; pontos e relacionamentos continuam salvos. Veja `$menubrincadeiras` e os [comandos, regras, aliases e conteúdo local](./docs/BRINCADEIRAS.md).
 
-**Os rankings aleatórios incluem todos os integrantes do grupo**, sem exigir inscrição. Cada lista sorteia até 10 diferentes, com resultado fictício estável durante o dia. `$participar on/off` só controla pares sorteados e votações sociais.
+**Os rankings aleatórios incluem todos os integrantes do grupo**, sem exigir inscrição. Cada lista sorteia até 3 diferentes, com resultado fictício estável durante o dia. `$participar on/off` só controla pares sorteados e votações sociais.
 
 São 16 comandos de jogos, interações animadas, relacionamentos fictícios, enquetes e placar por grupo. As partidas usam comandos explícitos; conversas comuns não viram jogadas. No jokenpo entre duas pessoas, o bot recebe as escolhas no privado e só as revela juntas. As perguntas têm tradução gratuita, cache e alternativa local em português. Há 1.850 registros locais em 13 bancos e nenhuma nova dependência.
 

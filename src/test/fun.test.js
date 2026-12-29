@@ -67,7 +67,7 @@ test("daily compatibility is order-independent; ranking can select every group m
   const people = Array.from({ length: 22 }, (_, i) => ({ jid: `${i + 1}@lid` }));
   const first = dailyRanking(people, "seed", "1@g.us", "2026-12-29", "rankbonitos");
   assert.deepEqual(first, dailyRanking([...people].reverse(), "seed", "1@g.us", "2026-12-29", "rankbonitos"));
-  assert.equal(first.length, 10); assert.equal(new Set(first.map((item) => item.user.jid)).size, 10);
+  assert.equal(first.length, 3); assert.equal(new Set(first.map((item) => item.user.jid)).size, 3);
   assert(first.every((item, index) => item.percentage >= 0 && item.percentage <= 100 && (!index || item.percentage < first[index - 1].percentage)));
   const selected = new Set();
   for (let seed = 0; seed < 100; seed++) for (const { user } of dailyRanking(people, String(seed), "1@g.us", "day", "rankbonitos")) selected.add(user.jid);
