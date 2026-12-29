@@ -1,5 +1,9 @@
 # Atualização de mídia e dono
 
+Este documento registra a primeira etapa (280 testes). Depois, por novo pedido,
+a TikWM foi acrescentada como reserva. O estado atual está em
+[TIKTOK-FALLBACK.md](./TIKTOK-FALLBACK.md).
+
 TikTok passou a usar somente DrummerDuck. `src/services/drummerduck.js` seleciona MP4,
 controla limites e tentativas, compartilha downloads simultâneos e remove os arquivos.
 `src/services/httpMedia.js` valida HTTPS, DNS, endereços e redirects, limita os corpos

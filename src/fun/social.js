@@ -2,7 +2,7 @@ import { WarningError } from "../errors/index.js";
 import { choose, digest, nonRepeating } from "./content.js";
 import { socialAPI } from "./apis.js";
 import { funStore } from "./store.js";
-import { participants, label } from "./identity.js";
+import { participants, displayName } from "./identity.js";
 
 export const socialCommands = ["verdade", "desafio", "verdadeoudesafio", "eununca", "voceprefere", "vcprefere", "quememaisprovavel", "paranoia"];
 export async function sendPollOrText(context, question, choices) {
@@ -39,7 +39,7 @@ export async function handleSocial(context, api = socialAPI) {
   if (type === "paranoia") {
     const volunteers = funStore.group(context.remoteJid).volunteers;
     const list = (await participants(context)).filter((user) => volunteers.includes(user.jid));
-    if (list.length >= 2) return sendPollOrText(context, question, list.slice(0, 10).map((user) => label(user, list)));
+    if (list.length >= 2) return sendPollOrText(context, question, list.slice(0, 10).map((user) => displayName(user, list)));
     return context.sendReply(`✰ *${question}*\n\n🎈 Para votar, os participantes podem usar ${context.prefix}participar on. Com duas pessoas inscritas, a rodada abre uma enquete.`);
   }
   return context.sendReply(`✰ *${type === "truth" ? "verdade" : "desafio"}*\n\n${question}\n\n🎈 ${choose(["Sua vez de entrar na resenha!", "Vale responder com sinceridade e bom humor.", "O balão lançou, agora é com você.", "Sem pressão: participe se quiser.", "Essa rodada é só para dar risada junto."])}`);

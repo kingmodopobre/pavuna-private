@@ -31,8 +31,12 @@ export function targets(context, list) {
   const selected = mentioned.length ? mentioned : [context.replyLid, info?.participant].filter(Boolean);
   return [...new Map(selected.map((jid) => resolveParticipant(list, jid)).filter(Boolean).map((user) => [user.jid, user])).values()];
 }
-export function label(user, list = []) {
+export function displayName(user, list = []) {
   const display = String(user?.notify || user?.name || user?.verifiedName || "").replace(/[\r\n@*_~`]/g, "").trim();
-  return `@${display || `participante ${Math.max(1, list.findIndex((p) => p.jid === user?.jid) + 1)}`}`;
+  return display || `participante ${Math.max(1, list.findIndex((p) => p.jid === user?.jid) + 1)}`;
+}
+export function label(user) {
+  const jid = normalizeUserJid(user?.jid);
+  return jid ? `@${jid.split("@")[0]}` : "a pessoa que saiu do grupo";
 }
 export const mentionIds = (...users) => [...new Set(users.flat().map((user) => typeof user === "string" ? user : user?.jid).filter(Boolean))];

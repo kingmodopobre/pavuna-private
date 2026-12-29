@@ -5,6 +5,8 @@ nativas `@número` ligadas ao mesmo JID informado em `mentions`. Isso corrige o
 `@participante` que aparecia quando o WhatsApp não fornecia nomes nos metadados.
 O telefone é usado quando disponível; dados somente com LID também são suportados.
 Os 15 testes direcionados de brincadeiras/rankings passaram nesta correção.
+O mesmo formato de menção nativa passou a ser usado nas interações e no placar.
+Na verificação final conjunta, os **329 testes do projeto passaram**.
 
 Implementação no projeto existente: `src/fun/` reúne armazenamento, sessões,
 identidades, conteúdo, serviços externos, jogos, pontuação, rankings, pares,

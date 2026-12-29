@@ -146,7 +146,7 @@ Os filtros podem remover automaticamente membros que violem uma regra ativa.
 | --- | --- | --- |
 | `$facebook <URL>` | `face`, `fb` | Baixa vídeo ou Reel do Facebook. |
 | `$instagram <URL>` | `ig`, `inst`, `insta` | Baixa vídeo ou Reel do Instagram. |
-| `$tik-tok <URL>` | `ttk`, `tik`, `tiktok` | Baixa vídeo do TikTok pela DrummerDuck; também aceita um link em uma mensagem respondida. |
+| `$tik-tok <URL>` | `ttk`, `tik`, `tiktok` | Baixa vídeo do TikTok com reserva automática; também aceita um link em uma mensagem respondida e funciona no privado. |
 | `$tik-tok-audio <URL>` | `tik-tok-mp3`, `tik-audio`, `tik-mp3`, `ttk-audio`, `ttk-mp3` | Baixa o áudio de um vídeo do TikTok. |
 | `$xtwitter <URL>` | `twitter`, `x` | Baixa vídeos ou imagens de uma publicação do X. |
 | `$yt-mp3 <URL>` | `youtube-mp3`, `yt-audio`, `youtube-audio`, `mp3` | Baixa o áudio de um vídeo do YouTube. |

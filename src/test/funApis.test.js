@@ -82,14 +82,15 @@ test("interaction media uses the project User-Agent, produces silent proportiona
   assert(categories.has("carry") && categories.has("peck") && categories.has("tableflip"));
 });
 
-test("interactions resolve replied JIDs/LIDs, deduplicate mentions and never expose internal IDs", async (t) => {
+test("interactions resolve replied JIDs/LIDs and use native mention tokens matching the recipient list", async (t) => {
   const runtime = await funRuntime(t); const { handleInteraction } = await runtime.load("fun/interactions.js");
   const context = runtime.context("abracar"); context.replyLid = runtime.people[1].phoneNumber;
   await handleInteraction(context, async (category, consume) => { assert.equal(category, "hug"); await consume("/fixture.mp4"); });
   const sent = runtime.messages.at(-1).content;
   assert.equal(sent.gifPlayback, true); assert.equal(sent.mimetype, "video/mp4");
   assert.deepEqual(sent.mentions, [runtime.people[0].id, runtime.people[1].id]);
-  assert(!/@lid|551199|7000/.test(sent.caption)); assert(sent.caption.includes("Estrela 1") && sent.caption.includes("Estrela 2"));
+  assert(!/@lid|@participante/.test(sent.caption));
+  for (const jid of sent.mentions) assert(sent.caption.includes(`@${jid.split("@")[0]}`));
   const self = runtime.context("abracar", "@self", 0, "100@g.us", 0);
   await handleInteraction(self, async (_, consume) => consume("/fixture.mp4"));
   assert.equal(runtime.messages.at(-1).content.mentions.length, 1);
