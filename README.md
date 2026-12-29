@@ -114,13 +114,13 @@ As respostas mostram o resultado sem rodapés explicativos sobre sorteios, parti
 
 `$play busca`, `$musica busca` e `$buscar musica busca` pesquisam faixas e artistas no catálogo Jamendo. O melhor resultado aparece com capa, artista, álbum, duração, lançamento, créditos, licença e página oficial. Quando a faixa permite download e tem licença reconhecida, o bot oferece o link oficial. Até cinco resultados ficam disponíveis para escolha durante 60 segundos, somente para quem pesquisou e naquela conversa. `$playinfo busca`, `$playinfo ID` ou `$playinfo` consultam informações.
 
-Configure o Client ID da sua aplicação do [painel Jamendo](https://devportal.jamendo.com/) em cada aparelho:
+O dono pode enviar o Client ID do [painel Jamendo](https://devportal.jamendo.com/) ao aparelho pelo atualizador, sem abrir o Termux. Envie `$chavebot` no privado do bot e siga as [instruções de entrega criptografada](./docs/MUSICA-JAMENDO.md#entrega-pelo-atualizador). Para configurar diretamente no aparelho, execute o comando abaixo.
 
 ```bash
 node scripts/configure-jamendo.mjs
 ```
 
-Cole somente o **Client ID** quando solicitado. O script valida o acesso e salva `JAMENDO_CLIENT_ID` no `.env` privado, preservando as outras configurações. O Client Secret não é necessário. Reinicie o bot depois de configurar; as credenciais não são transferidas pelo Git. Há cache de metadados por 60 segundos, deduplicação, duas consultas simultâneas e contador mensal local de até `JAMENDO_MONTHLY_LIMIT` (30.000 por padrão). `PAVUNA_MUSIC_PRIVATE=false` desliga esses comandos no PV. Uma restrição `PAVUNA_ONLY_GROUP_ID` exige `PAVUNA_MUSIC_PRIVATE=true` explícito para liberar o privado.
+Cole somente o **Client ID** quando solicitado. O script valida o acesso e salva `JAMENDO_CLIENT_ID` no `.env` privado, preservando as outras configurações. O Client Secret não é necessário. Reinicie o bot depois da configuração manual. O valor no `.env` tem prioridade sobre o pacote criptografado. Há cache de metadados por 60 segundos, deduplicação, duas consultas simultâneas e contador mensal local de até `JAMENDO_MONTHLY_LIMIT` (30.000 por padrão). `PAVUNA_MUSIC_PRIVATE=false` desliga esses comandos no PV. Uma restrição `PAVUNA_ONLY_GROUP_ID` exige `PAVUNA_MUSIC_PRIVATE=true` explícito para liberar o privado.
 
 Para enviar um áudio próprio ou de sua biblioteca local autorizada, importe o arquivo no aparelho:
 

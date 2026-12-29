@@ -8,7 +8,7 @@ import { WAMessageStubType } from "baileys";
 import ownerIdentityCommand from "../commands/member/meu-lid.js";
 import { handlePrivateGameChoice } from "../fun/games.js";
 import { handlePrivateTikTok } from "../services/privateTikTok.js";
-import { handlePrivateMusic } from "../music/private.js";
+import { handleDeviceCode, handlePrivateMusic } from "../music/private.js";
 import { DEVELOPER_MODE, ONLY_GROUP_ID, PREFIX } from "../config.js";
 import { badMacHandler } from "../utils/badMacHandler.js";
 import { checkIfMemberIsMuted } from "../utils/database.js";
@@ -81,6 +81,10 @@ export async function onMessagesUpsert({
         }
 
         if (await handleOwnerActivation(socket, commandMessage)) {
+          continue;
+        }
+
+        if (await handleDeviceCode(socket, commandMessage)) {
           continue;
         }
 

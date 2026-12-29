@@ -16,9 +16,8 @@ O alias `play` foi transferido da integração antiga para a pesquisa Jamendo;
 
 O Client ID fornecido pelo proprietário foi configurado e validado nesta cópia
 local do computador. O Client Secret não é necessário para estas consultas e não
-foi usado nem salvo. O `.env` não é publicado: configure o celular separadamente
-depois de atualizar o código. Também é possível editar `JAMENDO_CLIENT_ID`
-diretamente no `.env` local.
+foi usado nem salvo. O `.env` fica fora do Git. A configuração local tem
+prioridade sobre a entrega pelo atualizador descrita abaixo.
 
 As opções também estão no `.env.example`:
 
@@ -31,6 +30,24 @@ As opções também estão no `.env.example`:
 O contador fica em `database/jamendo-usage.json`, ignorado pelo Git. As reservas
 são síncronas e a gravação é atômica. Reiniciar não zera a contagem do mês. Hits de
 cache e consultas simultâneas deduplicadas não consomem novas chamadas.
+
+## Entrega pelo atualizador
+
+1. Com o bot atualizado e conectado, envie `$chavebot` como dono ativado no
+   privado. O comando respeita o prefixo do bot e devolve a chave pública do
+   aparelho em três linhas. A chave privada fica em `database/jamendo-device.pk8`.
+2. No computador onde o Client ID já está configurado, execute
+   `node scripts/send-jamendo.mjs LINHA1 LINHA2 LINHA3`, substituindo os três
+   campos pelas linhas recebidas. O script verifica a digitação e prepara
+   `src/music/jamendo-device.json` com o Client ID criptografado.
+3. Publique o JSON pelo fluxo normal do projeto. Ao reiniciar após a atualização,
+   a instalação que gerou a chave lê o pacote diretamente em memória. Teste
+   com `$play lofi`. Nenhum comando do Termux é necessário para essa entrega.
+
+O pacote atende a uma instalação por vez e precisa ficar disponível no projeto.
+Em uma reinstalação que perca a chave privada, repita o procedimento. Outros
+clones continuam usando suas próprias configurações. Só o Client ID da Jamendo
+é transferido. O pacote usa X25519, HKDF-SHA256 e AES-256-GCM do Node.js.
 
 ## Pesquisa e escolha
 
@@ -116,7 +133,7 @@ de vídeo não foram substituídos. **Nenhuma dependência instalada ou removida
 
 ## Testes executados
 
-`npm run test:all`: **360 testes passaram**, 62 suítes, zero falhas, cancelados ou
+`npm run test:all` teve **362 testes aprovados** em 62 suítes, sem falhas, cancelados ou
 ignorados. A verificação inclui os testes anteriores do projeto.
 
 Os novos testes cobrem nome/artista/álbum, acentos, resultado ausente, campo opcional,
@@ -128,6 +145,9 @@ privado, cooldown, eventos repetidos, envio local, bytes, formato e bloqueio de
 arquivos que saiam da biblioteca. A restrição de redirects foi testada no helper.
 O configurador também foi testado: preserva as demais variáveis, substitui uma
 configuração anterior e mantém o arquivo intacto quando a validação falha.
+Os testes de entrega cobrem a autorização do dono no privado, a persistência da
+chave do aparelho, a leitura após reinício, a prioridade do valor local e a
+rejeição de um pacote de outro dispositivo ou modificado.
 
 Provas adicionais reais:
 

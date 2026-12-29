@@ -2,6 +2,10 @@ import { safeRequest, readLimitedBody } from "./httpMedia.js";
 import { normalizeSearch, normalizeTrack, rankTracks } from "../music/metadata.js";
 import { createMusicUsage } from "../music/usage.js";
 import { MusicError } from "../music/errors.js";
+import { readDelivery } from "../music/device.js";
+
+const deliveredClientId = readDelivery();
+const configuredClientId = () => process.env.JAMENDO_CLIENT_ID?.trim() || deliveredClientId;
 
 export function validateMusicSearch(value) {
   const query = typeof value === "string" ? value.replace(/\s+/g, " ").trim() : "";
@@ -9,7 +13,7 @@ export function validateMusicSearch(value) {
   if (query.length > 180 || /https?:|www\.|[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]/i.test(query)) throw new MusicError("INVALID_SEARCH");
   return query;
 }
-export function createJamendoClient({ request = safeRequest, clientId = () => process.env.JAMENDO_CLIENT_ID?.trim(),
+export function createJamendoClient({ request = safeRequest, clientId = configuredClientId,
   usage = createMusicUsage(), now = Date.now, cacheMs = 60_000, concurrency = 2 } = {}) {
   const cache = new Map(); const inflight = new Map(); const queue = [];
   let active = 0; let blockedUntil = 0; let invalidKey = null;
