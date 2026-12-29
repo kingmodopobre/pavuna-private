@@ -2,6 +2,7 @@ import assert from "node:assert";
 import { beforeEach, describe, it } from "node:test";
 import antiPayment from "../commands/admin/anti-payment.js";
 import { messageHandler } from "../middlewares/messageHandler.js";
+import { clearChat } from "../messages.js";
 import { useGroupRestrictionsCleanup } from "./helpers/groupRestrictions.js";
 import {
   __clearPaymentDefenseState,
@@ -74,7 +75,7 @@ async function assertPaymentIncident({ calls, groupId, lid, messageId }) {
   assert.ok(findDelete(calls, messageId, lid), "deve apagar a mensagem");
   const markers = calls.filter(
     ([method, , payload]) =>
-      method === "sendMessage" && payload?.text?.includes("MARCADOR DA CONVERSA"),
+      method === "sendMessage" && payload?.text === clearChat(),
   );
   assert.strictEqual(markers.length, 1, "deve enviar um separador em texto");
   assert.deepStrictEqual(Object.keys(markers[0][2]), ["text"]);

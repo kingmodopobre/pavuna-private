@@ -6,13 +6,13 @@ export default {
   name: "tk",
   description: "Renomeia uma figurinha com o seu nome do WhatsApp.",
   commands: ["tk", "roubo"],
-  usage: `${PREFIX}tk (responda a uma figurinha)`,
+  usage: "tk (responda a uma figurinha, sem prefixo)",
   handle: async (props) => {
     const { isSticker, webMessage, args } = props;
 
     if (!isSticker || args.length > 0) {
       throw new InvalidParameterError(
-        `Responda a uma figurinha com ${PREFIX}tk, ${PREFIX}roubo ou ,tk.`,
+        `Responda à figurinha e mande só tk. Também aceito ${PREFIX}tk, ${PREFIX}roubo e ,tk.`,
       );
     }
 

@@ -1,8 +1,10 @@
-# ⛧ Pavuna Private
+# ✦ Pavuna Private
 
-![Banner da Pavuna Private](./assets/images/pavuna-private-banner.jpg)
+![Banner da Pavuna Private](./assets/images/pavuna-private-banner-estrelas.png)
 
-**Bot de moderação e utilidades para grupos de WhatsApp.** O prefixo é **`$`**. Use **`$menu`** para abrir o painel e **`$comandos`** para receber o [catálogo completo](./COMANDOS.md).
+**Bot de moderação e utilidades para grupos de WhatsApp.** O prefixo é **`$`**. Use **`$menu`** para abrir o menu e **`$comandos`** para receber o [catálogo completo](./COMANDOS.md).
+
+Os menus têm molduras de estrelas e uma identidade própria com o balão vermelho. Use `$menuadm`, `$menudono` e `$menufig` para abrir cada seção. O banner acompanha as imagens de menu; uma imagem sua definida por `$set-menu-image` continua tendo prioridade.
 
 ## GitHub e instalação no Termux
 
@@ -87,9 +89,9 @@ Cadastre a nova conta e envie **`king private`** no privado do bot a partir dela
 - **`a`** abre o grupo, **`f`** fecha e **`d`** apaga a mensagem à qual responde. Envie uma letra minúscula sozinha.
 - **`$antinuke 1`** ativa a proteção de cargos do grupo. Consulte [as regras de moderação e os aliases](./COMANDOS.md).
 - **`$mute`** apaga novas mensagens recebidas da pessoa enquanto durar o mute. **`$unmute`** libera o envio.
-- **`,tk`**, **`$tk`** e **`$roubo`** reutilizam a figurinha respondida com o seu nome de exibição do WhatsApp no pacote.
+- **`tk`**, sem prefixo, reutiliza a figurinha respondida com seu nome de exibição no WhatsApp no pacote. Responda à figurinha no grupo e mande só `tk`. Os aliases `,tk`, `$tk` e `$roubo` continuam disponíveis.
 
-O [avatar da Pavuna Private](./assets/images/pavuna-private-avatar.jpg) acompanha o projeto. Para usá-lo no perfil público, selecione-o nas configurações da conta do bot no WhatsApp.
+O [avatar da Pavuna Private](./assets/images/pavuna-private-avatar-estrelas.png) acompanha o projeto. Para usá-lo no perfil público, selecione-o nas configurações da conta do bot no WhatsApp. As artes anteriores também continuam na pasta `assets/images`.
 
 ## Créditos
 

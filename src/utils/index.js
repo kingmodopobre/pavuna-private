@@ -19,6 +19,7 @@ const bareGroupCommands = new Map([
   ["a", "abrir"],
   ["f", "fechar"],
   ["d", "delete"],
+  ["tk", "tk"],
   [",tk", "tk"],
 ]);
 
@@ -116,10 +117,14 @@ export function extractDataFromMessage(webMessage) {
   const alternate = normalizeUserJid(groupMessage ? key.participantAlt : key?.remoteJidAlt);
   const userLid = alternate?.endsWith("@lid") ? alternate : sender ?? alternate;
 
-  const [command, ...args] = fullMessage.split(" ");
+  const plainText = textMessage ?? extendedTextMessageText;
+  const shortcutText = typeof plainText === "string" && /^\s*tk\s*$/i.test(plainText)
+    ? "tk"
+    : plainText;
   const bareCommand = groupMessage
-    ? bareGroupCommands.get(textMessage ?? extendedTextMessageText)
+    ? bareGroupCommands.get(shortcutText)
     : undefined;
+  const [command, ...args] = bareCommand ? [bareCommand] : fullMessage.split(" ");
   const prefix = bareCommand ? PREFIX : command.charAt(0);
   const commandWithoutPrefix = command.startsWith(PREFIX)
     ? command.slice(PREFIX.length)

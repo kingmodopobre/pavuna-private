@@ -4,12 +4,17 @@ import { menuMessage } from "../../menu.js";
 
 export default {
   name: "menu",
-  description: "Mostra o painel principal da Pavuna Private",
-  commands: ["menu", "help"],
+  description: "Abre os menus da Pavuna Private",
+  commands: ["menu", "help", "menuadm", "menuadmin", "menudono", "menuowner", "menufig", "menufigurinhas"],
   usage: PREFIX + "menu",
   /** @param {CommandHandleProps} props */
-  handle: async ({ sendSuccessReact, sendImageFromFile }) => {
+  handle: async ({ commandName, sendSuccessReact, sendImageFromFile }) => {
+    const section = {
+      menuadm: "admin", menuadmin: "admin",
+      menudono: "dono", menuowner: "dono",
+      menufig: "figurinhas", menufigurinhas: "figurinhas",
+    }[commandName] || "principal";
     await sendSuccessReact();
-    await sendImageFromFile(getMenuBannerPath(), menuMessage());
+    await sendImageFromFile(getMenuBannerPath(), menuMessage(section));
   },
 };

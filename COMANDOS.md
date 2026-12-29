@@ -1,4 +1,4 @@
-# ╾━ Pavuna Private ━╼
+# ✦ Pavuna Private ✦
 
 ## Guia de comandos
 
@@ -11,8 +11,9 @@
 | `a` | Abre o grupo para todos enviarem mensagens. |
 | `f` | Fecha o grupo para que só administradores enviem mensagens. |
 | `d` | Apaga a mensagem à qual você respondeu. |
+| `tk` | Responda a uma figurinha para reutilizá-la com seu nome no pacote, sem prefixo. |
 
-Os três atalhos são de **administração**. Use a letra exata, minúscula e sozinha, em uma mensagem de texto. Para `d`, use a função **Responder** do WhatsApp e envie só a letra. `,tk` é a exceção com vírgula para figurinhas.
+`a`, `f` e `d` são atalhos de **administração**. Use a letra exata, minúscula e sozinha. Para `d`, responda à mensagem e envie só a letra. O atalho `tk` é de **membros**: responda à figurinha e mande só `tk`. Também aceita `TK` e espaços antes ou depois. `,tk`, `$tk` e `$roubo` continuam disponíveis.
 
 ### Ativação do dono
 
@@ -99,6 +100,9 @@ Os filtros podem remover automaticamente membros que violem uma regra ativa.
 | Comando | Aliases | O que faz |
 | --- | --- | --- |
 | `$menu` | `help` | Mostra o banner e os comandos principais. |
+| `$menuadm` | `menuadmin` | Abre o menu de administração com o banner do bot. |
+| `$menudono` | `menuowner` | Abre o menu dos comandos do dono. As permissões de execução continuam valendo. |
+| `$menufig` | `menufigurinhas` | Abre o menu de figurinhas e explica o atalho `tk`. |
 | `$comandos` | `catalogo` | Envia este guia como documento no WhatsApp. |
 | `$info <comando>` | `info-cmd`, `info-comando`, `info-command` | Consulta uma ficha de comando pelo nome do arquivo, como `$info menu`. |
 | `$meu-lid` | `my-lid`, `lid` | Mostra o identificador da sua conta no WhatsApp ou da conta autora da mensagem à qual você respondeu. |
@@ -106,7 +110,7 @@ Os filtros podem remover automaticamente membros que violem uma regra ativa.
 | `$perfil [@pessoa]` | `profile` | Mostra o perfil da pessoa marcada ou o seu perfil no grupo. |
 | `$suporte <pergunta>` | `ajuda` | Responde perguntas sobre o bot e a instalação. |
 | `$sticker` | `f`, `s`, `fig` | Cria figurinha a partir da imagem, GIF ou vídeo de até 10 segundos enviado ou respondido. Com prefixo, `$f` também cria figurinha. |
-| `$tk`, `$roubo` ou `,tk` | | Responda a uma figurinha. Grava apenas seu nome de exibição no WhatsApp no campo de pacote, com autor vazio. Preserva a imagem e a animação. |
+| `tk` sem prefixo | `$tk`, `$roubo`, `,tk` | Responda a uma figurinha no grupo. Grava apenas seu nome de exibição no WhatsApp no campo de pacote, com autor vazio. Preserva a imagem e a animação. |
 | `$rename <pacote> / <autor>` | `renomear`, `rn` | Regrava manualmente pacote e autor da figurinha respondida. |
 | `$attp <texto>` | | Cria figurinha animada de texto. |
 | `$ttp <texto>` | | Cria figurinha estática de texto. |

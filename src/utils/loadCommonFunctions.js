@@ -215,25 +215,25 @@ export function loadCommonFunctions({ socket, webMessage }) {
 
   const sendSuccessReply = async (text, mentions) => {
     await sendSuccessReact();
-    return await sendReply("〔 FEITO 〕 " + text, mentions);
+    return await sendReply(text, mentions);
   };
 
   const sendWaitReply = async (text, mentions) => {
     await sendWaitReact();
     return await sendReply(
-      "〔 AGUARDE 〕 " + (text || "Carregando dados..."),
+      text || "Só um instante…",
       mentions,
     );
   };
 
   const sendWarningReply = async (text, mentions) => {
     await sendWarningReact();
-    return await sendReply("〔 ATENÇÃO 〕 " + text, mentions);
+    return await sendReply(text, mentions);
   };
 
   const sendErrorReply = async (text, mentions) => {
     await sendErrorReact();
-    return await sendReply("〔 ERRO 〕 " + text, mentions);
+    return await sendReply(text, mentions);
   };
 
   const sendStickerFromFile = async (file, quoted = true) => {
